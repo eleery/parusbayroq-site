@@ -1,12 +1,12 @@
 ---
 title: "Kafe, restoran va tadbirlar uchun logotipli dasturxonlar: Toshkentda buyurtma asosida bosma"
 description: "Toshkentda buyurtma asosida logotipli dasturxonlar: mustahkam Oksford matosiga istalgan dizayn, shakl va o'lchamda bosma — kafe, choyxona, restoran, ko'rgazma va konferensiya uchun. Dasturxon o'lchamini qanday hisoblash va maket uchun nima yuborish kerak."
-date: 2026-11-29
+date: 2026-11-30
 lang: uz
 pair: tablecloth
 cover: /img/blog/tablecloth/skaterti-s-logotipom-choyxona-kafe-tashkent.webp
 coverAlt: "Toshkentda choyxonaning yozgi maydonidagi stollarda «Choyxona» logotipli dasturxonlar va kirishda shu ranglardagi parus bayroq"
-draft: true
+draft: false
 faq:
   - q: "Logotipli dasturxonlarni qaysi matodan qilasiz?"
     a: "Yuqori grammli Oksforddan. Bu jinsiga o'xshash qalin mato: uni yirtish juda qiyin. Unda bosma yorqin chiqadi, mayda detallar ham aniq ko'rinadi."
