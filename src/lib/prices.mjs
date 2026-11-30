@@ -4,7 +4,7 @@ export const DISCOUNT = 0.2;
 export const PRICES = [
   { key: 'parus', label: { ru: 'Парус', uz: 'Parus' }, rows: [['200×60', 350000], ['220×65', 400000], ['280×70', 450000], ['300×70', 500000]] },
   { key: 'pero', label: { ru: 'Перо', uz: 'Pero' }, rows: [['200×60', 350000], ['220×65', 400000], ['280×70', 450000], ['300×70', 500000]] },
-  { key: 'flag', label: { ru: 'Классика', uz: 'Klassika' }, rows: [['100×70', 75000], ['150×100', 120000], ['220×150', 180000], ['300×150', 280000]] },
+  { key: 'flag', label: { ru: 'Классика', uz: 'Klassika' }, rows: [['100×70', 75000], ['150×100', 120000], ['225×150', 180000], ['300×150', 280000]] },
   { key: 'rastyajka', label: { ru: 'Растяжка', uz: 'Rastyajka' }, rows: [['120×50', 75000], ['150×50', 110000], ['160×60', 150000], ['180×100', 180000]] },
 ];
 export const SIZES = ['XS', 'S', 'M', 'L'];
@@ -21,6 +21,8 @@ export const maxPrice = (key) => Math.max(...PRICES.find((p) => p.key === key).r
 // - delivery is approximate: sail/feather with construction 25 000 Tashkent / 35 000 regions per item,
 //   anything else 15 000 / 20 000 per order.
 export const CONSTRUCTION = 250000;
+// Textile (owner 30.11.2026): cover for a 19 l water cooler bottle, per item; quoted in the blog text.
+export const TEXTILE = { coolerCover: 105000 };
 export const DELIVERY = { kit: { tashkent: 25000, regions: 35000 }, flat: { tashkent: 15000, regions: 20000 } };
 export function calcData() {
   const rows = (key) => PRICES.find((p) => p.key === key).rows.map(([size, price], i) => ({ code: SIZES[i], size, price }));

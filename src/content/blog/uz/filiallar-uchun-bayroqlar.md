@@ -2,7 +2,7 @@
 title: "Filiallar va do'konlar tarmog'i uchun bayroqlar: optom bir xil bayroqlar va O'zbekiston bo'ylab yetkazish"
 description: "Toshkent va viloyatlardagi do'kon, dorixona, kafe tarmoqlari va filiallar uchun bayroqlar: butun tarmoq uchun bitta maket, katta buyurtmaga chegirma, viloyatlarga 1–3 kunda yetkazish va joyida 2 daqiqada o'rnatish. Narxlar konstruksiya bilan."
 date: 2026-11-27
-updated: 2026-11-28
+updated: 2026-11-30
 lang: uz
 pair: network
 cover: /img/blog/network/odinakovye-flagi-apteka-dorixona-filialy.webp
@@ -38,7 +38,7 @@ Bizdan katta tarmoqlar ham bayroq buyurtma qilishadi — masalan, Yandex Go, Pay
 3. **Yetkazib beramiz.** Toshkent ichida — kuryer bir kunda, viloyatlarga — transport kompaniyasi 1–3 kunda. Konstruksiyali parusni yetkazish taxminan dona uchun Toshkentda 25 000 so'm, viloyatlarga 35 000 so'm.
 4. **Joyida o'rnatishadi.** Bayroq 2 daqiqada asbobsiz yig'iladi: buni har qanday xodim uddalaydi.
 
-Click, Payme, naqd pul yoki hisob raqamga o'tkazma orqali to'lasa bo'ladi. Buyurtma — bitta donadan, shuning uchun yangi filial ochilganda unga ham o'sha dizayndagi bayroqni qilib beramiz.
+Click, Payme, naqd pul yoki hisob raqamga o'tkazma orqali to'lasa bo'ladi. Buyurtma — bitta donadan, shuning uchun yangi filial ochilganda unga ham o'sha dizayndagi bayroqni qilib beramiz. Maket odatda yozishmamizda saqlanib qoladi, shuning uchun uni qayta kelishish shart emas, bo'lmasa — yangisini qilamiz, u ham bepul.
 
 ## Har xil nuqtalar uchun qaysi o'lchamni tanlash kerak
 

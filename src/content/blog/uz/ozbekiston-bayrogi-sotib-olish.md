@@ -2,6 +2,7 @@
 title: "O'zbekiston bayrog'ini Toshkentda qayerdan sotib olish mumkin: buyurtma asosida davlat bayroqlari"
 description: "O'zbekiston bayrog'ini Toshkentda sotib olish: davlat bayroqlarini istalgan o'lchamda — rasmiy 1:2 va ixcham 1:1,5 nisbatda — flagshtok, fasad, kabinet va tadbirlar uchun bosamiz. Bayroq qanday ko'rinadi, qaysi o'lchamni tanlash, boshqa davlatlar bayroqlari, narxlar va yetkazish."
 date: 2026-11-28
+updated: 2026-11-30
 lang: uz
 pair: uzflag
 cover: /img/blog/uzflag/flag-uzbekistana-na-flagshtoke-tashkent.webp
@@ -15,7 +16,7 @@ faq:
   - q: "Boshqa davlatlarning bayroqlarini buyurtma qilsa bo'ladimi?"
     a: "Ha. Istalgan davlat bayroqlarini, shuningdek kompaniya logotipli bayroqlarni va tadbirlar uchun bayroqlarni qilamiz."
   - q: "Bayroq flagshtok bilan sotiladimi?"
-    a: "Yo'q. Klassik bayroq — bu flagshtoksiz mato. O'zi turadigan bayroq kerak bo'lsa, konstruksiyali — flagshtok va bochka-asosli parus bayroqlar bor."
+    a: "Yo'q, klassik bayroq — bu flagshtoksiz mato. Unda dastaga kiygizish uchun tepasida mahkamlagichli cho'ntak, standart flagshtokka ilish uchun esa tepa va pastida ilmoqchalar bor. O'zi turadigan bayroq kerak bo'lsa, konstruksiyali — flagshtok va bochka-asosli parus bayroqlar bor."
 ---
 
 O'zbekiston bayrog'ini Toshkentda bizdan sotib olsa bo'ladi: davlat bayroqlarini istalgan o'lchamda bosamiz — bino oldidagi flagshtok, fasad, kabinet yoki tadbir uchun. O'zbekiston bayrog'ining rasmiy nisbati — 1:2, buning uchun eng qulay o'lcham — 300×150 sm, 280 000 so'm. Ixcham variant ham bor — 1:1,5 nisbatda: 100×70, 150×100 yoki 225×150 sm. Umuman olganda, bayroqni sizga kerakli istalgan o'lchamda qilamiz, boshqa davlatlar bayroqlari va logotipli bayroqlarni ham bosamiz.
@@ -62,7 +63,7 @@ Istalgan bayroqni qilamiz: boshqa davlatlarning davlat bayroqlari, logotipli kom
 
 <div data-price-table="flag"></div>
 
-Klassik bayroqlar flagshtoksiz, bu faqat mato. 300×150 sm O'zbekiston bayrog'i 280 000 so'm turadi. Bir nechta bayroq buyurtma qilsangiz — masalan, tashkilotning hamma binolari yoki tumandagi maktablar uchun, — yozing, katta buyurtmaga chegirma hisoblab beramiz. Doimiy mijozlarimizni sovg'alar bilan xursand qilamiz.
+Klassik bayroqlar flagshtoksiz, bu faqat mato. Tepasida mahkamlagichli cho'ntak bor — uni dastaga kiygizishadi, tepa va pastidagi ilmoqchalar bilan esa standart flagshtokka ilishadi. 300×150 sm O'zbekiston bayrog'i 280 000 so'm turadi. Bir nechta bayroq buyurtma qilsangiz — masalan, tashkilotning hamma binolari yoki tumandagi maktablar uchun, — yozing, katta buyurtmaga chegirma hisoblab beramiz. Doimiy mijozlarimizni sovg'alar bilan xursand qilamiz.
 
 ## Qanday buyurtma qilish mumkin
 

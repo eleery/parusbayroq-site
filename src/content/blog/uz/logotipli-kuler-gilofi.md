@@ -9,16 +9,16 @@ coverAlt: "Toshkentda ofis resepshni yonida 19 litrli butilga kiygizilgan «Toza
 draft: false
 faq:
   - q: "Kuler g'ilofi qaysi butillarga to'g'ri keladi?"
-    a: "Kulerga qo'yiladigan standart 19 litrli butillarga."
+    a: "Kulerga qo'yiladigan standart 19 litrli butillarga. G'ilof butilga quyib qo'ygandek o'tiradi: orqasida molniya, pastida tortib bog'lanadigan ip bor."
   - q: "Kuler g'ilofiga nima bosish mumkin?"
     a: "Istalgan narsani: kompaniya logotipi, firma ranglari va naqsh, bayram dizayni, yozuv yoki suv yetkazsangiz — telefon raqami. Dizaynni bepul qilamiz."
-  - q: "Kuler g'ilofi nima uchun kerak?"
-    a: "U tirnalgan va eskirgan butilni yopadi, kuler tartibli ko'rinadi. Logotip yoki firma ranglari bilan esa kuler ofis interyerining bir qismiga aylanadi."
+  - q: "Kuler g'ilofini yuvsa bo'ladimi?"
+    a: "Ha. G'ilofni qalin Oksforddan tikamiz — uni bemalol yuvsa bo'ladi, faqat kuchli oqartiruvchilarsiz."
   - q: "Kuler g'ilofi qancha turadi?"
-    a: "Narx soniga bog'liq. Nechta g'ilof kerakligini yozing — hisoblab beramiz. Katta buyurtmalarga chegirma qilamiz."
+    a: "Bitta g'ilof 105 000 so'm, katta partiyalarga chegirma qilamiz. 1–2 kunda tayyorlaymiz, bitta g'ilofni ham buyurtma qilsa bo'ladi."
 ---
 
-Kuler g'ilofi yetkazib berish oylari davomida eskirib, tirnalib ketadigan 19 litrli butilni yopadi. Kulerda xira plastik o'rniga — logotipingiz, firma ranglaringiz yoki istalgan boshqa dizayn bilan tartibli g'ilof. Bunday g'iloflarni buyurtma asosida bosamiz, dizayn — bepul.
+Kuler g'ilofi yetkazib berish oylari davomida eskirib, tirnalib ketadigan 19 litrli butilni yopadi. Kulerda xira plastik o'rniga — logotipingiz, firma ranglaringiz yoki istalgan boshqa dizayn bilan tartibli g'ilof. Bunday g'iloflarni qalin Oksforddan tikib, buyurtma asosida bosamiz: bitta g'ilof 105 000 so'm, dizayn — bepul.
 
 Pastda — ofisga kuler g'ilofi nima uchun kerak, unga nima bosish va qanday buyurtma qilish mumkin.
 
@@ -26,13 +26,20 @@ Pastda — ofisga kuler g'ilofi nima uchun kerak, unga nima bosish va qanday buy
 
 Kuler butillari aylanma: ularni qayta-qayta yuvib, to'ldirishadi. Shuning uchun yangi suv ham ko'pincha tirnalgan, eskirgan va eski yorliq izlari qolgan butilda keladi. Omborxonada bu muhim emas, resepshn yoki muzokaralar xonasida esa darhol ko'zga tashlanadi. Xodimlar kulerga kuniga bir necha marta kelishadi, mehmonlar esa — uchrashuvni kutayotganda birinchi navbatda.
 
-G'ilof buni darhol hal qiladi: butil ko'rinmaydi, kuler tartibli ko'rinadi, butil almashtirilganda esa g'ilof yangisiga kiygiziladi. Ayniqsa kulerni mehmonlar ko'radigan joylarda kerak:
+G'ilof buni darhol hal qiladi: butil ko'rinmaydi, kuler tartibli ko'rinadi, butil almashtirilganda esa g'ilofning molniyasi ochilib, yangisiga kiygiziladi. Ayniqsa kulerni mehmonlar ko'radigan joylarda kerak:
 
 - ofisning resepshni va muzokaralar xonasida;
 - klinika, go'zallik saloni, avtoservisning kutish zonasida;
 - shourum, o'quv markazi, bank yoki maktabda.
 
 ![Oldin va keyin: Toshkentdagi ofisda kulerdagi tirnalgan 19 litrli butil va o'sha butil «Пейте больше воды» yozuvli yashil g'ilofda](/img/blog/cooler/butyl-kulera-do-i-posle-chekhla.webp "Chapda — eskirgan butil, o'ngda — o'sha butil g'ilofda")
+
+## Qanday: mato va o'tirishi
+
+- **Mato — qalin Oksford,** dasturxonlarimizdagi bilan bir xil: qo'lda ushlaganda jinsiga o'xshaydi, uni yirtish juda qiyin.
+- **Quyib qo'ygandek o'tiradi.** G'ilof butil shaklini takrorlaydi: orqasida molniya, pastida ip — tortib bog'lasangiz, sirg'anib tushmaydi.
+- **Yuvsa bo'ladi.** Bosma oqmaydi va o'chmaydi. Yagona qoida — kuchli oqartiruvchilarsiz.
+- **Tez.** 1–2 kunda qilamiz, bitta g'ilofni ham buyurtma qilsa bo'ladi.
 
 ## Kuler g'ilofiga nima bosish mumkin
 
@@ -77,6 +84,6 @@ Kuler g'ilofi — ofis firma uslubining bir qismi. Uning yonida resepshn oldidag
 
 ## Qanday buyurtma qilish mumkin
 
-Nechta g'ilof kerakligini yozing va logotip yoki dizayn g'oyasini yuboring. Maketni bepul tayyorlaymiz va narxni hisoblab beramiz, katta buyurtmalarga — chegirma, doimiy mijozlarimizni esa sovg'alar bilan xursand qilamiz. Toshkent ichida bir kunda olib boramiz, viloyatlarga 1–3 kunda jo'natamiz. Click, Payme, naqd pul yoki hisob raqamga o'tkazma orqali to'lasa bo'ladi.
+Nechta g'ilof kerakligini yozing va logotip yoki dizayn g'oyasini yuboring. Maketni bepul tayyorlaymiz. Bitta g'ilof 105 000 so'm, katta buyurtmalarga — chegirma, doimiy mijozlarimizni esa sovg'alar bilan xursand qilamiz. 1–2 kunda qilamiz. Toshkent ichida bir kunda olib boramiz, viloyatlarga 1–3 kunda jo'natamiz. Click, Payme, naqd pul yoki hisob raqamga o'tkazma orqali to'lasa bo'ladi.
 
 <div data-order-form></div>

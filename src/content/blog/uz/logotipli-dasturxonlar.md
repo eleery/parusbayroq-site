@@ -10,12 +10,12 @@ draft: false
 faq:
   - q: "Logotipli dasturxonlarni qaysi matodan qilasiz?"
     a: "Yuqori grammli Oksforddan. Bu jinsiga o'xshash qalin mato: uni yirtish juda qiyin. Unda bosma yorqin chiqadi, mayda detallar ham aniq ko'rinadi."
-  - q: "Dumaloq yoki nostandart o'lchamdagi dasturxon qilsa bo'ladimi?"
-    a: "Ha. Istalgan shakl va o'lchamdagi dasturxonlarni qilamiz: to'rtburchak, kvadrat, dumaloq, uzun banket stoli yoki ro'yxatga olish stoli uchun."
+  - q: "Logotipli dasturxonlarni yuvsa bo'ladimi?"
+    a: "Ha, istalgancha: Oksford oson yuviladi, bosma oqmaydi va o'chmaydi. Faqat kuchli oqartiruvchilarsiz."
   - q: "Dasturxon o'lchamini qanday hisoblash kerak?"
     a: "Stolning uzunligi va eniga ikki tomondan osilib turadigan qismni qo'shing. Kafe uchun har tomondan 20–30 sm yetadi, tadbirlar uchun dasturxon polgacha qilinadi — taxminan 75 sm. Stol o'lchamlarini yuborsangiz ham bo'ladi — o'zimiz hisoblaymiz."
-  - q: "Logotipli dasturxon qancha turadi?"
-    a: "Narx o'lcham va soniga bog'liq. Stollaringiz o'lchamini va nechta dasturxon kerakligini yozing — hisoblab beramiz. Katta buyurtmalarga chegirma qilamiz."
+  - q: "Logotipli dasturxon qancha turadi va qancha vaqtda tayyor bo'ladi?"
+    a: "Narx o'lcham va soniga bog'liq: stollaringiz o'lchamini va nechta dasturxon kerakligini yozing — hisoblab beramiz. 2 kunda qilamiz, istalgan o'lchamdagi bitta dasturxonni ham buyurtma qilsa bo'ladi. Katta buyurtmalarga chegirma qilamiz."
 ---
 
 Logotipli dasturxonlar — brendingiz har bir stolda bo'lishining oddiy yo'li: kafe, choyxona, restoran, ko'rgazma yoki konferensiyada. Dasturxonlarni yuqori grammli Oksfordga bosamiz — jinsiga o'xshash qalin mato, uni yirtish juda qiyin. Dizayn, shakl va o'lcham — istalgan: kafe stolchasi uchun kvadrat dasturxondan tortib ro'yxatga olish stoli uchun polgacha tushadigan dasturxongacha.
@@ -37,6 +37,8 @@ Kafedagi dasturxon har kuni ishlaydi: idish-tovoq, tirsaklar, stollarni u yoqdan
 
 Oksfordda ranglar yorqin, detallar esa aniq chiqadi. Faqat logotip emas, ingichka naqsh, mayda bezak yoki fotosuratni ham bossa bo'ladi.
 
+Dasturxonlarni istalgancha yuvsa bo'ladi: Oksford dog'lardan oson tozalanadi, bosma esa oqmaydi va o'chmaydi. Yagona qoida — kuchli oqartiruvchilarsiz.
+
 ## Dasturxon o'lchamini qanday hisoblash kerak
 
 ![Sxema: dasturxon o'lchamini qanday hisoblash — kafe uchun 20–30 sm osilish, tadbir uchun polgacha](/img/blog/tablecloth/dasturxon-olchamini-hisoblash.webp "Kafe uchun 20–30 sm osilish yetadi, tadbir uchun dasturxon polgacha qilinadi")
@@ -47,7 +49,7 @@ Stolni o'lchang va ikki tomondan osilib turadigan qismni — dasturxonning stold
 - **Tadbir uchun** dasturxon stol oyoqlarini yopish uchun polgacha qilinadi. Bunda osilish stol balandligiga teng — odatda taxminan 75 sm.
 - **Dumaloq stol uchun** diametrga ikkita osilishni qo'shing.
 
-Dasturxonlarni istalgan shakl va o'lchamda qilamiz, shuning uchun stollarni matoga moslashning hojati yo'q. Hisoblashni xohlamasangiz — stol o'lchamlari yoki rasmini yuboring, o'zimiz hisoblaymiz.
+Dasturxonlarni istalgan shakl va o'lchamda qilamiz — uzunligi ham, eni ham cheklanmagan, shuning uchun stollarni matoga moslashning hojati yo'q. Hisoblashni xohlamasangiz — stol o'lchamlari yoki rasmini yuboring, o'zimiz hisoblaymiz.
 
 ## Dizayn: logotip, ranglar, naqsh
 
@@ -72,6 +74,6 @@ O'sha mato va o'sha bosma bilan xodimlar uchun fartuklar, dekorativ yostiqlar va
 
 ## Qanday buyurtma qilish mumkin
 
-Nechta dasturxon kerakligini, stollaringiz qanday shakl va o'lchamda ekanini yozing va logotipni yuboring. Maketni bepul tayyorlaymiz va narxni hisoblab beramiz, katta buyurtmalarga — chegirma. Toshkent ichida bir kunda olib boramiz, viloyatlarga 1–3 kunda jo'natamiz. Click, Payme, naqd pul yoki hisob raqamga o'tkazma orqali to'lasa bo'ladi.
+Nechta dasturxon kerakligini, stollaringiz qanday shakl va o'lchamda ekanini yozing va logotipni yuboring. Maketni bepul tayyorlaymiz va narxni hisoblab beramiz, katta buyurtmalarga — chegirma. 2 kunda qilamiz, bitta dasturxonni ham buyurtma qilsa bo'ladi. Toshkent ichida bir kunda olib boramiz, viloyatlarga 1–3 kunda jo'natamiz. Click, Payme, naqd pul yoki hisob raqamga o'tkazma orqali to'lasa bo'ladi.
 
 <div data-order-form></div>
