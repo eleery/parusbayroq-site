@@ -6,7 +6,7 @@ lang: uz
 pair: cooler
 cover: /img/blog/cooler/chekhol-na-kuler-s-logotipom-ofis-tashkent.webp
 coverAlt: "Toshkentda ofis resepshni yonida 19 litrli butilga kiygizilgan «Toza suv» yozuvli kuler g'ilofi va shu ranglardagi «Добро пожаловать!» parus bayrog'i"
-draft: true
+draft: false
 faq:
   - q: "Kuler g'ilofi qaysi butillarga to'g'ri keladi?"
     a: "Kulerga qo'yiladigan standart 19 litrli butillarga."

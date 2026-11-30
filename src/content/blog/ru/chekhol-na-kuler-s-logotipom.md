@@ -6,7 +6,7 @@ lang: ru
 pair: cooler
 cover: /img/blog/cooler/chekhol-na-kuler-s-logotipom-ofis-tashkent.webp
 coverAlt: "Чехол на кулер с надписью «Toza suv» на бутыли 19 литров у ресепшена офиса в Ташкенте и флаг-парус «Добро пожаловать!» в тех же цветах"
-draft: true
+draft: false
 faq:
   - q: "Для каких бутылей подходит чехол на кулер?"
     a: "Для стандартных 19-литровых бутылей, которые ставят на кулер."
