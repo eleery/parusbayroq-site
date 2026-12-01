@@ -22,7 +22,8 @@ export const maxPrice = (key) => Math.max(...PRICES.find((p) => p.key === key).r
 //   anything else 15 000 / 20 000 per order.
 export const CONSTRUCTION = 250000;
 // Textile (owner 30.11.2026): cover for a 19 l water cooler bottle, per item; quoted in the blog text.
-export const TEXTILE = { coolerCover: 105000 };
+// tshirtFrom (owner 01.12.2026): T-shirt with a print, starting price.
+export const TEXTILE = { coolerCover: 105000, tshirtFrom: 65000 };
 export const DELIVERY = { kit: { tashkent: 25000, regions: 35000 }, flat: { tashkent: 15000, regions: 20000 } };
 export function calcData() {
   const rows = (key) => PRICES.find((p) => p.key === key).rows.map(([size, price], i) => ({ code: SIZES[i], size, price }));
