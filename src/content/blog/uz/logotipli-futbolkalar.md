@@ -6,7 +6,7 @@ lang: uz
 pair: tshirts
 cover: /img/blog/tshirts/futbolki-s-logotipom-issiq-non-pekarnya.webp
 coverAlt: "Toshkentda nonvoyxona xodimlari bir xil «Issiq non» logotipli futbolkalarda va kirishda shu ranglardagi «Свежий хлеб» parus bayrog'i"
-draft: true
+draft: false
 faq:
   - q: "Futbolkalaringiz qaysi matodan va qanday o'lchamlar bor?"
     a: "100% paxtadan, o'z ishlab chiqarishimiz, eksport sifatida — Wildberries'da ular haqida sharhlar ko'p. O'lchamlar: bolalar uchun 98 dan 140 sm gacha, erkaklar va ayollar uchun S dan 5XL gacha."
