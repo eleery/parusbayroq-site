@@ -6,7 +6,7 @@ lang: uz
 pair: textile
 cover: /img/blog/textile/tekstil-s-logotipom-kofeynya-qahva-uyi.webp
 coverAlt: "Toshkentdagi qahvaxonada logotipli tekstil: «Qahva uyi» yozuvli yostiqlar, binbeg, kartina va barista fartugi, kirishda esa «Кофе с собой» parus bayrog'i"
-draft: true
+draft: false
 faq:
   - q: "Ofis yoki kafe uchun qanday logotipli tekstil buyurtma qilsa bo'ladi?"
     a: "Dekorativ yostiq va jildlar, istalgan modeldagi fartuklar, pardalar, ramkadagi kartinalar va binbeglar. Yana dasturxonlar, kuler g'iloflari va futbolkalar. Hammasini logotip bilan yoki istalgan boshqa dizaynda, istalgan shakl va o'lchamda qilamiz."
