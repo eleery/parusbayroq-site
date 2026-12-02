@@ -18,7 +18,7 @@ const T = {
         items: [['Подушки', 'и наволочки для диванов и зоны отдыха'], ['Фартуки', 'любой модели — для бариста, повара, продавца'], ['Шторы', 'для офиса и квартиры, под размер окна'], ['Картины', 'ткань натянута на рамку, как холст'], ['Бинбэги', 'кресла-мешки для зоны отдыха']],
         notes: [['Оксфорд высокой плотности', 'похож на джинсу, порвать очень трудно'], ['Сочные цвета', 'логотип и мелкие детали чёткие'], ['Любая форма и размер', 'дизайн — бесплатно']] },
   uz: { title: 'Ofis va kafe uchun logotipli tekstil', sub: "Hammasi pishiq Oksforddan, sizning dizayningizda",
-        items: [['Yostiqlar', "va jildlar — divan va dam olish joyi uchun"], ['Fartuklar', 'istalgan model — barista, oshpaz, sotuvchi uchun'], ['Pardalar', "ofis va xonadon uchun, deraza o'lchamida"], ['Kartinalar', "mato ramkaga tortilgan, xolstdagidek"], ['Binbeglar', "dam olish joyi uchun kreslo-qoplar"]],
+        items: [['Yostiqlar', "va jildlar — divan va dam olish joyi uchun"], ['Fartuklar', 'istalgan model — barista, oshpaz, sotuvchi uchun'], ['Pardalar', "ofis va xonadon uchun, deraza o'lchamida"], ['Kartinalar', "mato ramkaga tortilgan, xolstdagidek"], ['Binbeglar', 'dam olish joyi uchun yumshoq kreslolar']],
         notes: [['Zich Oksford', "jinsiga o'xshaydi, yirtish juda qiyin"], ['Yorqin ranglar', 'logotip va mayda detallar aniq'], ["Istalgan shakl va o'lcham", 'dizayn — bepul']] },
 }[lang];
 

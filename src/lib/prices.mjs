@@ -23,7 +23,13 @@ export const maxPrice = (key) => Math.max(...PRICES.find((p) => p.key === key).r
 export const CONSTRUCTION = 250000;
 // Textile (owner 30.11.2026): cover for a 19 l water cooler bottle, per item; quoted in the blog text.
 // tshirtFrom (owner 01.12.2026): T-shirt with a print, starting price.
-export const TEXTILE = { coolerCover: 105000, tshirtFrom: 65000 };
+// Owner 02.12.2026, starting prices quoted in the blog text: pillow with a pillowcase, pillowcase alone,
+// apron, picture on a wooden frame, curtain set 2.90 x 3 m, bean bag.
+export const TEXTILE = {
+  coolerCover: 105000, tshirtFrom: 65000,
+  pillowFrom: 90000, pillowcaseFrom: 50000, apronFrom: 85000,
+  pictureFrom: 120000, curtainSetFrom: 400000, beanBagFrom: 700000,
+};
 export const DELIVERY = { kit: { tashkent: 25000, regions: 35000 }, flat: { tashkent: 15000, regions: 20000 } };
 export function calcData() {
   const rows = (key) => PRICES.find((p) => p.key === key).rows.map(([size, price], i) => ({ code: SIZES[i], size, price }));
