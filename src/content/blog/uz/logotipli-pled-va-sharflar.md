@@ -1,24 +1,26 @@
 ---
 title: "Logotipli pled va sharflar: Toshkentda mijoz va xodimlarga Yangi yil sovg'asi"
-description: "Toshkentda buyurtma asosida logotipli pled va sharflar: to'liq rangli bosmali issiq flis, pledni ikki tomonidan bosish mumkin. Butun qish ishlatiladigan Yangi yil sovg'asi — mijoz va xodimlar uchun. Nima bosish, qachon buyurtma qilish va maketni qanday bepul olish."
+description: "Toshkentda buyurtma asosida logotipli pled va sharflar: to'liq rangli bosmali issiq flis, pledni ikki tomonidan bosish mumkin. Pled — 130 000 so'mdan, sharf — 45 000 so'mdan. Mijoz va xodimlarga Yangi yil sovg'asi: nima bosish, muddatlar va bepul maket."
 date: 2026-12-03
 lang: uz
 pair: plaids
 cover: /img/blog/plaids/pledy-s-logotipom-podarok-na-novyy-god.webp
 coverAlt: "Toshkentdagi ofisda xodimlarga Yangi yil sovg'asi — «TOG'» logotipli pled va sharflar, eshik yonida «Yangi yil muborak!» parus bayrog'i"
-draft: true
+draft: false
 faq:
   - q: "Pled va sharflaringiz qaysi matodan?"
-    a: "Pledlar — to'liq rangli bosmali issiq flisdan. Sharflar to'qilmagan: matoni vazifaga qarab tanlaymiz — flis yoki boshqasi."
+    a: "Pledlar — to'liq rangli bosmali issiq flisdan. Sharflar to'qilmagan, matoni o'zingiz tanlaysiz: flis yoki boshqasi. Pled va sharflarni yuvsa bo'ladi."
   - q: "Pledni ikki tomonidan bossa bo'ladimi?"
     a: "Ha. Masalan, bir tomonida — logotip va firma naqshi, ikkinchi tomonida — Yangi yil tabrigi yoki jamoa surati."
+  - q: "Bitta pled buyurtma qilsa bo'ladimi?"
+    a: "Ha, pledni bitta ham buyurtma qilsa bo'ladi. Sharflarni 40 donadan qilamiz."
   - q: "Logotipli pledni Yangi yilga qachon buyurtma qilish kerak?"
-    a: "Oldindan, dekabrning birinchi yarmida — maketni bemalol tasdiqlash va sovg'alarni bayramgacha tarqatish uchun. Nechta kerakligini yozing — narx bilan birga muddatini aytamiz."
+    a: "Pledlarni 3–4 kunda, sharflarni 5–6 kunda qilamiz. Maketni bemalol tasdiqlash va sovg'alarni bayramgacha tarqatish uchun dekabrning birinchi yarmida buyurtma qilgan ma'qul."
   - q: "Logotipli pled qancha turadi?"
-    a: "Narx o'lcham, bosma va soniga bog'liq. Nima kerakligini yozing, logotipni yuboring — hisoblab beramiz. Dizayn bepul, katta buyurtmalarga — chegirma."
+    a: "100 × 150 sm pled — 130 000 so'mdan, sharf — 45 000 so'mdan, uning narxi matoga bog'liq. O'lchami istalgan, umumiy narx o'lcham va soniga bog'liq. Dizayn bepul, katta buyurtmalarga — chegirma."
 ---
 
-Logotipli pled va sharflar — butun qish ishlatiladigan Yangi yil sovg'asi. Logotipli pledlarni issiq flisga to'liq rangli bosma bilan bosamiz, pledni ikki tomonidan ham qilsa bo'ladi: bir tomonida — logotip, ikkinchisida — tabrik yoki jamoa surati. Sharflar to'qilmagan: matoni vazifaga qarab tanlaymiz — flis yoki boshqasi. Dizayn istalgan, maketni dizayner bepul tayyorlaydi, katta buyurtmaga esa chegirma hisoblab beramiz.
+Logotipli pled va sharflar — butun qish ishlatiladigan Yangi yil sovg'asi. Logotipli pledlarni issiq flisga to'liq rangli bosma bilan bosamiz, pledni ikki tomonidan ham qilsa bo'ladi: bir tomonida — logotip, ikkinchisida — tabrik yoki jamoa surati. Sharflar to'qilmagan, matoni o'zingiz tanlaysiz: flis yoki boshqasi. 100 × 150 sm pled 130 000 so'mdan, sharf esa 45 000 so'mdan turadi. Pledlarni 3–4 kunda, sharflarni 5–6 kunda qilamiz, maketni esa dizayner bepul tayyorlaydi.
 
 Pastda — pled va sharf nega yaxshi korporativ sovg'a, ularga nima bosish va bayramga ulgurish uchun qachon buyurtma qilish kerak.
 
@@ -42,13 +44,13 @@ Flis — yumshoq va issiq mato, unda to'liq rangli bosma yorqin chiqadi: logotip
 1. **1-tomon — logotip.** Firma rangi va naqsh — pled brendingizning bir qismidek ko'rinadi.
 2. **2-tomon — tabrik.** Yangi yil rasmi, «Yangi yil muborak!» yoki «С Новым годом!», jamoa surati yoki shior.
 
-Soddaroq bo'lsin desangiz, logotip va naqshli bitta tomon ham yetadi.
+Soddaroq bo'lsin desangiz, logotip va naqshli bitta tomon ham yetadi. Pled o'lchami — istalgan, buyurtmangizga qarab, bosmali pledni esa yuvsa bo'ladi.
 
 ## Bosmali sharflar
 
 ![Toshkentda do'kon kirishida bir xil ko'k bosmali sharf taqqan sotuvchilar va «Скидки к Новому году» reklama parus bayrog'i](/img/blog/plaids/sharfy-s-logotipom-flag-skidki-k-novomu-godu.webp "Sotuvchilarda bir xil sharflar va kirishda shu ranglardagi bayroq")
 
-Sharflar to'qilmagan: matoni vazifaga qarab tanlaymiz — flis yoki boshqasi. Sharfda naqshli firma rangi, uchlaridagi logotip yoki qisqa yozuv chiroyli ko'rinadi.
+Sharflar to'qilmagan, matoni o'zingiz tanlaysiz: flis yoki boshqasi, narxi ham shunga bog'liq. Sharflarni 40 donadan qilamiz — jamoa yoki sovg'alar partiyasi uchun aynan mos, ularni ham yuvsa bo'ladi. Sharfda naqshli firma rangi, uchlaridagi logotip yoki qisqa yozuv chiroyli ko'rinadi.
 
 Sotuvchi, ofitsiant yoki promouterlarda bir xil sharflar qishda forma vazifasini bajaradi: jamoa darhol ko'rinadi. Kirishdagi shu ranglardagi bayroq esa manzarani to'ldiradi — yuqoridagi rasmdagidek.
 
@@ -63,6 +65,7 @@ Sotuvchi, ofitsiant yoki promouterlarda bir xil sharflar qishda forma vazifasini
 - **Logotip va firma naqshi** — sovg'a brendning bir qismidek ko'rinadi.
 - **«Yangi yil muborak!» va yil** — mijozlar uchun bayramona variant.
 - **Jamoa yoki ofis surati** — xodimlarga iliq sovg'a.
+- **Har kimning ismi yoki surati** — bitta buyurtmada har bir xodimga o'z dizaynini qilsa bo'ladi.
 - **Sizning ranglaringizda qor parchalari yoki milliy naqsh** — chiroyli va ortiqcha reklamasiz.
 
 Yaxshi o'qiladigan qisqa yozuvlarni [«Reklama bayrog'iga nima yozish kerak»](/uz/blog/reklama-bayrogiga-nima-yozish/) maqolasida to'plaganmiz — pled va sharf uchun ham qoida o'sha: bitta fikr, bir necha so'z.
@@ -76,11 +79,20 @@ Yaxshi o'qiladigan qisqa yozuvlarni [«Reklama bayrog'iga nima yozish kerak»](/
 
 ## Nechta buyurtma qilish kerak
 
-Xodimlar, asosiy mijoz va hamkorlarni sanab chiqing va zaxiraga bir nechta qo'shing — yangi xodimlar va oxirgi daqiqada eslagan mehmonlaringiz uchun. Pledlarda sana emas, logotip bo'lsa, bayramdan keyin qolgan sovg'alar qish oxirigacha asqotadi: ularni yangi mijoz yoki xodimga topshirsa bo'ladi.
+Pledni bitta ham buyurtma qilsa bo'ladi, sharflar — 40 donadan. Xodimlar, asosiy mijoz va hamkorlarni sanab chiqing va zaxiraga bir nechta qo'shing — yangi xodimlar va oxirgi daqiqada eslagan mehmonlaringiz uchun. Pledlarda sana emas, logotip bo'lsa, bayramdan keyin qolgan sovg'alar qish oxirigacha asqotadi: ularni yangi mijoz yoki xodimga topshirsa bo'ladi.
+
+## Logotipli pled va sharflar qancha turadi
+
+| Buyum | Narxi | Muddati | Buyurtma |
+| --- | --- | --- | --- |
+| Pled 100 × 150 sm | 130 000 so'mdan | 3–4 kun | 1 donadan |
+| Sharf | 45 000 so'mdan | 5–6 kun | 40 donadan |
+
+Pled va sharf o'lchami — istalgan, buyurtmangizga qarab. Sharf narxi matoga, umumiy narx esa o'lcham va soniga bog'liq: katta buyurtmalarga — chegirma.
 
 ## Yangi yilga qachon buyurtma qilish kerak
 
-Sovg'alarni oldindan, dekabrning birinchi yarmida buyurtma qilgan ma'qul — maketni bemalol tasdiqlab, sovg'alarni bayramgacha tarqatish uchun. Nechta pled va sharf kerakligini yozing — narx bilan birga muddatini aytamiz.
+Pledlarni 3–4 kunda, sharflarni 5–6 kunda qilamiz. Lekin sovg'alarni oldindan, dekabrning birinchi yarmida buyurtma qilgan ma'qul — maketni bemalol tasdiqlab, sovg'alarni bayramgacha tarqatish uchun. Nechta pled va sharf kerakligini yozing — narxni hisoblab, tayyor bo'lish sanasini aytamiz.
 
 ## Bir uslubdagi Yangi yil to'plami
 
@@ -92,6 +104,6 @@ Logotipni AI, PDF yoki PSD formatida yuboring, fayl bo'lmasa — peshlavha rasmi
 
 ## Qanday buyurtma qilish mumkin
 
-Nechta pled va sharf kerakligini, ularga nima bosish va qaysi sanaga kerakligini yozing, logotipni yuboring. Maketni bepul tayyorlaymiz va narxni hisoblab beramiz, katta buyurtmalarga — chegirma, doimiy mijozlarimizni esa sovg'alar bilan xursand qilamiz. Toshkent ichida bir kunda olib boramiz, viloyatlarga 1–3 kunda jo'natamiz. Click, Payme, naqd pul yoki hisob raqamga o'tkazma orqali to'lasa bo'ladi. Shu ranglardagi bayroqlar esa — [«Buyurtma asosida logotipli bayroqlar»](/uz/bayroq-buyurtma/) sahifasida.
+Nechta pled va sharf kerakligini, ularga nima bosish va qaysi sanaga kerakligini yozing, logotipni yuboring. Maketni bepul tayyorlaymiz va narxni hisoblab beramiz, katta buyurtmalarga — chegirma, doimiy mijozlarimizni esa sovg'alar bilan xursand qilamiz. Pledlarni 3–4 kunda, sharflarni 5–6 kunda qilamiz. Toshkent ichida bir kunda olib boramiz, viloyatlarga 1–3 kunda jo'natamiz. Click, Payme, naqd pul yoki hisob raqamga o'tkazma orqali to'lasa bo'ladi. Shu ranglardagi bayroqlar esa — [«Buyurtma asosida logotipli bayroqlar»](/uz/bayroq-buyurtma/) sahifasida.
 
 <div data-order-form></div>
