@@ -6,7 +6,7 @@ lang: uz
 pair: newyear-shop
 cover: /img/blog/newyear-shop/novogodnyaya-reklama-dlya-magazina-flagi.webp
 coverAlt: "Toshkentda do'kon uchun Yangi yil aksiyasi reklamasi: kirishda ikkita parus reklama bayrog'i — «Yangi yil aksiyasi» va «Новогодняя распродажа»"
-draft: true
+draft: false
 faq:
   - q: "Yangi yilga yangi bayroq sotib olish kerakmi?"
     a: "Yo'q, parus bayrog'ingiz bo'lsa — kerak emas. Faqat matosini almashtiramiz: konstruksiya qoladi, ommabop M uchun yangi mato esa 200 000 so'm turadi."

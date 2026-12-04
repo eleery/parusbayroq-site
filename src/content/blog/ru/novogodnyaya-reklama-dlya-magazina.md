@@ -6,7 +6,7 @@ lang: ru
 pair: newyear-shop
 cover: /img/blog/newyear-shop/novogodnyaya-reklama-dlya-magazina-flagi.webp
 coverAlt: "Новогодняя реклама для магазина в Ташкенте: два рекламных флага-паруса у входа — «Новогодняя распродажа» и «Yangi yil aksiyasi»"
-draft: true
+draft: false
 faq:
   - q: "Нужно ли покупать новый флаг к Новому году?"
     a: "Нет, если флаг-парус у вас уже стоит. Меняем только полотно: конструкция остаётся, а новое полотно для ходового M стоит 200 000 сум."
