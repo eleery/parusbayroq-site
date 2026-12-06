@@ -1,12 +1,12 @@
 ---
 title: "Logotipli bayroq: Toshkentda korporativ bayroq — bino, ofis va tadbirlar uchun"
 description: "Toshkentda buyurtma asosida logotipli bayroq: bino oldidagi flagshtok uchun klassik bayroq, ofis, kirish va tadbirlar uchun parus bayroq. Qaysi birini tanlash, logotip uzoqdan o'qilishi uchun nima qilish va narxi qancha. Maket bepul, bitta donadan."
-date: 2026-12-05
+date: 2026-12-06
 lang: uz
 pair: corporate-flag
 cover: /img/blog/corporate-flag/korporativnyy-flag-s-logotipom-ofis.webp
 coverAlt: "Toshkentda ofis oldida logotipli bayroq: bino oldidagi flagshtoklarda ikkita klassik korporativ bayroq — «Logotipingiz» va «Ваш логотип»"
-draft: true
+draft: false
 faq:
   - q: "Bino oldidagi flagshtok uchun qanday bayroq kerak?"
     a: "Klassik bayroq. Bu flagshtoksiz mato: tepasida dastaga kiygizish uchun cho'ntak, tepa va pastida esa standart flagshtokka ilish uchun ilmoqchalar bor. O'lchamni flagshtok balandligiga qarab tanlaymiz — rasmini yuboring, aytib beramiz."
