@@ -29,7 +29,7 @@ Pastda — bunday bayroq qayerda ishlaydi, o'zingiz bilan aynan nimani olib yura
 Oddiy peshlavhani devorga bir marta mahkamlashadi va u o'sha yerda qoladi. Mobil bayroq esa siz bilan birga yuradi:
 
 - **Ish kunlari o'z joyingizda.** Ertalab do'kon, kafe yoki ustaxona oldiga qo'yasiz, kechqurun ichkariga olib kirasiz — tunda bayroq ko'chada qolmaydi.
-- **Dam olish kunlari yarmarkada.** Yarmarkadagi chodirlar odatda bir-biriga o'xshaydi, xaridor esa qatorni bo'ylab yuradi va qayerda nima sotilayotganini bilmaydi. 3,7 metrli bayroq rastalar va odamlarning boshidan baland turadi, mahsulotingiz qatorning narigi chetidan ko'rinadi.
+- **Dam olish kunlari yarmarkada.** Yarmarkadagi chodirlar odatda bir-biriga o'xshaydi, xaridor esa qator bo'ylab yuradi va qayerda nima sotilayotganini bilmaydi. 3,7 metrli bayroq rastalar va odamlarning boshidan baland turadi, mahsulotingiz qatorning narigi chetidan ko'rinadi.
 - **Ko'chma savdoda.** Bog'dagi qahva aravachasi, mashinadan savdo, mavsumiy meva rastasi — bayroq bugun shu yerda savdo borligini ko'rsatadi.
 - **Tadbirlarda.** Mahalla bayrami, ochilish, ko'rgazma, korporativ: bayroq kirishda mehmonlarni kutib oladi yoki uchrashuv joyini ko'rsatadi.
 
