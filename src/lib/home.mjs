@@ -123,6 +123,12 @@ export function renderHome(lang, { blog = false, articles = [], articleText = nu
   // Text block with the main search phrases, before FAQ.
   $('#delivery').before(`<section class="seo-section"><div class="container seo__inner"><h2 class="section-title">${t.seo_title}</h2><p>${t.seo_p1}</p><p>${t.seo_p2}</p><p>${t.seo_p3}</p></div></section>`);
 
+  // Contacts: the address card opens our Yandex Maps card, and the map itself sits under the cards.
+  const addrCard = $('.contacts-grid .contact-card').filter((_, el) => $(el).find('.contact-card__label').text().trim() === t.contacts_addr_label);
+  addrCard.find('.contact-card__info').append(`<span class="contact-card__link">${t.contacts_map_link} →</span>`);
+  addrCard.replaceWith(`<a href="${CONTACTS.map}" class="contact-card" target="_blank" rel="noopener">${addrCard.html()}</a>`);
+  $('.contacts-grid').after(`<div class="contacts-map"><iframe src="${CONTACTS.mapWidget}" title="${t.contacts_map_title}" loading="lazy" allowfullscreen></iframe></div>`);
+
   // Contacts: Telegram button next to the call button.
   $('.contacts-cta a[href^="tel:"]').after(`<a href="${CONTACTS.manager}" class="btn btn--tg btn--lg" target="_blank" rel="noopener">${TG_ICON}<span>${t.contacts_tg_btn}</span></a>`);
 
@@ -131,7 +137,7 @@ export function renderHome(lang, { blog = false, articles = [], articleText = nu
     `<a href="${CONTACTS.channel}" class="social-link" target="_blank" rel="noopener" aria-label="${t.footer_channel}">${TG_ICON}</a>` +
     `<a href="${CONTACTS.instagram}" class="social-link" target="_blank" rel="noopener" aria-label="Instagram">${IG_ICON}</a>`
   );
-  $('.footer__inner').after(`<div class="container footer__legal"><span>© ${new Date().getFullYear()} Parus Bayroq · ${t.contacts_addr_value} · <a href="tel:${CONTACTS.phone}">${CONTACTS.phoneText}</a></span><a href="${p.privacy}">${t.footer_privacy}</a></div>`);
+  $('.footer__inner').after(`<div class="container footer__legal"><span>© ${new Date().getFullYear()} Parus Bayroq · <a href="${CONTACTS.map}" target="_blank" rel="noopener">${t.contacts_addr_value}</a> · <a href="tel:${CONTACTS.phone}">${CONTACTS.phoneText}</a></span><a href="${p.privacy}">${t.footer_privacy}</a></div>`);
 
   // Floating Telegram button.
   $.root().append(`<a href="${CONTACTS.manager}" class="tg-float" target="_blank" rel="noopener" aria-label="${t.contacts_tg_btn}">${TG_ICON}</a>`);
