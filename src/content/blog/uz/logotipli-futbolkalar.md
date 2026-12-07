@@ -58,7 +58,7 @@ Joylarni birga ishlatsa bo'ladi: masalan, ko'krakda kichik logotip va orqada kat
 
 ## Rasmni qanday yorqin saqlash mumkin
 
-DTF bosmali futbolkalarni teskari ag'darib, issiq emas, iliq suvda va oqartiruvchilarsiz yuvishni maslahat beramiz. Ichki tomonidan dazmollagan va dazmolni rasmning o'ziga tekkizmagan ma'qul. Shunda rasm uzoqroq yorqin va aniq qoladi.
+DTF bosmali futbolkalarni teskari ag'darib, issiq emas, iliq suvda va oqartiruvchilarsiz yuvishni maslahat beramiz. Ichki tomonidan dazmollagan va dazmolni rasmning o'ziga tekkizmagan ma'qul. Shunda rasm uzoqroq yorqin va tiniq qoladi.
 
 ## Futbolka va bayroq — bir uslubda
 
