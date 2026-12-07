@@ -83,6 +83,8 @@ export function renderHome(lang, { blog = false, articles = [], articleText = nu
     if (/^work_\d/.test(file)) alt = a.work(file.match(/\d+/)[0]);
     if (/^review_\d/.test(file)) alt = a.review();
     if (alt) $(el).attr('alt', alt);
+    // The logo icon sits next to the words «Parus Bayroq»: an empty alt keeps screen readers from saying it twice.
+    if (file === 'Logo.svg') $(el).attr('alt', '');
     const inHero = $(el).closest('.header, .hero').length > 0;
     $(el).attr('decoding', 'async');
     if (!inHero) $(el).attr('loading', 'lazy');
@@ -127,6 +129,14 @@ export function renderHome(lang, { blog = false, articles = [], articleText = nu
   const addrCard = $('.contacts-grid .contact-card').filter((_, el) => $(el).find('.contact-card__label').text().trim() === t.contacts_addr_label);
   addrCard.find('.contact-card__info').append(`<span class="contact-card__link">${t.contacts_map_link} →</span>`);
   addrCard.replaceWith(`<a href="${CONTACTS.map}" class="contact-card" target="_blank" rel="noopener">${addrCard.html()}</a>`);
+  // Calculator: tie each visible caption to its select or number field (screen readers, Lighthouse).
+  $('.calc-field').each((_, el) => {
+    const id = $(el).find('select, input').first().attr('id');
+    const label = $(el).find('label.calc-label').first();
+    if (id && label.length && !label.attr('for')) label.attr('for', id);
+  });
+  // Under the reviews: a link to leave a review on the Yandex Maps card (owner 07.12.2026).
+  $('.reviews__slider-wrap').after(`<div class="reviews__cta"><a href="${CONTACTS.mapReviews}" class="btn btn--light-outline" target="_blank" rel="noopener">${t.reviews_yandex} →</a></div>`);
   $('.contacts-grid').after(`<div class="contacts-map"><iframe src="${CONTACTS.mapWidget}" title="${t.contacts_map_title}" loading="lazy" allowfullscreen></iframe></div>`);
 
   // Contacts: Telegram button next to the call button.

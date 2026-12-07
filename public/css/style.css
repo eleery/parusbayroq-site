@@ -367,6 +367,9 @@ h1,h2,h3,h4,h5 { font-family: 'YS Display', sans-serif; line-height: 1.2; }
 .review-wrap { display: flex; flex-direction: column; flex: 0 0 280px; scroll-snap-align: start; }
 .reviews-section { padding: 48px 0; background: #111920; margin-top: 40px; }
 .reviews__slider-wrap { position: relative; margin-top: 32px; }
+.reviews__cta { display: flex; justify-content: center; margin-top: 28px; padding: 0 16px; }
+.btn--light-outline { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.35); white-space: normal; text-align: center; }
+.btn--light-outline:hover { border-color: var(--orange); color: var(--orange); }
 .reviews__nav {
   position: absolute;
   top: 50%;
