@@ -1,12 +1,12 @@
 ---
 title: "Mobil bayroq Toshkentda: yarmarka, ko'chma savdo va tadbirlar uchun"
 description: "Toshkentda mobil reklama bayrog'i: bochkadagi parus bayroq — uni yarmarkaga, ko'chma savdoga va tadbirlarga o'zingiz bilan olib borasiz. Og'irligi qancha, yangi joyda qanday o'rnatiladi, shamolda nima qilish kerak va narxi qancha. Maket bepul, bitta donadan."
-date: 2026-12-06
+date: 2026-12-07
 lang: uz
 pair: mobile-flag
 cover: /img/blog/mobile-flag/mobilnyy-flag-na-yarmarke.webp
 coverAlt: "Toshkentdagi yarmarkada mobil bayroq: asal rastasi yonida bochkalardagi ikkita parus reklama bayrog'i — «Tabiiy asal» va «Свежий мёд»"
-draft: true
+draft: false
 faq:
   - q: "Mobil bayroq qancha og'irlikda?"
     a: "Suvsiz konstruksiya taxminan 1,5 kg keladi. 22 litrli plastik bochka-asos bo'sh holda olib boriladi, joyida esa suv yoki qum bilan to'ldiriladi."
