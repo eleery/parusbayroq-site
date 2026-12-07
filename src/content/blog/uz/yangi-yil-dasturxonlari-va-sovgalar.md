@@ -1,12 +1,12 @@
 ---
 title: "Yangi yil dasturxonlari, pled va yostiqlar: Toshkentda buyurtma asosida"
 description: "Toshkentda buyurtma asosida bosmali Yangi yil dasturxonlari, pledlar, yostiqlar va futbolkalar: istalgan dizayn va o'lcham, bitta dona ham bo'ladi. Yostiq — 90 000 so'mdan, pled — 130 000 so'mdan. Oilaga va korporativ sovg'alar."
-date: 2026-12-07
+date: 2026-12-07T12:00:00Z
 lang: uz
 pair: new-year-textile
 cover: /img/blog/new-year-textile/novogodnyaya-skatert-na-prazdnichnom-stole.webp
 coverAlt: "Toshkentda buyurtma asosida tayyorlangan bug'u, archa va qor odam tasvirli Yangi yil dasturxoni palov va mandarinli bayram stolida"
-draft: true
+draft: false
 faq:
   - q: "Yangi yil dasturxonini stolim o'lchamiga qilsa bo'ladimi?"
     a: "Ha. Dasturxonlarni istalgan o'lcham va shaklda tikamiz, uzunligi va eniga cheklov yo'q. Bitta dasturxonni ham buyurtma qilsa bo'ladi — 2 kunda qilamiz. Stol o'lchamlarini yozing, narxini hisoblab beramiz."
