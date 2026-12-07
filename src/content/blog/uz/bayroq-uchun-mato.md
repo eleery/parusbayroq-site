@@ -11,7 +11,7 @@ faq:
   - q: "Parus bayroq uchun faqat mato qancha turadi?"
     a: "Konstruksiyasiz M (280×70 sm) mato 200 000 so'm turadi. Boshqa o'lchamlar uchun qoida bir xil: konstruksiyali bayroq narxidan 250 000 so'm ayiriladi."
   - q: "Yangi mato mening konstruksiyamga mos keladimi?"
-    a: "Parus bayroqni bizdan olgan bo'lsangiz, xuddi shu o'lchamdagi yangi mato o'sha konstruksiyaga kiygiziladi. Bayrog'ingiz o'lchamini yozing yoki rasmini yuboring — aytib beramiz."
+    a: "Parus bayroqni bizdan olgan bo'lsangiz, xuddi shu o'lchamdagi yangi mato o'sha konstruksiyaga kiygiziladi, pero shaklidagi mato ham. Konstruksiya boshqa kompaniyanikimi? Rasmini yuboring: katta ehtimol bilan unga ham mato qilib beramiz."
   - q: "Bochkali flagshtokni matosiz sotib olsa bo'ladimi?"
     a: "Ha, konstruksiyani alohida ham sotamiz: mahkamlagichli flagshtok va bochka 250 000 so'm turadi."
   - q: "Matoni almashtirish ko'p vaqt oladimi?"
@@ -29,9 +29,15 @@ Pastda — parus bayroq nimadan iborat, qachon bitta mato yetadi, bu qancha tura
 Parus bayroqning (uni vinder deb ham atashadi) ikki qismi bor:
 
 - **Mato** — xaridorlar ko'radigan qism. Bu sizning dizayningiz bosilgan turk bayroq to'ri: u aynan bayroqlar uchun ishlab chiqariladi va juda mustahkam. Bosma sublimatsion: bo'yoq mato tolalariga kirib, uning bir qismiga aylanadi, shuning uchun quyoshda o'chmaydi va yomg'irdan qo'rqmaydi.
-- **Konstruksiya** — mato ushlanib turadigan qism. Turkiyada ishlab chiqarilgan flagshtok ikkita metall trubka va yoysimon egiladigan yuqori sterjendan yig'iladi, u esa suv yoki qum solingan 22 litrli plastik bochkada turadi.
+- **Konstruksiya** — mato ushlanib turadigan qism. Turkiyada ishlab chiqarilgan flagshtok ikkita metall trubka va yoysimon egiladigan yuqori temirdan yig'iladi, u esa suv yoki qum solingan 22 litrli plastik bochkada turadi.
 
 Matoni flagshtokka kiygizib tortishadi, pastda esa ipchani tortib bog'lashadi — uni yechish ham xuddi shunday oson. Shuning uchun qismlar alohida ham sotiladi: bayroq narxida konstruksiya 250 000 so'm turadi. Bochka va flagshtok haqida batafsil — [«Parus bayroq uchun ustun va asos»](/uz/blog/bayroq-ustuni-va-asosi/) maqolasida.
+
+## Yangi mato konstruksiyangizga mos keladimi
+
+- **Bayroqni bizdan olgansiz.** Xuddi shu o'lchamdagi mato o'sha konstruksiyaga kiygiziladi. Shaklini o'zgartirmoqchimisiz — pero shaklidagi mato ham parus konstruksiyasiga mos keladi.
+- **Boshqa o'lchamdagi mato.** Kiygizsa bo'ladi, lekin odatda chiroyli ko'rinmaydi. Matoni konstruksiya o'lchamiga qarab olgan yaxshi, ikkilansangiz — aytib beramiz.
+- **Konstruksiya boshqa kompaniyaniki.** Katta ehtimol bilan unga ham mato qilib bera olamiz. Bizga yozing va konstruksiya rasmini yuboring — gaplashib, sinab ko'ramiz.
 
 ## Qachon bitta mato yetadi
 
@@ -52,7 +58,7 @@ Kartochkalarda — konstruksiyasi bilan bayroq narxlari. Konstruksiyasiz mato 25
 
 ## Alohida flagshtok, matosiz
 
-Konstruksiyani — mahkamlagichli flagshtok va bochkani — alohida ham, 250 000 so'mga sotamiz. U matongiz bor-u, konstruksiya yetmay qolganda kerak bo'ladi: masalan, matolarni navbat bilan almashtirish o'rniga ikkita bayroqni birdaniga qo'ymoqchisiz yoki eski konstruksiya shikastlangan, mato esa hali butun.
+Konstruksiyani — mahkamlagichli flagshtok va bochkani — alohida ham, 250 000 so'mga sotamiz. U matongiz bor-u, konstruksiya yetmay qolganda kerak bo'ladi: masalan, matolarni navbat bilan almashtirish o'rniga ikkita bayroqni birdaniga qo'ymoqchisiz yoki eski konstruksiya shikastlangan, mato esa hali butun. Bitta detal — yuqori temir, trubka yoki bochka — singan bo'lsa, uni alohida ham sotib olsa bo'ladi.
 
 Konstruksiya 15 m/s gacha shamolga chidaydi: kuchli shamolda flagshtok sinmaydi, prujinadek egiladi, suv yoki qum solingan bochka esa mustahkam turadi. M mato bilan yig'ilgan bayroqning balandligi taxminan 3,7 metr, suvsiz konstruksiya esa taxminan 1,5 kg keladi — uni yangi joyga olib borish oson. Qayta sotuvchilarda arzonroq bo'lishi mumkin, lekin odatda asos hisobiga: bochka o'rniga u yerda krestovina bo'ladi, u esa shamolda beqaror.
 
@@ -67,6 +73,6 @@ Bu taxminan 2 daqiqa oladi va asbobsiz qilinadi. Eski matoni yuvsa bo'ladi — f
 
 ## Qanday buyurtma qilish mumkin
 
-Bayrog'ingiz o'lchamini va nima kerakligini yozing: faqat mato, konstruksiyali mato yoki alohida konstruksiya. Logotip yoki eski maketni yuboring: u odatda yozishmamizda qoladi, bo'lmasa — dizayner bepul yangisini qiladi. Bosishni faqat siz «ha» deganingizdan keyin boshlaymiz. 2–3 kunda qilamiz, shoshilinch bo'lsa — bir-ikki soatda. Toshkent ichida bir kunda olib boramiz, viloyatlarga 1–3 kunda jo'natamiz. Click, Payme, naqd pul yoki hisob raqamga o'tkazma orqali to'lasa bo'ladi. Katta buyurtmalarga — chegirma, doimiy mijozlarimizni esa sovg'alar bilan xursand qilamiz. Bayroqlarning hamma turlari — [«Buyurtma asosida logotipli bayroqlar»](/uz/bayroq-buyurtma/) sahifasida.
+Bayrog'ingiz o'lchamini va nima kerakligini yozing: faqat mato, konstruksiyali mato yoki alohida konstruksiya. Logotip yoki eski maketni yuboring: u odatda yozishmamizda qoladi, bo'lmasa — dizayner bepul yangisini qiladi. Bosishni faqat siz «ha» deganingizdan keyin boshlaymiz. 2–3 kunda qilamiz, shoshilinch bo'lsa — bir-ikki soatda. Toshkent ichida bir kunda olib boramiz, viloyatlarga 1–3 kunda jo'natamiz. Konstruksiyasiz bitta matoni istalgan viloyatga BTS orqali jo'natamiz — taxminan 15 000 so'm. Click, Payme, naqd pul yoki hisob raqamga o'tkazma orqali to'lasa bo'ladi. Katta buyurtmalarga — chegirma, doimiy mijozlarimizni esa sovg'alar bilan xursand qilamiz. Bayroqlarning hamma turlari — [«Buyurtma asosida logotipli bayroqlar»](/uz/bayroq-buyurtma/) sahifasida.
 
 <div data-order-form></div>

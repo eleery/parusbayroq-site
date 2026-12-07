@@ -37,7 +37,7 @@ Oddiy peshlavha 3 mln so'mdan boshlanadi va bir joyda turadi. Konstruksiyali M p
 
 ## Mobil flagshtok: o'zingiz bilan nimani olib yurasiz
 
-To'plam oddiy. Turkiyada ishlab chiqarilgan flagshtok ikkita metall trubka va yoysimon egiladigan yuqori sterjendan yig'iladi. Mahkamlagich flagshtokni asosda — 22 litrli mustahkam plastik bochkada ushlab turadi. Matoni flagshtokka kiygizib tortishadi, pastda esa ipchani tortib bog'lashadi.
+To'plam oddiy. Turkiyada ishlab chiqarilgan flagshtok ikkita metall trubka va yoysimon egiladigan yuqori temirdan yig'iladi. Mahkamlagich flagshtokni asosda — 22 litrli mustahkam plastik bochkada ushlab turadi. Matoni flagshtokka kiygizib tortishadi, pastda esa ipchani tortib bog'lashadi.
 
 Suvsiz bularning hammasi taxminan 1,5 kg keladi, shuning uchun bayroqni mashinada olib yurish oson. Bochka bo'sh holda boradi, joyida esa unga suv quyiladi. Joyida suv bo'lmasa, o'zingiz bilan kanistrda olib boring yoki bochkaga qum soling. Qishda, sovuq tushganda, qum hatto qulayroq: suv muzlab qolishi mumkin.
 
