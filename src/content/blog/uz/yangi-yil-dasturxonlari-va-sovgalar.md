@@ -68,7 +68,7 @@ Yangi yil rasmli futbolkalar — archa yonidagi oilaviy surat, korporativ yoki b
 
 ![Toshkentda buyurtma asosida bosmali Yangi yil futbolkalari: qor parchalari va «Yangi yil muborak!», echki bolasi «2027», gnom «С Новым годом!» va archa sharlarini ushlagan Qorbobo qo'llari](/img/blog/new-year-textile/novogodnie-futbolki-dlya-komandy.webp "To'rtta futbolka — to'rtta Yangi yil dizayni. Butun jamoaga bir xil qilsa ham bo'ladi")
 
-Futbolkalarni o'zimiz ishlab chiqaramiz, 100% paxtadan, DTF bosma esa yorqin va aniq. Bosmali futbolkani bir kunda qilamiz, narxi — 65 000 so'mdan. Donalab oq va qora futbolkalar qilamiz, boshqa ranglar — ulgurji buyurtmada. O'lchamlar: bolalar uchun 98 dan 140 sm gacha, kattalar uchun S dan 5XL gacha — bir xil futbolkalarni butun oilaga, boladan bobogacha qilsa bo'ladi. Batafsil — [«Toshkentda buyurtma asosida logotipli futbolkalar»](/uz/blog/logotipli-futbolkalar/) maqolasida.
+Futbolkalarni o'zimiz ishlab chiqaramiz, 100% paxtadan, DTF bosma esa yorqin va tiniq. Bosmali futbolkani bir kunda qilamiz, narxi — 65 000 so'mdan. Donalab oq va qora futbolkalar qilamiz, boshqa ranglar — ulgurji buyurtmada. O'lchamlar: bolalar uchun 98 dan 140 sm gacha, kattalar uchun S dan 5XL gacha — bir xil futbolkalarni butun oilaga, boladan bobogacha qilsa bo'ladi. Batafsil — [«Toshkentda buyurtma asosida logotipli futbolkalar»](/uz/blog/logotipli-futbolkalar/) maqolasida.
 
 ## Yangi yilga nima sovg'a qilish mumkin: tekstildan g'oyalar
 
