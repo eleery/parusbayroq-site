@@ -1,38 +1,40 @@
 ---
-title: "Yangi yil dasturxonlari, pledlar va yostiqlar: Toshkentda uy uchun bezak va sovg'alar"
-description: "Toshkentda buyurtma asosida bosmali Yangi yil dasturxonlari, pledlar, yostiqlar va futbolkalar: istalgan dizayn va o'lcham, bitta dona ham bo'ladi. Yostiq — 90 000 so'mdan, pled — 130 000 so'mdan, futbolka — 65 000 so'mdan. Uy uchun bezak, yaqinlarga va korporativ sovg'alar."
+title: "Yangi yil dasturxonlari, pled va yostiqlar: Toshkentda buyurtma asosida"
+description: "Toshkentda buyurtma asosida bosmali Yangi yil dasturxonlari, pledlar, yostiqlar va futbolkalar: istalgan dizayn va o'lcham, bitta dona ham bo'ladi. Yostiq — 90 000 so'mdan, pled — 130 000 so'mdan. Oilaga va korporativ sovg'alar."
 date: 2026-12-07
 lang: uz
 pair: new-year-textile
 cover: /img/blog/new-year-textile/novogodnyaya-skatert-na-prazdnichnom-stole.webp
-coverAlt: "Toshkentdagi xonadonda palov va mandarinli bayram stolida bug'u, archa va qor odam tasvirli Yangi yil dasturxoni"
+coverAlt: "Toshkentda buyurtma asosida tayyorlangan bug'u, archa va qor odam tasvirli Yangi yil dasturxoni palov va mandarinli bayram stolida"
 draft: true
 faq:
+  - q: "Yangi yil dasturxonini stolim o'lchamiga qilsa bo'ladimi?"
+    a: "Ha. Dasturxonlarni istalgan o'lcham va shaklda tikamiz, uzunligi va eniga cheklov yo'q. Bitta dasturxonni ham buyurtma qilsa bo'ladi — 2 kunda qilamiz. Stol o'lchamlarini yozing, narxini hisoblab beramiz."
   - q: "Yangi yil dasturxonlari qaysi matodan?"
     a: "Yuqori grammajli Oksforddan: mato jinsiga o'xshaydi va juda mustahkam. Dasturxonni xohlagancha yuvsa bo'ladi — bosma o'chmaydi va rangini yo'qotmaydi. Faqat kuchli oqartiruvchilarsiz."
-  - q: "Bitta dasturxon, bitta pled yoki bitta futbolka buyurtma qilsa bo'ladimi?"
-    a: "Ha. Istalgan o'lchamdagi dasturxon, pled, yostiq va futbolkani bitta dona ham buyurtma qilsa bo'ladi. Sharflarni 40 donadan qilamiz."
-  - q: "Yangi yil tekstili qancha turadi?"
+  - q: "Yangi yil pledlari, yostiqlari va futbolkalari qancha turadi?"
     a: "Bosmali futbolka — 65 000 so'mdan, jildli yostiq — 90 000 so'mdan, alohida jild — 50 000 so'mdan, 100 × 150 sm pled — 130 000 so'mdan. Dasturxon narxi o'lchami va soniga bog'liq — hisoblab beramiz. Katta buyurtmalarga — chegirma."
+  - q: "Futbolkalarga har xil dizayn bossa bo'ladimi?"
+    a: "Ha. Futbolkani bitta ham buyurtma qilsa bo'ladi, shuning uchun har kimga o'z rasmini bosish mumkin: qor parchalari, yil ramzi, ism yoki tabrik. Butun jamoaga bir xil qilsa ham bo'ladi."
   - q: "Yangi yilga ulgurish uchun qachon buyurtma qilish kerak?"
     a: "Futbolkani bir kunda, dasturxonni 2 kunda, yostiqni taxminan 3 kunda, pledni 3–4 kunda qilamiz. Maketni bemalol tasdiqlash va buyurtmani bayramgacha olish uchun dekabrning birinchi yarmida yozgan ma'qul."
   - q: "O'z dizaynimni qilsa bo'ladimi?"
     a: "Ha. Rasmlarda — Yangi yil dizaynlariga misollar, lekin istalgan narsani bossa bo'ladi: qor parchalari, bug'ular, tabrik, ism, oilaviy surat yoki kompaniya logotipi. Maketni dizayner bepul tayyorlaydi."
 ---
 
-Bosmali Yangi yil dasturxonlari, pledlar va yostiqlar — uyni bayramona qilish va javonga olib qo'yilmaydigan sovg'a topishning eng oson yo'li. Toshkentda Yangi yil tekstilini buyurtma asosida bosamiz: istalgan o'lchamdagi dasturxonlar, dekorativ yostiqlar, issiq pledlar va butun oila yoki jamoa uchun futbolkalar. Dizayn istalgan — qor parchalari, bug'ular, archalar, tabrik, ism yoki kompaniya logotipi, maketni esa dizayner bepul tayyorlaydi. Bitta buyumni ham buyurtma qilsa bo'ladi.
+Buyurtma asosida Yangi yil dasturxonlari, pledlar va yostiqlar — uyni bayramona qilish va javonga olib qo'yilmaydigan Yangi yil sovg'asini topishning eng oson yo'li. Toshkentda Yangi yil tekstilini bosamiz: istalgan o'lchamdagi dasturxonlar, dekorativ yostiqlar, issiq pledlar va butun oila yoki jamoa uchun bosmali futbolkalar. Do'kondagi tayyor buyumlardan farqli o'laroq, hammasini sizga moslab qilamiz: dasturxon — aynan stolingizga, dizayn — xohlaganingizcha, qor parchalari va bug'ulardan tortib ism yoki kompaniya logotipigacha. Maketni dizayner bepul tayyorlaydi, bitta buyumni ham buyurtma qilsa bo'ladi.
 
-Pastda — bayramga nima qilsa bo'ladi, bu qancha turadi, necha kun oladi va aniq ulgurish uchun qachon buyurtma qilish kerak.
+Pastda — bayramga nima qilsa bo'ladi, oila, hamkasblar va mijozlarga qanday sovg'a tanlash, bu qancha turadi va aniq ulgurish uchun qachon buyurtma qilish kerak.
 
-## Yangi yil dasturxonlari: ortiqcha tashvishsiz bayram stoli
+## Buyurtma asosida Yangi yil dasturxonlari: stolingizga va o'z dizayningiz bilan
 
 Dasturxon — bayram stolidagi eng katta buyum, kayfiyatni ham aynan u beradi. Yangi yil dasturxonini yozdingiz — stol gulchambar va shamlarsiz ham bayramona ko'rinadi.
 
-Dasturxonlarni yuqori grammajli Oksford matosiga bosamiz: u jinsiga o'xshaydi va juda mustahkam — uni yirtish juda qiyin. Ranglar yorqin chiqadi, mayda detallar — qor parchalari, naqshlar, novdalar — esa aniq. O'lchami va shakli istalgan: to'rt kishilik oshxona stoliga ham, butun oila uchun uzun stolga ham — uzunligi va eniga cheklov yo'q.
+Dasturxonlarni yuqori grammajli Oksford matosiga bosamiz: u jinsiga o'xshaydi va juda mustahkam — uni yirtish juda qiyin. Ranglar yorqin chiqadi, mayda detallar — qor parchalari, naqshlar, novdalar — esa aniq. O'lchami va shakli istalgan: to'rt kishilik oshxona stoliga ham, butun oila uchun uzun stolga ham — uzunligi va eniga cheklov yo'q. Do'kondagi tayyor dasturxon goh stoldan kalta, goh polgacha osilib turadi, biznikini esa o'lchamlaringiz bo'yicha tikamiz.
 
 ![Toshkentda choynak, mandarin va anor qo'yilgan oshxona stolidagi ko'k fonda qor parchali Yangi yil dasturxoni](/img/blog/new-year-textile/skatert-so-snezhinkami-na-kuhne.webp "Qor parchali ko'k dasturxon — ertalabki choyga ham, bayram stoliga ham")
 
-Dizayn uchun bir nechta g'oya:
+Yangi yil dasturxoni dizayni uchun bir nechta g'oya:
 
 - **Klassika:** qizil, yashil va oq ranglarda bug'ular, archalar, qor odam va skandinav naqshi — maqola boshidagi rasmdagidek.
 - **Qor parchali ko'k** — faqat bayramda emas, butun yanvar davomida ham o'rinli bo'lgan sokin qishki variant.
@@ -45,7 +47,7 @@ Bayramdan keyin dasturxonni xohlagancha yuvsa bo'ladi: Oksford dog'lardan oson t
 
 Dasturxonni 2 kunda qilamiz. Narxi o'lchami va soniga bog'liq: stol o'lchamlarini yozing — hisoblab beramiz. Mato haqida va o'lchamni qanday hisoblash haqida batafsil — [«Kafe, restoran va tadbirlar uchun logotipli dasturxonlar»](/uz/blog/logotipli-dasturxonlar/) maqolasida.
 
-## Bir uslubdagi pled va yostiqlar
+## Bosmali Yangi yil pledlari va yostiqlari
 
 Divandagi Yangi yil pledi va bir juft bayram yostig'i xonani har qanday gulchambardan tezroq o'zgartiradi. Pledlarni to'liq rangli bosmali issiq flisdan qilamiz, pledni ikki tomonidan ham bossa bo'ladi. Yostiqlar — Oksforddan: ular quyoshda o'chmaydi, rangini yo'qotmaydi va bemalol yuviladi.
 
@@ -55,25 +57,37 @@ Yostiqni jildi bilan birga buyurtma qilib, keyin faqat jildlarni olish qulay: ba
 
 100 × 150 sm pled 130 000 so'mdan turadi, uni 3–4 kunda qilamiz. Jildli yostiq — 90 000 so'mdan, alohida jild — 50 000 so'mdan, taxminan 3 kunda qilamiz. Pled va yostiqni bitta dona ham buyurtma qilsa bo'ladi.
 
-## Oila va jamoa uchun Yangi yil futbolkalari
+## Oila va jamoa uchun bosmali Yangi yil futbolkalari
 
-Bir xil futbolkalar — archa yonidagi oilaviy surat, korporativ yoki bayram kunlari ishlaydigan jamoa uchun quvnoq g'oya. Futbolkalarni o'zimiz ishlab chiqaramiz, 100% paxtadan, DTF bosma esa yorqin va aniq.
+Yangi yil rasmli futbolkalar — archa yonidagi oilaviy surat, korporativ yoki bayram kunlari ishlaydigan jamoa uchun quvnoq g'oya. Futbolkani bitta ham buyurtma qilsa bo'ladi, shuning uchun rasmlar bir xil bo'lishi shart emas: har kimga — o'z dizayni. Pastdagi rasmda to'rtta variant:
 
-![Toshkentdagi ofis xodimlari Yangi yil archasi yonida «Yangi yil muborak!» yozuvli va qor parchali bir xil qora futbolkalarda](/img/blog/new-year-textile/novogodnie-futbolki-dlya-komandy.webp "Korporativga bir xil futbolkalar: butun jamoaga bitta yozuv")
+- qor parchalari va «Yangi yil muborak!» yozuvi;
+- Yangi yil qalpoqchasidagi echki bolasi va «2027» — Sharq kalendari bo'yicha 2027-yil Echki yili;
+- sovg'a ushlagan gnom va «С Новым годом!»;
+- archa sharlarini ushlagan Qorbobo qo'llari.
 
-Bosmali futbolkani bir kunda qilamiz, narxi — 65 000 so'mdan. Donalab oq va qora futbolkalar qilamiz, boshqa ranglar — ulgurji buyurtmada. O'lchamlar: bolalar uchun 98 dan 140 sm gacha, kattalar uchun S dan 5XL gacha — bir xil futbolkalarni butun oilaga, boladan bobogacha qilsa bo'ladi. Batafsil — [«Toshkentda buyurtma asosida logotipli futbolkalar»](/uz/blog/logotipli-futbolkalar/) maqolasida.
+![Toshkentda buyurtma asosida bosmali Yangi yil futbolkalari: qor parchalari va «Yangi yil muborak!», echki bolasi «2027», gnom «С Новым годом!» va archa sharlarini ushlagan Qorbobo qo'llari](/img/blog/new-year-textile/novogodnie-futbolki-dlya-komandy.webp "To'rtta futbolka — to'rtta Yangi yil dizayni. Butun jamoaga bir xil qilsa ham bo'ladi")
 
-## Yangi yilga korporativ sovg'alar
+Futbolkalarni o'zimiz ishlab chiqaramiz, 100% paxtadan, DTF bosma esa yorqin va aniq. Bosmali futbolkani bir kunda qilamiz, narxi — 65 000 so'mdan. Donalab oq va qora futbolkalar qilamiz, boshqa ranglar — ulgurji buyurtmada. O'lchamlar: bolalar uchun 98 dan 140 sm gacha, kattalar uchun S dan 5XL gacha — bir xil futbolkalarni butun oilaga, boladan bobogacha qilsa bo'ladi. Batafsil — [«Toshkentda buyurtma asosida logotipli futbolkalar»](/uz/blog/logotipli-futbolkalar/) maqolasida.
 
-Logotipli pled, yostiq yoki futbolka — tortmaga olib qo'yilmaydigan, ishlatiladigan sovg'a. Xodimlarga logotip va tabrikli pled, mijozlarga firma ranglaridagi yostiq sovg'a qilsa bo'ladi. Bitta pled buyurtmasida har kimga o'z dizaynini — ismi yoki surati bilan qilsa bo'ladi. Yana bir variant — logotipli sharflar: 45 000 so'mdan, 40 donadan 5–6 kunda qilamiz. Bunday sovg'alar haqida batafsil — [«Logotipli pled va sharflar»](/uz/blog/logotipli-pled-va-sharflar/) maqolasida.
+## Yangi yilga nima sovg'a qilish mumkin: tekstildan g'oyalar
+
+- **Ota-ona va oilaga** — bayram stoli uchun Yangi yil dasturxoni yoki oilaviy suratli issiq pled.
+- **Bolalarga** — ismi yozilgan futbolka yoki o'zi chizgan rasmli yostiq.
+- **Hamkasblarga** — korporativ uchun futbolkalar: bir xil yoki har kimga o'zinikini.
+- **Mijoz va hamkorlarga** — logotip va tabrikli pled yoki yostiq.
+
+## Yangi yilga logotipli korporativ sovg'alar
+
+Logotipli pled, yostiq yoki futbolka — tortmaga olib qo'yilmaydigan, ishlatiladigan korporativ sovg'a. Xodimlarga logotip va tabrikli pled, mijozlarga firma ranglaridagi yostiq sovg'a qilsa bo'ladi. Bitta pled buyurtmasida har kimga o'z dizaynini — ismi yoki surati bilan qilsa bo'ladi. Yana bir variant — logotipli sharflar: 45 000 so'mdan, 40 donadan 5–6 kunda qilamiz. Bunday sovg'alar haqida batafsil — [«Logotipli pled va sharflar»](/uz/blog/logotipli-pled-va-sharflar/) maqolasida.
 
 Korporativning o'zi uchun banket stollariga dasturxonlar qilamiz — Yangi yil dizaynida yoki kompaniyaning firma ranglarida.
 
-![Toshkentdagi ofisda korporativda archa gulchambari va oltinrang qor parchali qizil Yangi yil dasturxonlari yozilgan banket stoli](/img/blog/new-year-textile/skaterti-na-korporative.webp "Korporativ uchun dasturxonlar: hamma stollarga bitta dizayn")
+![Toshkentdagi ofisda korporativda banket stolidagi archa gulchambari va oltinrang qor parchali Yangi yil dasturxonlari](/img/blog/new-year-textile/skaterti-na-korporative.webp "Korporativ uchun dasturxonlar: hamma stollarga bitta dizayn")
 
 Do'koningiz yoki kafengiz bo'lsa, bayramga kirish oldidagi bayroqni ham yangilasa bo'ladi: konstruksiya qoladi, eng ommabop M parus bayroq uchun yangi mato esa 200 000 so'm turadi. Bu qanday ishlashi — [«Parus bayroq uchun mato»](/uz/blog/bayroq-uchun-mato/) maqolasida, bayram aksiyasi uchun g'oyalar esa — [«Yangi yil aksiyasi: do'kon uchun bayroq reklamasi»](/uz/blog/yangi-yil-aksiyasi-uchun-bayroqlar/) maqolasida.
 
-## Yangi yilga ulgurish uchun qachon buyurtma qilish kerak
+## Muddat va narxlar: Yangi yil tekstilini qachon buyurtma qilish kerak
 
 | Nima | Muddat | Narx |
 |---|---|---|
