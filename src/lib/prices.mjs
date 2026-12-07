@@ -26,11 +26,13 @@ export const CONSTRUCTION = 250000;
 // Owner 02.12.2026, starting prices quoted in the blog text: pillow with a pillowcase, pillowcase alone,
 // apron, picture on a wooden frame, curtain set 2.90 x 3 m, bean bag.
 // Owner 03.12.2026: fleece plaid 100 x 150 cm and a printed scarf, starting prices quoted in the blog text.
+// Owner 07.12.2026: tablecloth for a table for 4-6 people and an oversize T-shirt, starting prices quoted in the blog text.
 export const TEXTILE = {
   coolerCover: 105000, tshirtFrom: 65000,
   pillowFrom: 90000, pillowcaseFrom: 50000, apronFrom: 85000,
   pictureFrom: 120000, curtainSetFrom: 400000, beanBagFrom: 700000,
   plaidFrom: 130000, scarfFrom: 45000,
+  tableclothFrom: 120000, tshirtOversizeFrom: 135000,
 };
 export const DELIVERY = { kit: { tashkent: 25000, regions: 35000 }, flat: { tashkent: 15000, regions: 20000 } };
 export function calcData() {
