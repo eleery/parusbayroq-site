@@ -6,7 +6,7 @@ lang: uz
 pair: canvas-only
 cover: /img/blog/canvas-only/novoe-polotno-dlya-flaga-parusa.webp
 coverAlt: "Toshkentda kiyim do'koni oldida parus bayroq uchun yangi mato: eski bochkali konstruksiyalardagi ikkita reklama bayrog'i — «Yangi kolleksiya» va «Новая коллекция»"
-draft: true
+draft: false
 faq:
   - q: "Parus bayroq uchun faqat mato qancha turadi?"
     a: "Konstruksiyasiz M (280×70 sm) mato 200 000 so'm turadi. Boshqa o'lchamlar uchun qoida bir xil: konstruksiyali bayroq narxidan 250 000 so'm ayiriladi."
