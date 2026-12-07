@@ -17,7 +17,7 @@ faq:
   - q: "Yangi yilga ulgurish uchun qachon buyurtma qilish kerak?"
     a: "Futbolkani bir kunda, dasturxonni 2 kunda, yostiqni taxminan 3 kunda, pledni 3–4 kunda qilamiz. Maketni bemalol tasdiqlash va buyurtmani bayramgacha olish uchun dekabrning birinchi yarmida yozgan ma'qul."
   - q: "O'z dizaynimni qilsa bo'ladimi?"
-    a: "Ha. Rasmlarda — Yangi yil dizaynlariga misollar, bosish mumkin bo'lgan narsa esa istalgancha: qor parchalari, bug'ular, tabrik, ism, oilaviy surat yoki kompaniya logotipi. Maketni dizayner bepul tayyorlaydi."
+    a: "Ha. Rasmlarda — Yangi yil dizaynlariga misollar, lekin istalgan narsani bossa bo'ladi: qor parchalari, bug'ular, tabrik, ism, oilaviy surat yoki kompaniya logotipi. Maketni dizayner bepul tayyorlaydi."
 ---
 
 Bosmali Yangi yil dasturxonlari, pledlar va yostiqlar — uyni bayramona qilish va javonga olib qo'yilmaydigan sovg'a topishning eng oson yo'li. Toshkentda Yangi yil tekstilini buyurtma asosida bosamiz: istalgan o'lchamdagi dasturxonlar, dekorativ yostiqlar, issiq pledlar va butun oila yoki jamoa uchun futbolkalar. Dizayn istalgan — qor parchalari, bug'ular, archalar, tabrik, ism yoki kompaniya logotipi, maketni esa dizayner bepul tayyorlaydi. Bitta buyumni ham buyurtma qilsa bo'ladi.
@@ -61,7 +61,7 @@ Bir xil futbolkalar — archa yonidagi oilaviy surat, korporativ yoki bayram kun
 
 ![Toshkentdagi ofis xodimlari Yangi yil archasi yonida «Yangi yil muborak!» yozuvli va qor parchali bir xil qora futbolkalarda](/img/blog/new-year-textile/novogodnie-futbolki-dlya-komandy.webp "Korporativga bir xil futbolkalar: butun jamoaga bitta yozuv")
 
-Bosmali futbolkani bir kunda qilamiz, narxi — 65 000 so'mdan. Donalab oq va qora futbolkalar qilamiz, boshqa ranglar — ulgurji buyurtmada. O'lchamlar: bolalar uchun 98 dan 140 sm gacha, kattalar uchun S dan 5XL gacha — bir xil futbolkalarni butun oilaga, boladan buvagacha qilsa bo'ladi. Batafsil — [«Toshkentda buyurtma asosida logotipli futbolkalar»](/uz/blog/logotipli-futbolkalar/) maqolasida.
+Bosmali futbolkani bir kunda qilamiz, narxi — 65 000 so'mdan. Donalab oq va qora futbolkalar qilamiz, boshqa ranglar — ulgurji buyurtmada. O'lchamlar: bolalar uchun 98 dan 140 sm gacha, kattalar uchun S dan 5XL gacha — bir xil futbolkalarni butun oilaga, boladan bobogacha qilsa bo'ladi. Batafsil — [«Toshkentda buyurtma asosida logotipli futbolkalar»](/uz/blog/logotipli-futbolkalar/) maqolasida.
 
 ## Yangi yilga korporativ sovg'alar
 
