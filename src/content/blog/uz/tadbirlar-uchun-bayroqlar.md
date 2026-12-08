@@ -11,7 +11,7 @@ faq:
   - q: "Tadbirga bayroqlarni necha kun oldin buyurtma qilish kerak?"
     a: "Odatdagi muddat — 2–3 kun, shuning uchun oldinroq yozgan yaxshi. Bayroq ko'p bo'lsa, katta partiya muddatini hisob bilan birga aytamiz. Juda shoshilinch bo'lsa — bir-ikki soatda qilamiz."
   - q: "Parus bayroqni ko'rgazma zaliga qo'ysa bo'ladimi?"
-    a: "Ha. Bochkaga joyida suv yoki qum solinadi. Konstruksiyasi bilan M bayroqning balandligi 3,7 metr; shift past bo'lsa yoki tashkilotchi stenddagi balandlikni cheklasa, XS va S o'lchamlari to'g'ri keladi."
+    a: "Ha, ko'chadagi o'sha bochkaga: unga joyida suv yoki qum solinadi. Konstruksiyasi bilan M bayroqning balandligi 3,7 metr; shift past bo'lsa yoki tashkilotchi stenddagi balandlikni cheklasa, XS va S o'lchamlari to'g'ri keladi."
   - q: "Keyingi tadbirda bayroqlardan boshqa dizayn bilan foydalansa bo'ladimi?"
     a: "Ha. Konstruksiya qoladi, faqat mato almashtiriladi: konstruksiyasiz yangi M mato 200 000 so'm turadi va o'sha flagshtokka kiygiziladi."
   - q: "Bayroqqa homiylar logotiplarini qo'ysa bo'ladimi?"
@@ -36,7 +36,7 @@ Ko'rgazmada o'nlab stendlar bir qatorda turadi, odamlar esa yo'lak bo'ylab yurad
 
 Nimaga e'tibor berish kerak:
 
-- **Balandlik.** Konstruksiyasi bilan M bayroq — 3,7 metr, shifti baland ko'rgazma zali uchun aynan shunisi kerak. Shift past bo'lsa yoki tashkilotchi stenddagi balandlikni cheklasa, XS yoki S olishadi. Balandlik va qoidalarni tashkilotchidan oldindan so'rab oling.
+- **Balandlik.** Konstruksiyasi bilan M bayroq — 3,7 metr, shifti baland ko'rgazma zali uchun aynan shunisi kerak. Shift past bo'lsa yoki tashkilotchi stenddagi balandlikni cheklasa, XS yoki S olishadi. Balandlik va qoidalarni tashkilotchidan oldindan so'rab oling. Zalda ham bayroq ko'chadagi o'sha bochkada turadi.
 - **Yozuv.** Bir-ikkita katta so'z va logotip: «Yangi kolleksiya», «Ko'rgazmada chegirma», kompaniya nomi. Mayda yozuvni yo'lakdan hech kim o'qimaydi.
 - **Stol.** Logotipli polgacha dasturxon stol oyoqlarini va tagidagi qutilarni yopib turadi. Uning o'lchamini qanday hisoblash — [«Kafe, restoran va tadbirlar uchun logotipli dasturxonlar»](/uz/blog/logotipli-dasturxonlar/) maqolasida.
 
@@ -75,6 +75,6 @@ Narx — konstruksiyasi bilan: flagshtok, bochka va bosilgan mato. Tadbirga odat
 
 ## Qanday buyurtma qilish mumkin
 
-Qanday tadbir, qachon bo'lishini va nechta bayroq kerakligini yozing, logotipni yuboring — o'zingiznikini va, bayroqda bo'lsa, homiylarnikini ham. Fayl bo'lmasa, rasm yoki skrinshot ham bo'ladi: dizayner bepul chiroyli maket tayyorlaydi, bosishni esa faqat siz «ha» deganingizdan keyin boshlaymiz. Bitta dizaynni ikki tilda qilsa bo'ladi. Tadbirdan kamida 2–3 kun oldin buyurtma bering; juda shoshilinch bo'lsa — bir-ikki soatda qilamiz. Toshkent ichida bir kunda olib boramiz, viloyatlarga 1–3 kunda jo'natamiz. Click, Payme, naqd pul yoki hisob raqamga o'tkazma orqali to'lasa bo'ladi. Doimiy mijozlarimizni sovg'alar bilan xursand qilamiz. Bayroqlarning hamma turlari — [«Buyurtma asosida logotipli bayroqlar»](/uz/bayroq-buyurtma/) sahifasida.
+Ko'rgazma va marafonlar uchun bayroqlarni ko'p marta qilganmiz. Qanday tadbir, qachon bo'lishini va nechta bayroq kerakligini yozing, logotipni yuboring — o'zingiznikini va, bayroqda bo'lsa, homiylarnikini ham. Fayl bo'lmasa, rasm yoki skrinshot ham bo'ladi: dizayner bepul chiroyli maket tayyorlaydi, bosishni esa faqat siz «ha» deganingizdan keyin boshlaymiz. Bitta dizaynni ikki tilda qilsa bo'ladi. Tadbirdan kamida 2–3 kun oldin buyurtma bering; juda shoshilinch bo'lsa — bir-ikki soatda qilamiz. Toshkent ichida bir kunda olib boramiz, viloyatlarga 1–3 kunda jo'natamiz. Kerak bo'lsa, bayroqlarni maydonga olib borib o'rnatib beramiz — qo'shimcha to'lov evaziga. Click, Payme, naqd pul yoki hisob raqamga o'tkazma orqali to'lasa bo'ladi. Doimiy mijozlarimizni sovg'alar bilan xursand qilamiz. Bayroqlarning hamma turlari — [«Buyurtma asosida logotipli bayroqlar»](/uz/bayroq-buyurtma/) sahifasida.
 
 <div data-order-form></div>
