@@ -1,12 +1,12 @@
 ---
-title: "Toshkentda tadbirlar uchun bayroqlar: ko'rgazma, yugurish musobaqasi, bayramlar"
-description: "Toshkentda tadbirlar uchun bayroqlar: ko'rgazma, yugurish musobaqasi, bayram yoki korporativda nima qo'yish kerak, bayroqlarni qayerga joylashtirish va qaysi o'lchamni olish. Konstruksiyali M parus bayroq — 450 000 so'm, 2 daqiqada o'rnatiladi. Maket bepul, bitta donadan."
+title: "Toshkentda tadbirlar uchun bayroqlar: ko'rgazma, marafon, bayramlar"
+description: "Toshkentda tadbirlar uchun bayroqlar: ko'rgazma, marafon, bayram yoki korporativda nima qo'yish kerak, bayroqlarni qayerga joylashtirish va qaysi o'lchamni olish. Konstruksiyali M parus bayroq — 450 000 so'm, 2 daqiqada o'rnatiladi. Maket bepul, bitta donadan."
 date: 2026-12-08
 lang: uz
 pair: event-flags
 cover: /img/blog/event-flags/flagi-dlya-meropriyatiy-start-zabega.webp
-coverAlt: "Tadbirlar uchun bayroqlar: Toshkent bog'idagi yugurish musobaqasi start chizig'ida bochkalardagi ikkita parus reklama bayrog'i — «Marra» va «Старт»"
-draft: true
+coverAlt: "Tadbirlar uchun bayroqlar: Toshkent bog'idagi marafon start chizig'ida bochkalardagi ikkita parus reklama bayrog'i — «Marra» va «Старт»"
+draft: false
 faq:
   - q: "Tadbirga bayroqlarni necha kun oldin buyurtma qilish kerak?"
     a: "Odatdagi muddat — 2–3 kun, shuning uchun oldinroq yozgan yaxshi. Bayroq ko'p bo'lsa, katta partiya muddatini hisob bilan birga aytamiz. Juda shoshilinch bo'lsa — bir-ikki soatda qilamiz."
@@ -18,9 +18,9 @@ faq:
     a: "Ha, dizayner tashkilotchi va homiylar logotiplari bilan maketni bepul tayyorlaydi. Asosiysi — bayroqni ortiqcha to'ldirmaslik: bitta katta so'z va bir-ikkita logotip uzoqdan ko'p mayda yozuvdan yaxshiroq o'qiladi."
 ---
 
-Tadbirlar uchun bayroqlar — bu kirishga, sahna yoniga, yugurish musobaqasining start va marrasiga yoki ko'rgazmada stend burchaklariga qo'yiladigan bochkadagi parus bayroqlar. Ular olomon ustidan ko'rinadi, mehmonlarga qayerga borishni ko'rsatadi, tashkilotchi va homiylar logotipi esa har bir suratga tushadi. Bayroq asbobsiz 2 daqiqada o'rnatiladi, tadbirdan keyin esa uni yig'ib olib ketasiz. Eng ommabop M o'lcham konstruksiyasi bilan 450 000 so'm turadi. Bitta donadan 2–3 kunda qilamiz, maket — bepul.
+Tadbirlar uchun bayroqlar — bu kirishga, sahna yoniga, marafonning start va marrasiga yoki ko'rgazmada stend burchaklariga qo'yiladigan bochkadagi parus bayroqlar. Ular olomon ustidan ko'rinadi, mehmonlarga qayerga borishni ko'rsatadi, tashkilotchi va homiylar logotipi esa har bir suratga tushadi. Bayroq asbobsiz 2 daqiqada o'rnatiladi, tadbirdan keyin esa uni yig'ib olib ketasiz. Eng ommabop M o'lcham konstruksiyasi bilan 450 000 so'm turadi. Bitta donadan 2–3 kunda qilamiz, maket — bepul.
 
-Pastda — ko'rgazma, yugurish musobaqasi va bayramda qanday bayroqlar kerak, ularni qayerga qo'yish va bitta to'plamdan qanday qilib ko'p marta foydalanish mumkin.
+Pastda — ko'rgazma, marafon va bayramda qanday bayroqlar kerak, ularni qayerga qo'yish va bitta to'plamdan qanday qilib ko'p marta foydalanish mumkin.
 
 ## Tadbirlar uchun bayroqlar: qanday turlari bor
 
@@ -40,9 +40,9 @@ Nimaga e'tibor berish kerak:
 - **Yozuv.** Bir-ikkita katta so'z va logotip: «Yangi kolleksiya», «Ko'rgazmada chegirma», kompaniya nomi. Mayda yozuvni yo'lakdan hech kim o'qimaydi.
 - **Stol.** Logotipli polgacha dasturxon stol oyoqlarini va tagidagi qutilarni yopib turadi. Uning o'lchamini qanday hisoblash — [«Kafe, restoran va tadbirlar uchun logotipli dasturxonlar»](/uz/blog/logotipli-dasturxonlar/) maqolasida.
 
-## Yugurish musobaqasi uchun bayroqlar: start, marra va trassa
+## Marafon uchun bayroqlar: start, marra va trassa
 
-Yugurish musobaqasida bayroq ham reklama, ham yo'l ko'rsatkich. Ishtirokchilar start, ro'yxatga olish va suv beriladigan joyni qidiradi, tomoshabinlar esa — marrani. Odatda bayroqlarni qo'yishadi:
+Marafonda bayroq ham reklama, ham yo'l ko'rsatkich. Ishtirokchilar start, ro'yxatga olish va suv beriladigan joyni qidiradi, tomoshabinlar esa — marrani. Odatda bayroqlarni qo'yishadi:
 
 - start va marra chizig'ining ikki tomoniga, xuddi maqola boshidagi rasmdagidek;
 - ro'yxatga olish va raqam beriladigan stol yoniga;
@@ -51,7 +51,7 @@ Yugurish musobaqasida bayroq ham reklama, ham yo'l ko'rsatkich. Ishtirokchilar s
 
 Bayroqni yuguruvchilarning yo'liga emas, trassa chetiga qo'yishadi. Startdan oldin ertalab vaqt kam, lekin bitta bayroq asbobsiz taxminan 2 daqiqada yig'iladi — bosqichma-bosqich [«Parus bayroqni 2 daqiqada qanday o'rnatish mumkin»](/uz/blog/parus-bayroqni-ornatish/) maqolasida.
 
-Trassa bo'ylab odamlar bayroqni ikki tomondan ko'radi. Bir tomonlama bayroqning orqa tomoni rasmning taxminan 90 foizini ko'rsatadi, lekin yozuv teskari o'qiladi. Bayroqda matn muhim bo'lsa — masalan, «Marra» yoki musobaqa nomi, — ikki tomonlamasini oling: unda ikki tomoni alohida bosiladi, konstruksiya esa bitta. Batafsil — [«Ikki tomonlama bayroqmi yoki bir tomonlama»](/uz/blog/ikki-tomonlama-bayroq/) maqolasida.
+Trassa bo'ylab odamlar bayroqni ikki tomondan ko'radi. Bir tomonlama bayroqning orqa tomoni rasmning taxminan 90 foizini ko'rsatadi, lekin yozuv teskari o'qiladi. Bayroqda matn muhim bo'lsa — masalan, «Marra» yoki marafon nomi, — ikki tomonlamasini oling: unda ikki tomoni alohida bosiladi, konstruksiya esa bitta. Batafsil — [«Ikki tomonlama bayroqmi yoki bir tomonlama»](/uz/blog/ikki-tomonlama-bayroq/) maqolasida.
 
 Ishtirokchilar va ko'ngillilar uchun futbolkalarni 65 000 so'mdan, bir kunda qilamiz — ular haqida [«Logotipli futbolkalar»](/uz/blog/logotipli-futbolkalar/) maqolasida.
 
