@@ -49,7 +49,7 @@ Marafonda bayroq ham reklama, ham yo'l ko'rsatkich. Ishtirokchilar start, ro'yxa
 - suv beriladigan joyga va trassadagi burilishlarga — hech kim adashib ketmasligi uchun;
 - homiylar zonasiga va taqdirlash sahnasi yoniga: logotiplar hamma suratlarga tushadi.
 
-Bayroqni yuguruvchilarning yo'liga emas, trassa chetiga qo'yishadi. Startdan oldin ertalab vaqt kam, lekin bitta bayroq asbobsiz taxminan 2 daqiqada yig'iladi — bosqichma-bosqich [«Parus bayroqni 2 daqiqada qanday o'rnatish mumkin»](/uz/blog/parus-bayroqni-ornatish/) maqolasida.
+Bayroqni yuguruvchilarning yo'liga emas, trassa chetiga qo'yishadi. Bog'dagi gazonda bochkasiz ham bo'ladi: konstruksiyaning pastki trubkasi to'g'ridan-to'g'ri yerga suqib qo'yiladi, alohida shtir kerak emas — o'zimiz sinab ko'rganmiz. Startdan oldin ertalab vaqt kam, lekin bitta bayroq asbobsiz taxminan 2 daqiqada yig'iladi — bosqichma-bosqich [«Parus bayroqni 2 daqiqada qanday o'rnatish mumkin»](/uz/blog/parus-bayroqni-ornatish/) maqolasida.
 
 Trassa bo'ylab odamlar bayroqni ikki tomondan ko'radi. Bir tomonlama bayroqning orqa tomoni rasmning taxminan 90 foizini ko'rsatadi, lekin yozuv teskari o'qiladi. Bayroqda matn muhim bo'lsa — masalan, «Marra» yoki marafon nomi, — ikki tomonlamasini oling: unda ikki tomoni alohida bosiladi, konstruksiya esa bitta. Batafsil — [«Ikki tomonlama bayroqmi yoki bir tomonlama»](/uz/blog/ikki-tomonlama-bayroq/) maqolasida.
 
