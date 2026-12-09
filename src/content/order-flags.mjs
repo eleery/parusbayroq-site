@@ -26,7 +26,7 @@ export const orderFlags = {
     steps: [
       ['Пришлите логотип и размер', 'В Telegram, по телефону или через форму. Нет логотипа — сделаем простой дизайн.'],
       ['Получите макет', 'Дизайнер бесплатно подготовит макет и отправит на согласование.'],
-      ['Печать за 3 дня', 'Запускаем после вашего подтверждения. Срочно — от 2 часов.'],
+      ['Печать за 2–3 дня', 'Запускаем после вашего подтверждения. Срочно — от 2 часов.'],
       ['Доставка', 'По Ташкенту курьером в течение дня, в регионы — транспортной компанией за 1–3 дня.'],
     ],
     payment: 'Оплата: Click, Payme, наличными или перечислением.',
@@ -39,7 +39,7 @@ export const orderFlags = {
     title: "Buyurtma asosida logotipli bayroqlar Toshkentda | Parus Bayroq",
     description: "Bayroq tayyorlash va bosish: istalgan o'lchamdagi logotipli bayroqlar — korporativ, fasad va tadbirlar uchun. To'liq rangli bosma, bepul dizayn, 2–3 kun, O'zbekiston bo'ylab yetkazib berish.",
     crumbHome: 'Bosh sahifa', h1: 'Buyurtma asosida logotipli bayroqlar',
-    lead: "Kompaniya logotipi tushirilgan istalgan o'lchamdagi bayroqlarni chop etamiz: eni 1,5 m gacha va uzunligi 100 m gacha bo'lgan mato, katta bayroqlarni esa bir nechta matodan tikamiz. Narxlar 75 000 so'mdan, dizayn bepul, tayyorlash 3 kun, shoshilinch — 2 soatdan.",
+    lead: "Kompaniya logotipi tushirilgan istalgan o'lchamdagi bayroqlarni chop etamiz: eni 1,5 m gacha va uzunligi 100 m gacha bo'lgan mato, katta bayroqlarni esa bir nechta matodan tikamiz. Narxlar 75 000 so'mdan, dizayn bepul, tayyorlash 2–3 kun, shoshilinch — 2 soatdan.",
     cta: 'Narxini hisoblash →', tg: 'Telegramda yozish',
     usesTitle: 'Nima uchun buyurtma qilishadi',
     uses: [
@@ -60,7 +60,7 @@ export const orderFlags = {
     steps: [
       ["Logotip va o'lchamni yuboring", "Telegram, telefon yoki shakl orqali. Logotip bo'lmasa — oddiy dizayn qilib beramiz."],
       ['Maketni oling', "Dizayner bepul maket tayyorlab, kelishish uchun yuboradi."],
-      ['3 kunda bosma', "Tasdiqlaganingizdan keyin boshlaymiz. Shoshilinch — 2 soatdan."],
+      ['2–3 kunda bosma', "Tasdiqlaganingizdan keyin boshlaymiz. Shoshilinch — 2 soatdan."],
       ['Yetkazib berish', "Toshkent bo'ylab kuryer orqali bir kun ichida, viloyatlarga transport kompaniyasi orqali 1–3 kunda."],
     ],
     payment: "To'lov: Click, Payme, naqd pul yoki hisob raqamga o'tkazma.",
