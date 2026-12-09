@@ -35,7 +35,7 @@ Bayroq faqat «bu yerda zapravka bor» demaydi, bu yerda nima borligini ham ayta
 ![Mashinadan ko'rinish: Toshkentda zapravkaga burilishdan oldin yo'l bo'yida turgan o'qli yashil «Metan» reklama parus bayrog'i](/img/blog/gas-station/flag-metan-u-dorogi-pered-povorotom.webp "Burilishdan oldingi bayroqni haydovchi oldinroq ko'radi va qatorni almashtirishga ulguradi")
 
 1. **Yo'l bo'yida, burilishdan oldin.** Birinchi bayroqni kirishdan oldin, mashinalar sizga keladigan tomondan qo'ying. Haydovchi uni uzoqdan ko'radi va o'ng qatorga o'tishga ulguradi. Bu bayroqda kirish tomonga o'q yaxshi ishlaydi.
-2. **Kirishning ikki yonida.** Burilishdagi ikkita bayroq darvozaga o'xshab turadi va qayerga burilishni ko'rsatadi — maqola boshidagi rasmdagidek.
+2. **Kirishning ikki yonida.** Burilishdagi ikkita bayroq darvozaga o'xshab turadi va qayerga burilishni ko'rsatadi.
 3. **Do'kon yoki kafe oldida.** Bu bayroqlar yoqilg'i quyayotganlar uchun: «Qahva», «Do'kon», «Aksiya».
 
 Bayroq mashinalarning kolonkaga boradigan yo'liga qo'yilmasin va yo'lga chiqayotganlarga ko'rishga xalaqit bermasin — uni sal chetroqqa qo'ying. Bayroq yo'l chetidagi gazonda tursa, bochka shart emas: konstruksiyaning pastki trubkasi to'g'ridan-to'g'ri yerga suqib qo'yiladi. Joy noqulay bo'lib chiqsa, bayroqni bir daqiqada boshqa joyga o'tkazsa bo'ladi.
