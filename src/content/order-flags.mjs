@@ -3,9 +3,9 @@ export const orderFlags = {
   ru: {
     path: '/flagi-na-zakaz/',
     title: 'Флаги на заказ с логотипом в Ташкенте — любой размер | Parus Bayroq',
-    description: 'Флаги на заказ с логотипом любого размера: корпоративные, фасадные, для мероприятий. Полноцветная печать, бесплатный дизайн, 3 дня, доставка по Узбекистану.',
+    description: 'Изготовление и печать флагов на заказ с логотипом любого размера: корпоративные, фасадные, для мероприятий. Бесплатный дизайн, 2–3 дня, доставка по Узбекистану.',
     crumbHome: 'Главная', h1: 'Флаги на заказ с логотипом',
-    lead: 'Печатаем флаги с логотипом компании любого размера: полотно шириной до 1,5 м и длиной до 100 м, а большие флаги сшиваем из нескольких полотен. Цены от 75 000 сум, дизайн бесплатно, изготовление за 3 дня, срочно — от 2 часов.',
+    lead: 'Изготовление флагов с логотипом — на нашем производстве в Ташкенте: печатаем флаги любого размера, полотно шириной до 1,5 м и длиной до 100 м, а большие флаги сшиваем из нескольких полотен. Цены от 75 000 сум, дизайн бесплатно, изготовление за 2–3 дня, срочно — от 1–2 часов.',
     cta: 'Рассчитать стоимость →', tg: 'Написать в Telegram',
     usesTitle: 'Для чего заказывают',
     uses: [
@@ -37,7 +37,7 @@ export const orderFlags = {
   uz: {
     path: '/uz/bayroq-buyurtma/',
     title: "Buyurtma asosida logotipli bayroqlar Toshkentda | Parus Bayroq",
-    description: "Istalgan o'lchamdagi logotipli bayroqlar: korporativ, fasad va tadbirlar uchun. To'liq rangli bosma, bepul dizayn, 3 kun, O'zbekiston bo'ylab yetkazib berish.",
+    description: "Bayroq tayyorlash va bosish: istalgan o'lchamdagi logotipli bayroqlar — korporativ, fasad va tadbirlar uchun. To'liq rangli bosma, bepul dizayn, 2–3 kun, O'zbekiston bo'ylab yetkazib berish.",
     crumbHome: 'Bosh sahifa', h1: 'Buyurtma asosida logotipli bayroqlar',
     lead: "Kompaniya logotipi tushirilgan istalgan o'lchamdagi bayroqlarni chop etamiz: eni 1,5 m gacha va uzunligi 100 m gacha bo'lgan mato, katta bayroqlarni esa bir nechta matodan tikamiz. Narxlar 75 000 so'mdan, dizayn bepul, tayyorlash 3 kun, shoshilinch — 2 soatdan.",
     cta: 'Narxini hisoblash →', tg: 'Telegramda yozish',

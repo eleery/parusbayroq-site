@@ -1,5 +1,7 @@
 // Changes on top of the strings extracted from the old js/i18n.js.
 // Agreed with the owner on 2026-11-13: terms, sizes, payment, contacts. Uzbek text needs owner proofreading.
+import { CONSTRUCTION, num } from '../lib/prices.mjs';
+
 export const overrides = {
   ru: {
     nav_promo: 'Акции',
@@ -7,8 +9,8 @@ export const overrides = {
     feat_1: 'Срочно — от 2 часов',
     feat_4: 'Цены производителя, без посредников',
     type_parus_title: 'Парус (виндер)',
-    type_parus_desc: 'Самый популярный рекламный флаг: узнаваемый изгиб паруса и большая площадь под логотип и надпись. Хорошо виден с дороги и парковки.',
-    type_pero_desc: 'Узкий вытянутый флаг с плавным краем. Подходит для входа, промо-зон и мест, где мало места.',
+    type_parus_desc: 'Флаг-парус, он же флаг виндер, — самый популярный рекламный флаг: узнаваемый изгиб паруса и большая площадь под логотип и надпись. Хорошо виден с дороги и парковки.',
+    type_pero_desc: 'Флаг-перо — узкий вытянутый флаг с плавным краем. Подходит для входа, промо-зон и мест, где мало места.',
     type_rastyajka_desc: 'Горизонтальный тканевый флаг для фасада, витрины или ограждения. Удобен для акций и длинных надписей.',
     type_rastyajka_size: 'от 75 000 сум · до 180×100 см',
     type_parus_size: 'от 350 000 сум · полотно 200–300 см',
@@ -49,8 +51,8 @@ export const overrides = {
     reviews_yandex: 'Оставить отзыв на Яндекс Картах',
     seo_title: 'Рекламные флаги на заказ в Ташкенте',
     seo_p1: 'Parus Bayroq — производитель рекламных флагов, 14 лет на рынке. Полотна мы печатаем сами, а конструкции привозим из Турции, поэтому заказ идёт без посредников: от макета до готового флага с флагштоком.',
-    seo_p2: 'Делаем флаги-парусы (виндеры), флаги перо, растяжки и <a href="/flagi-na-zakaz/">классические флаги с логотипом компании любого размера</a>. Печать флагов полноцветная: на флажной сетке или на блэкауте, если нужна двусторонняя печать. Мобильный флагшток с основанием ставится за 2 минуты у входа, на парковке или у дороги.',
-    seo_p3: 'Обычный срок изготовления — 3 дня, срочный заказ — от 2 часов. По Ташкенту привозим курьером в течение дня, в регионы отправляем транспортной компанией за 1–3 дня: в Самарканд, Бухару, Андижан, Фергану, Наманган и другие города Узбекистана.',
+    seo_p2: `Делаем флаги-парусы (виндеры), флаги перо, растяжки и <a href="/flagi-na-zakaz/">классические флаги с логотипом компании любого размера</a>. Печать флагов полноцветная: на флажной сетке или на блэкауте, если нужна двусторонняя печать. Мобильный флагшток с основанием ставится за 2 минуты у входа, на парковке или у дороги. <a href="/blog/polotno-dlya-flaga/">Флагшток с основанием продаём и отдельно</a>, без полотна, — ${num(CONSTRUCTION)} сум.`,
+    seo_p3: 'Изготовление флагов обычно занимает 2–3 дня, срочный заказ — от 1–2 часов. По Ташкенту привозим курьером в течение дня, в регионы отправляем транспортной компанией за 1–3 дня: в Самарканд, Бухару, Андижан, Фергану, Наманган и другие города Узбекистана.',
     footer_privacy: 'Политика конфиденциальности',
     footer_order: 'Флаги на заказ',
     footer_blog: 'Блог',
@@ -75,7 +77,7 @@ export const overrides = {
     hero_desc: "Toshkent va butun O'zbekiston bo'ylab buyurtma asosida reklama bayroqlari: parus, pero, rastyajka va logotipli bayroqlar. Elektrsiz 24/7 ishlaydi va 2 daqiqada o'rnatiladi.",
     feat_1: "Shoshilinch — 2 soatdan",
     feat_4: "Ishlab chiqaruvchi narxlari, vositachilarsiz",
-    type_parus_desc: "Eng ommabop reklama bayrog'i: taniqli yelkan shakli va logotip hamda yozuv uchun katta maydon. Yo'ldan va avtoturargohdan yaxshi ko'rinadi.",
+    type_parus_desc: "Yelkan bayroq (vinder) — eng ommabop reklama bayrog'i: taniqli yelkan shakli va logotip hamda yozuv uchun katta maydon. Yo'ldan va avtoturargohdan yaxshi ko'rinadi.",
     type_pero_desc: "Silliq qirrali, ingichka va cho'zinchoq bayroq. Kirish joyi, promo-zonalar va joy kam bo'lgan hududlar uchun mos.",
     type_rastyajka_desc: "Fasad, vitrina yoki to'siq uchun gorizontal mato bayroq. Aksiyalar va uzun yozuvlar uchun qulay.",
     type_rastyajka_size: "75 000 so'mdan · 180×100 sm gacha",
@@ -119,7 +121,7 @@ export const overrides = {
     seo_title: "Toshkentda buyurtma asosida reklama bayroqlari",
     seo_p1: "Parus Bayroq — reklama bayroqlari ishlab chiqaruvchisi, bozorda 14 yildan beri. Matoga bosmani o'zimiz qilamiz, konstruksiyalarni esa Turkiyadan olib kelamiz, shuning uchun buyurtma vositachilarsiz bajariladi: maketdan tayyor bayroqqacha.",
     seo_p2: "Parus bayroq (vinder), pero bayroq, rastyajka va <a href=\"/uz/bayroq-buyurtma/\">kompaniya logotipi tushirilgan istalgan o'lchamdagi klassik bayroqlar</a> tayyorlaymiz. Bayroqlarga to'liq rangli bosma bayroq to'ri yoki ikki tomonlama bosma uchun blekaut matosiga qilinadi. Asosli mobil bayroq ustuni kirish joyi, avtoturargoh yoki yo'l bo'yida 2 daqiqada o'rnatiladi.",
-    seo_p3: "Odatiy tayyorlash muddati — 3 kun, shoshilinch buyurtma — 2 soatdan. Toshkent bo'ylab kuryer orqali bir kun ichida yetkazamiz, viloyatlarga esa transport kompaniyasi orqali 1–3 kunda jo'natamiz: Samarqand, Buxoro, Andijon, Farg'ona, Namangan va O'zbekistonning boshqa shaharlariga.",
+    seo_p3: "Bayroq tayyorlash odatda 2–3 kun davom etadi, shoshilinch buyurtma — 1–2 soatdan. Toshkent bo'ylab kuryer orqali bir kun ichida yetkazamiz, viloyatlarga esa transport kompaniyasi orqali 1–3 kunda jo'natamiz: Samarqand, Buxoro, Andijon, Farg'ona, Namangan va O'zbekistonning boshqa shaharlariga.",
     footer_privacy: "Maxfiylik siyosati",
     footer_order: 'Buyurtma bayroqlar',
     footer_blog: 'Blog',
