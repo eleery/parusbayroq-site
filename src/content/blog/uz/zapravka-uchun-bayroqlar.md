@@ -6,7 +6,7 @@ lang: uz
 pair: gas-station
 cover: /img/blog/gas-station/flagi-dlya-azs-u-vezda-na-zapravku.webp
 coverAlt: "Zapravka uchun bayroqlar: Toshkentda zapravka kirishida bochkalarda turgan «Заправка» va «Kecha-kunduz» reklama parus bayroqlari"
-draft: true
+draft: false
 faq:
   - q: "Zapravka oldiga bayroqlarni qayerga qo'yish kerak?"
     a: "Uchta joyga: yo'l bo'yida burilishdan oldin — haydovchi qatorni almashtirishga ulgurishi uchun, kirishning ikki yonida — qayerga burilishni ko'rsatish uchun, va do'kon yoki kafe oldida — yoqilg'i quyayotganlar uchun. Bayroq chiqib ketayotgan mashinalarga yo'lni ko'rishga xalaqit bermasligi kerak."
