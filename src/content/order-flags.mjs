@@ -60,7 +60,7 @@ export const orderFlags = {
     steps: [
       ["Logotip va o'lchamni yuboring", "Telegram, telefon yoki shakl orqali. Logotip bo'lmasa — oddiy dizayn qilib beramiz."],
       ['Maketni oling', "Dizayner bepul maket tayyorlab, kelishish uchun yuboradi."],
-      ['2–3 kunda bosma', "Tasdiqlaganingizdan keyin boshlaymiz. Shoshilinch — 2 soatdan."],
+      ['2–3 kunda tayyorlaymiz', "Tasdiqlaganingizdan keyin boshlaymiz. Shoshilinch — 2 soatdan."],
       ['Yetkazib berish', "Toshkent bo'ylab kuryer orqali bir kun ichida, viloyatlarga transport kompaniyasi orqali 1–3 kunda."],
     ],
     payment: "To'lov: Click, Payme, naqd pul yoki hisob raqamga o'tkazma.",
