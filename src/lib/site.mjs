@@ -48,4 +48,4 @@ export function businessSchema(lang, description) {
 
 // Last content change of the static pages (home, order page, privacy) — bump when they change.
 // Used as <lastmod> in sitemap.xml so search engines trust the dates.
-export const STATIC_UPDATED = '2026-12-07';
+export const STATIC_UPDATED = '2026-12-09';
