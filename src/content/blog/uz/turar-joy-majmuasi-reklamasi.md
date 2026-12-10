@@ -6,7 +6,7 @@ lang: uz
 pair: residential-complex
 cover: /img/blog/residential-complex/reklama-zhilogo-kompleksa-flagi-u-ofisa-prodazh.webp
 coverAlt: "Turar-joy majmuasi reklamasi: Toshkentda yangi uy sotuv ofisi kirishida turgan «Офис продаж» va «Sotuv ofisi» reklama parus bayroqlari"
-draft: true
+draft: false
 faq:
   - q: "Turar-joy majmuasi oldiga bayroqlarni qayerga qo'yish kerak?"
     a: "Uchta joyga: TJMga burilishda yo'l bo'yiga — sotuv ofisi tomonga o'q bilan, qurilish to'sig'i bo'ylab — teng oraliqda 2–3 ta bir xil bayroq, va sotuv ofisi kirishining ikki yoniga. Bayroqlar qurilishdan chiqayotgan mashinalarga xalaqit bermasligi kerak."

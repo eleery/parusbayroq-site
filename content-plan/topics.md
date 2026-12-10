@@ -31,7 +31,7 @@
 - [x] Новогодний текстиль вне очереди (просьба владельца 7.12): скатерти, пледы, подушки, футболки — декор для дома, подарки, корпоративные подарки — «новогодние скатерти» — ru/novogodnie-skaterti-i-podarki, uz/yangi-yil-dasturxonlari-va-sovgalar (опубликовано 7.12, одобрено владельцем с правкой)
 - [x] Флаги для мероприятий, выставок и забегов — «флаги для мероприятий» (одобрено 2.12) — ru/flagi-dlya-meropriyatiy, uz/tadbirlar-uchun-bayroqlar (опубликовано 8.12, одобрено владельцем с правкой «marafon»), документ: https://claude.ai/artifact/EX4Zq33V8iPrCzXBBSV2YB
 - [x] Флаги для заправки — «флаги для АЗС», «zapravka uchun bayroq» (одобрено 2.12) — ru/flagi-dlya-azs, uz/zapravka-uchun-bayroqlar (опубликовано 9.12, одобрено владельцем; картинки с основанием по его фото), документ: https://claude.ai/artifact/EsJzSwX2nkdjJhu53oSotA
-- [~] Флаги для отдела продаж жилого комплекса — «реклама жилого комплекса» (одобрено 2.12) — ru/reklama-zhilogo-kompleksa, uz/turar-joy-majmuasi-reklamasi (черновик 10.12)
+- [x] Флаги для отдела продаж жилого комплекса — «реклама жилого комплекса» (одобрено 2.12) — ru/reklama-zhilogo-kompleksa, uz/turar-joy-majmuasi-reklamasi (опубликовано 10.12, одобрено владельцем без правок), документ: https://claude.ai/artifact/XqF3uU9KHr1GEYpz1pz7qD
 - [ ] Флаги для салона красоты и учебного центра — «реклама салона красоты», Go'zallik saloni, O'quv markazi (одобрено 2.12)
 - [ ] Флаги на Навруз — «navro'z bayroqlari» (одобрено 2.12) — не раньше 1 февраля 2027: до этой даты пропускать и брать следующую тему
 
