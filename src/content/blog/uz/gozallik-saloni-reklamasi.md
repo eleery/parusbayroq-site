@@ -6,7 +6,7 @@ lang: uz
 pair: beauty-salon
 cover: /img/blog/beauty-salon/reklama-salona-krasoty-flagi-u-vhoda.webp
 coverAlt: "Go'zallik saloni reklamasi: Toshkentda turar-joy binosining birinchi qavatidagi salon kirishida turgan «Салон красоты» va «Go'zallik saloni» reklama parus bayroqlari"
-draft: true
+draft: false
 faq:
   - q: "Go'zallik saloni oldiga qanday bayroq qo'yish kerak?"
     a: "Ommabop M parus bayroq: konstruksiyasi bilan 3,7–3,8 metrga chiqadi va 450 000 so'm turadi. Salon hovlida yoki yerto'la qavatda bo'lsa, bitta bayroqni ko'chaga o'q bilan, ikkinchisini to'g'ri kirish oldiga qo'ying."
