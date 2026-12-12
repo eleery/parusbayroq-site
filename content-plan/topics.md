@@ -33,7 +33,7 @@
 - [x] Флаги для заправки — «флаги для АЗС», «zapravka uchun bayroq» (одобрено 2.12) — ru/flagi-dlya-azs, uz/zapravka-uchun-bayroqlar (опубликовано 9.12, одобрено владельцем; картинки с основанием по его фото), документ: https://claude.ai/artifact/EsJzSwX2nkdjJhu53oSotA
 - [x] Флаги для отдела продаж жилого комплекса — «реклама жилого комплекса» (одобрено 2.12) — ru/reklama-zhilogo-kompleksa, uz/turar-joy-majmuasi-reklamasi (опубликовано 10.12, одобрено владельцем без правок), документ: https://claude.ai/artifact/XqF3uU9KHr1GEYpz1pz7qD
 - [x] Флаги для салона красоты и учебного центра — «реклама салона красоты», Go'zallik saloni, O'quv markazi (одобрено 2.12) — ru/reklama-salona-krasoty, uz/gozallik-saloni-reklamasi (опубликовано 11.12, одобрено владельцем без правок), документ: https://claude.ai/artifact/5SMuLCiKzhxs5oT1XHvyXg
-- [ ] Флаги для кафе и кофейни — «реклама кафе», «kafe reklamasi», qahvaxona (одобрено 11.12)
+- [~] Флаги для кафе и кофейни — «реклама кафе», «kafe reklamasi», qahvaxona (одобрено 11.12) — ru/reklama-kafe, uz/kafe-reklamasi (черновик 12.12)
 - [ ] Флаги для аптеки и клиники — «реклама аптеки», «dorixona reklamasi», klinika, stomatologiya (одобрено 11.12) — на флаге только вывеска и режим работы («Аптека», «24/7», «Стоматология»), никаких медицинских обещаний
 - [ ] Флаги для фитнес-клуба и спортзала — «реклама фитнес клуба», «sport zal reklamasi» (одобрено 11.12)
 - [ ] Рекламные флаги с доставкой по регионам: Самарканд, Бухара, Фергана, Андижан и др. — «рекламные флаги Самарканд», «bayroq viloyatlarga yetkazib berish» (одобрено 11.12) — доставка, оплата и макет удалённо — только по фактам из knowledge.md
