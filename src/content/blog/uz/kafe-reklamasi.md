@@ -1,12 +1,12 @@
 ---
 title: "Kafe va qahvaxona reklamasi: mehmonlarni ko'chadan olib keladigan bayroqlar"
 description: "Toshkentda kafe va qahvaxona reklamasi: yo'l bo'yida va kirish oldida parus bayroq. Qayerga qo'yish, nima yozish — «Biznes-lanch», «Olib ketish uchun qahva», «Shashlik» — va mavsumiy menyu uchun matoni qanday almashtirish. Konstruksiyali M bayroq — 450 000 so'm."
-date: 2026-12-12
+date: 2026-12-14
 lang: uz
 pair: cafe
 cover: /img/blog/cafe/reklama-kafe-flagi-u-vhoda.webp
 coverAlt: "Kafe reklamasi: Toshkent ko'chasidagi kafe kirishida turgan «Бизнес-ланч» va «Milliy taomlar» yozuvli ikkita reklama parus bayrog'i"
-draft: true
+draft: false
 faq:
   - q: "Kafe oldiga qanday bayroq qo'yish kerak?"
     a: "Ommabop M parus bayroq: konstruksiyasi bilan 3,7–3,8 metrga chiqadi va 450 000 so'm turadi. Bitta bayroqni kafeni uzoqdan payqashlari uchun yo'l bo'yiga, ikkinchisini kirish oldiga qo'ying. Kafe ko'chaning ichkarisida yoki hovlida bo'lsa, burchakdagi o'qli bayroq yo'l ko'rsatadi."
