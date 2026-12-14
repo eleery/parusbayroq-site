@@ -6,7 +6,7 @@ lang: uz
 pair: pharmacy
 cover: /img/blog/pharmacy/reklama-apteki-flagi-u-vhoda.webp
 coverAlt: "Dorixona reklamasi: Toshkentda turar-joy binosining birinchi qavatidagi dorixona kirishida turgan «Аптека» va «Dorixona» yozuvli ikkita reklama parus bayrog'i"
-draft: true
+draft: false
 faq:
   - q: "Dorixona oldiga qanday bayroq qo'yish kerak?"
     a: "Ommabop M parus bayroq: konstruksiyasi bilan 3,7–3,8 metrga chiqadi va 450 000 so'm turadi. Bitta bayroq — dorixonani mashinadan payqashlari uchun yo'l yoki parkovka yonida, ikkinchisi — kirish oldida. Yashil fondagi oq «Dorixona» yozuvi uzoqdan o'qiladi."
