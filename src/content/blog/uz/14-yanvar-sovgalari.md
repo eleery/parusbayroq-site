@@ -6,7 +6,7 @@ lang: uz
 pair: january-14
 cover: /img/blog/january-14/podarki-na-14-yanvarya-pledy-s-pechatyu.webp
 coverAlt: "Hamkasblarga 14-yanvar sovg'alari: Toshkentdagi ofisda stol ustida «С 14 января!» yozuvli flis pledlar taxlami"
-draft: true
+draft: false
 faq:
   - q: "Hamkasblarga 14-yanvarga nima sovg'a qilish mumkin?"
     a: "Ishlatiladigan narsa: yozuvli futbolka, issiq flis pled yoki sharf. Har biriga tabrik, kompaniya logotipi va ism bosish mumkin. Futbolka — 65 000 so'mdan, pled — 130 000 so'mdan, sharf — 45 000 so'mdan."
@@ -15,7 +15,7 @@ faq:
   - q: "Bitta futbolka yoki bitta pled buyurtma qilsa bo'ladimi?"
     a: "Ha. Futbolka va pledni bitta ham buyurtma qilsa bo'ladi. Sharflarni 40 donadan qilamiz."
   - q: "14-yanvar sovg'alarini qachon buyurtma qilish kerak?"
-    a: "Futbolkalarni bir kunda, pledlarni 3–4 kunda, sharflarni 5–6 kunda qilamiz. Maketni bemalol tasdiqlash va sovg'alarni bayramga tarqatish uchun dekabr oxirida, Yangi yil sovg'alari bilan birga buyurtma qilish qulay."
+    a: "Futbolkalarni bir kunda, pledlarni 3–4 kunda, sharflarni 5–6 kunda qilamiz. Maketni bemalol tasdiqlash va sovg'alarni bayramga tarqatish uchun dekabr oxirida, Yangi yil sovg'alari bilan birga buyurtma qilish qulay. Yanvarda 2-sanadan ishlaymiz."
 ---
 
 Hamkasb va xodimlarga 14-yanvar sovg'alarini ishlatiladiganidan tanlagan ma'qul: yozuvli futbolka, issiq pled yoki bosmali sharf. Har biriga tabrik, kompaniya logotipi va ism bosish mumkin — shunda sovg'a shaxsiy bo'ladi. Bosmali futbolka 65 000 so'mdan turadi va bir kunda tayyor bo'ladi, flis pled — 130 000 so'mdan, 3–4 kunda, sharflar — 45 000 so'mdan, 5–6 kunda. Maketni dizayner bepul tayyorlaydi.
@@ -70,7 +70,7 @@ Katta buyurtmalarga — chegirma, doimiy mijozlarimizni sovg'alar bilan xursand 
 
 ## Qachon buyurtma qilish kerak
 
-Oxirgi haftaga qoldirmang. Sharflarni 5–6 kunda, pledlarni 3–4 kunda qilamiz, yana maketni tasdiqlash, ismlarni yig'ish va sovg'alarni ofisga olib kelish uchun ham vaqt kerak. Eng qulayi — dekabr oxirida, Yangi yil sovg'alari bilan birga buyurtma qilish, ular haqida [«Yangi yil dasturxonlari, pled va yostiqlar»](/uz/blog/yangi-yil-dasturxonlari-va-sovgalar/) maqolasida yozganmiz. Futbolkalarga oxirgi kunlarda ham ulgursa bo'ladi: ularni bir kunda qilamiz.
+Oxirgi haftaga qoldirmang. Sharflarni 5–6 kunda, pledlarni 3–4 kunda qilamiz, yana maketni tasdiqlash, ismlarni yig'ish va sovg'alarni ofisga olib kelish uchun ham vaqt kerak. Eng qulayi — dekabr oxirida, Yangi yil sovg'alari bilan birga buyurtma qilish, ular haqida [«Yangi yil dasturxonlari, pled va yostiqlar»](/uz/blog/yangi-yil-dasturxonlari-va-sovgalar/) maqolasida yozganmiz. Yanvarda 2-sanadan ishlaymiz, shuning uchun bayramdan keyin ham ulgursa bo'ladi: sharflar 5–6 kunda tayyor bo'ladi, futbolkalarni esa bir kunda qilamiz.
 
 ## Do'kon oldida bayramona bayroq
 
