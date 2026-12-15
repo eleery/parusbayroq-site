@@ -35,7 +35,7 @@
 - [x] Флаги для салона красоты и учебного центра — «реклама салона красоты», Go'zallik saloni, O'quv markazi (одобрено 2.12) — ru/reklama-salona-krasoty, uz/gozallik-saloni-reklamasi (опубликовано 11.12, одобрено владельцем без правок), документ: https://claude.ai/artifact/5SMuLCiKzhxs5oT1XHvyXg
 - [x] Флаги для кафе и кофейни — «реклама кафе», «kafe reklamasi», qahvaxona (одобрено 11.12) — ru/reklama-kafe, uz/kafe-reklamasi (опубликовано 14.12 без ответа владельца), документ: https://claude.ai/artifact/2oRmfGDoB1YrEyc5CxXQtq
 - [x] Флаги для аптеки и клиники — «реклама аптеки», «dorixona reklamasi», klinika, stomatologiya (одобрено 11.12) — ru/reklama-apteki, uz/dorixona-reklamasi (опубликовано 14.12, одобрено владельцем без правок), документ: https://claude.ai/artifact/FpoV9K8ZTJWMv8ienKtrBP
-- [ ] Подарки к 14 января (День защитников Родины): футболки, пледы, шарфы с печатью — «подарки на 14 января», «14-yanvar sovg'alari» (одобрено 14.12) — выпустить до конца декабря, поэтому первой в очереди; цены и сроки — только из knowledge.md
+- [~] Подарки к 14 января (День защитников Родины): футболки, пледы, шарфы с печатью — «подарки на 14 января», «14-yanvar sovg'alari» (одобрено 14.12) — ru/podarki-na-14-yanvarya, uz/14-yanvar-sovgalari (черновик 15.12)
 - [ ] Рекламный флаг зимой: снег, мороз, ветер — «рекламный флаг зимой», «qishda reklama bayrog'i» (одобрено 14.12)
 - [ ] Флаги для фитнес-клуба и спортзала — «реклама фитнес клуба», «sport zal reklamasi» (одобрено 11.12)
 - [ ] Рекламные флаги с доставкой по регионам: Самарканд, Бухара, Фергана, Андижан и др. — «рекламные флаги Самарканд», «bayroq viloyatlarga yetkazib berish» (одобрено 11.12) — доставка, оплата и макет удалённо — только по фактам из knowledge.md
