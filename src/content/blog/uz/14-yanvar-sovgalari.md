@@ -30,7 +30,7 @@ Logotipli ruchka yoki krujka odatda stol tortmasida qolib ketadi. Futbolkani kiy
 
 ## Yozuvli futbolka — bir kunlik sovg'a
 
-![Toshkentdagi ofis xodimlari 14-yanvar sovg'asi — bir xil «Vatan himoyachisi» yozuvli qora futbolkalarda](/img/blog/january-14/futbolki-vatan-himoyachisi-v-ofise.webp "Butun jamoa uchun tabrikli bir xil futbolkalar")
+![14-yanvar sovg'asi: «Vatan himoyachisi 14.01» retro bosmali qora futbolkalar — tog'lar, quyosh botishi va o'zbek naqshi, Toshkent](/img/blog/january-14/futbolki-retro-vatan-himoyachisi.webp "Retro bosmali futbolkalar — butun jamoa uchun bir xil")
 
 Futbolkalarni o'zimiz 100% paxtadan tikamiz va DTF usulida bosamiz: ranglar yorqin, mayda detallar aniq chiqadi. Bosmali futbolka 65 000 so'mdan, bir kunda qilamiz, bittasini ham buyurtma qilsa bo'ladi. Donalab — oq va qora, boshqa ranglar — ulgurji buyurtmada. Oversize futbolka — 135 000 so'mdan.
 
