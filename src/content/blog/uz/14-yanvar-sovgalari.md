@@ -11,7 +11,7 @@ faq:
   - q: "Hamkasblarga 14-yanvarga nima sovg'a qilish mumkin?"
     a: "Ishlatiladigan va kulgi uyg'otadigan narsa: qiziqarli yozuvli futbolka, kulgili rasmli yostiq yoki hamkasb portreti tushirilgan ramkali kartina. Futbolka — 65 000 so'mdan, yostiq — 90 000 so'mdan, kartina — 120 000 so'mdan."
   - q: "Har biriga ismi yozilgan alohida sovg'a qilsa bo'ladimi?"
-    a: "Ha. Bitta buyurtmada har biriga o'z dizaynini qilish mumkin: ism, surat, o'z hazili yoki tabrik. Maketni tasdiqlaganingizdan keyingina bosamiz."
+    a: "Ha. Bitta buyurtmada har biriga o'z dizaynini qilish mumkin: ism, surat, o'z hazili yoki tabrik. Maketni dizayner bepul tayyorlaydi, uni tasdiqlaganingizdan keyingina bosamiz."
   - q: "Bitta futbolka, yostiq yoki kartina buyurtma qilsa bo'ladimi?"
     a: "Ha. Bularning istalganini bitta ham buyurtma qilsa bo'ladi."
   - q: "14-yanvar sovg'alarini qachon buyurtma qilish kerak?"
@@ -54,7 +54,7 @@ Kartinani Oksfordga bosamiz va yog'och ramkaga tortamiz — xolstdagi kartinadek
 - **Pop-art** — bir odamning turli yorqin ranglardagi to'rtta portreti.
 - **Jamoa surati** — ofisga, butun bo'lim devorda osilib tursin.
 
-Suratni yuboring — maket tayyorlaymiz, «ha» deganingizdan keyingina bosamiz. Ramkali kartina 120 000 so'mdan, taxminan 3 kunda qilamiz, bittasini ham buyurtma qilsa bo'ladi.
+Suratni yuboring — dizayner bepul maket tayyorlaydi, «ha» deganingizdan keyingina bosamiz. Ramkali kartina 120 000 so'mdan, taxminan 3 kunda qilamiz, bittasini ham buyurtma qilsa bo'ladi.
 
 ## 14-yanvarga nima bosish kerak
 
@@ -83,6 +83,6 @@ Oxirgi haftaga qoldirmang. Yostiq va kartinalarni taxminan 3 kunda qilamiz, yana
 
 ## Qanday buyurtma qilish mumkin
 
-Nechta sovg'a kerakligini, ularga nima bosishni va qaysi sanaga kerakligini yozing, logotipni yuboring. Har biriga ism yozmoqchi yoki portret qilmoqchi bo'lsangiz — ism va suratlarni yuboring. Dizayner maket tayyorlaydi, «ha» deganingizdan keyingina bosamiz. Toshkent ichida bir kunda olib boramiz, viloyatlarga 1–3 kunda jo'natamiz. Click, Payme, naqd yoki pul o'tkazish orqali to'lasa bo'ladi.
+Nechta sovg'a kerakligini, ularga nima bosishni va qaysi sanaga kerakligini yozing, logotipni yuboring. Har biriga ism yozmoqchi yoki portret qilmoqchi bo'lsangiz — ism va suratlarni yuboring. Dizayner bepul maket tayyorlaydi, «ha» deganingizdan keyingina bosamiz. Toshkent ichida bir kunda olib boramiz, viloyatlarga 1–3 kunda jo'natamiz. Click, Payme, naqd yoki pul o'tkazish orqali to'lasa bo'ladi.
 
 <div data-order-form></div>

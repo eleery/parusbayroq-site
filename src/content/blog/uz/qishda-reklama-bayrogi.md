@@ -6,7 +6,7 @@ lang: uz
 pair: winter-flag
 cover: /img/blog/winter-flag/reklamnyy-flag-zimoy-zimnie-skidki.webp
 coverAlt: "Qishda reklama bayrog'i: Toshkentda do'kon oldidagi qorli trotuarda «Зимние скидки» parus bayrog'i"
-draft: true
+draft: false
 faq:
   - q: "Qishda reklama bayrog'ini ko'chada qoldirsa bo'ladimi?"
     a: "Ha. Turk bayroq to'ridan qilingan mato ho'l bo'lmaydi va tez quriydi, yomg'ir va qor unga qo'rqinchli emas, flagshtok esa 15 m/s gacha shamolga chidaydi. Qishda faqat bochkadagi suvni qumga almashtirish va matodagi ho'l qorni qoqib turish kerak."
