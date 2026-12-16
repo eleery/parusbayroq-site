@@ -11,7 +11,7 @@ faq:
   - q: "Qishda reklama bayrog'ini ko'chada qoldirsa bo'ladimi?"
     a: "Ha. Turk bayroq to'ridan qilingan mato ho'l bo'lmaydi va tez quriydi, yomg'ir va qor unga qo'rqinchli emas, flagshtok esa 15 m/s gacha shamolga chidaydi. Qishda faqat bochkadagi suvni qumga almashtirish va matodagi ho'l qorni qoqib turish kerak."
   - q: "Qishda bochkaga nima solish kerak?"
-    a: "Qum. Sovuqda suv muzlaydi: muzli bochkani to'kib ham, ko'chirib ham bo'lmaydi, muz esa plastmassaga zarar yetkazishi mumkin. Suvni havo iliqligida oldindan to'kib qo'ygan yaxshi."
+    a: "Qum. Sovuqda suv muzlaydi: muzli bochkani to'kib ham, ko'chirib ham bo'lmaydi, muz esa plastmassaga zarar yetkazishi mumkin. Suvni havo iliqligida oldindan to'kib, quruq qum solgan yaxshi."
   - q: "Bayroqqa qor yopishib qolsa nima qilish kerak?"
     a: "Uni qo'l yoki yumshoq cho'tka bilan ehtiyotlab qoqing va bayroq tekis turganini tekshiring. Muz qatlamini tayoq bilan urmang — erishini kuting."
   - q: "Qanday shamolda bayroqni olib kirgan yaxshi?"
@@ -35,8 +35,8 @@ Bayroq odatda bemalol ikki yil xizmat qiladi, kerak bo'lsa matosini alohida alma
 Bizning bochka-asos plastmassadan, 22 litrlik. Yozda unga odatda suv quyishadi, qishda esa qum solgan yaxshi:
 
 1. **Suv muzlaydi.** Muzli bochkani to'kib ham, ko'chirib ham bo'lmaydi, muz esa kengayib plastmassaga zarar yetkazishi mumkin.
-2. **Qumga sovuq qo'rqinchli emas.** U suvdan og'irroq, bayroq butun qish mahkam turadi.
-3. **Suvni oldindan to'king** — havo hali iliqligida, keyin qum soling.
+2. **Quruq qum muzlamaydi.** U suvdan og'irroq, bayroq butun qish mahkam turadi.
+3. **Suvni oldindan to'king** — havo hali iliqligida, bochka qurisin, keyin quruq qum soling.
 
 Bahorda qumni qoldirsa ham, yana suvga o'tsa ham bo'ladi — qanday qulay bo'lsa. Asos va flagshtok qanday tuzilgani haqida — [«Parus bayroq uchun ustun va asos»](/uz/blog/bayroq-ustuni-va-asosi/) maqolasida.
 
