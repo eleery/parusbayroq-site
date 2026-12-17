@@ -26,7 +26,7 @@ Pastda — zal podvalda yoki hovlida bo'lsa bayroqni qayerga qo'yish, unga nima 
 
 Toshkentda zallar ko'pincha ko'chadan ko'rinmaydigan joyda ochiladi: turar-joy binosining podvalida, hovlidagi birinchi qavatda, savdo markazining ikkinchi qavatida. Eshik ustidagi peshlavhani faqat yaqindan payqashadi, yo'ldan yoki daraxtlar ortidan uni osongina o'tkazib yuborish mumkin. Bayroq mashinalar va o'tkinchilardan baland ko'tariladi, shamolda doim harakatda va telefonga qarab ketayotganlarning ham ko'ziga tushadi.
 
-Sport zalni uzoq muddatga tanlashadi va odamga u yaqin bo'lishi muhim. Shuning uchun reklamaning asosiy vazifasi — qo'shni uylarda yashovchilar yonginalarida zal borligini bilib olishsin. Har kuni yonidan o'tadigan bayroq eslatma bo'lib ishlaydi: bugun o'tib ketdi, bir haftadan keyin abonement narxini so'rash uchun kirdi.
+Sport zalni uzoq muddatga tanlashadi va odamga u yaqin bo'lishi muhim. Shuning uchun reklamaning asosiy vazifasi — qo'shni uylarda yashovchilar yaqin joyda zal borligini bilib olishsin. Har kuni yonidan o'tadigan bayroq eslatma bo'lib ishlaydi: bugun o'tib ketdi, bir haftadan keyin abonement narxini so'rash uchun kirdi.
 
 Ustiga-ustak bayroq peshlavhadan bir necha baravar arzon: oddiy peshlavha — 3 mln so'mdan, konstruksiyali M bayroq — 450 000 so'm. Joy noqulay bo'lib chiqsa, bayroqni bir daqiqada boshqa joyga o'tkazsa bo'ladi.
 
