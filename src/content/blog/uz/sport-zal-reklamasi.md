@@ -6,7 +6,7 @@ lang: uz
 pair: fitness
 cover: /img/blog/fitness/reklama-fitnes-kluba-flagi-u-vhoda.webp
 coverAlt: "Sport zal reklamasi: Toshkentda turar-joy binosining birinchi qavatidagi sport zal kirishida «Фитнес» va «Sport zal» reklama parus bayroqlari"
-draft: true
+draft: false
 faq:
   - q: "Sport zal oldiga qanday bayroq qo'yish kerak?"
     a: "Ommabop M parus bayroq: konstruksiyasi bilan 3,7–3,8 metrga chiqadi va 450 000 so'm turadi. Bittasi — zalni uzoqdan ko'rishlari uchun yo'l bo'yida, ikkinchisi — kirish oldida. Yorqin fon va katta «Sport zal» yoki «Фитнес» yozuvi ko'chaning narigi tomonidan o'qiladi."
