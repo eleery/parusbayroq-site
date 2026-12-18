@@ -6,7 +6,7 @@ lang: uz
 pair: regions
 cover: /img/blog/regions/reklamnye-flagi-samarkand-choyxona.webp
 coverAlt: "Bayroqlarni viloyatlarga yetkazib berish: Samarqanddagi eski g'ishtli ko'chada choyxona kirishida «Плов» va «Choyxona» reklama parus bayroqlari"
-draft: true
+draft: false
 faq:
   - q: "Samarqanddan Toshkentga kelmasdan reklama bayrog'ini buyurtma qilsa bo'ladimi?"
     a: "Ha. Telegramga logotip, matn va bayroq turadigan joyning suratini yuboring. Dizayner maketni bepul qiladi, siz uni tasdiqlab, Click, Payme yoki hisob raqamga o'tkazma orqali to'laysiz. 2–3 kundan keyin bayroq transport kompaniyasi orqali sizga jo'naydi."
