@@ -39,7 +39,7 @@
 - [x] Рекламный флаг зимой: снег, мороз, ветер — «рекламный флаг зимой», «qishda reklama bayrog'i» (одобрено 14.12) — ru/reklamnyy-flag-zimoy, uz/qishda-reklama-bayrogi (черновик 16.12, опубликовано 16.12 с одобрения владельца), документ: https://claude.ai/artifact/UMt3ru3X8J2tLKXzcbcoTV
 - [x] Флаги для фитнес-клуба и спортзала — «реклама фитнес клуба», «sport zal reklamasi» (одобрено 11.12) — ru/reklama-fitnes-kluba, uz/sport-zal-reklamasi (черновик 17.12, опубликовано 17.12 с одобрения владельца), документ: https://claude.ai/artifact/KfZKTRRksjynsBP2EbAQ3d
 - [x] Рекламные флаги с доставкой по регионам: Самарканд, Бухара, Фергана, Андижан и др. — «рекламные флаги Самарканд», «bayroq viloyatlarga yetkazib berish» (одобрено 11.12) — доставка, оплата и макет удалённо — только по фактам из knowledge.md — ru/reklamnye-flagi-samarkand, uz/bayroqlarni-viloyatlarga-yetkazib-berish (черновик 18.12, опубликовано 18.12 с одобрения владельца), документ: https://claude.ai/artifact/CV6gL2vJpSFWkezwhaHD1q
-- [ ] Флаги для магазина стройматериалов и хозтоваров — «реклама строительного магазина», «qurilish mollari do'koni reklamasi» (одобрено 14.12)
+- [~] Флаги для магазина стройматериалов и хозтоваров — «реклама строительного магазина», «qurilish mollari do'koni reklamasi» (одобрено 14.12) — ru/reklama-stroitelnogo-magazina, uz/qurilish-mollari-dokoni-reklamasi (черновик 19.12)
 - [ ] Флаги для продуктового магазина и минимаркета у дома — «реклама продуктового магазина», «oziq-ovqat do'koni reklamasi» (одобрено 14.12)
 - [ ] Флаги для мебельного магазина — «реклама мебельного магазина», «mebel do'koni reklamasi» (одобрено 14.12)
 - [ ] Флаги для тойхоны и банкетного зала — «реклама тойхоны», «to'yxona reklamasi» (одобрено 14.12)
