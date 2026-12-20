@@ -9,7 +9,7 @@ coverAlt: "Oziq-ovqat do'koni reklamasi: Toshkentda turar-joy binosining birinch
 draft: true
 faq:
   - q: "Oziq-ovqat do'koni oldiga qanday bayroq qo'yish kerak?"
-    a: "Ommabop M parus bayroq: konstruksiyasi bilan 3,7–3,8 metrga chiqadi va 450 000 so'm turadi. Bittasi — kirishda. Kirish hovli tomonda bo'lsa-yu, odamlar ko'chadan yursa, ikkinchisini uy burchagiga qo'yiladi: qayerga burilishni ko'rsatadi."
+    a: "Ommabop M parus bayroq: konstruksiyasi bilan 3,7–3,8 metrga chiqadi va 450 000 so'm turadi. Bittasi — kirishda. Kirish hovli tomonda bo'lsa-yu, odamlar ko'chadan yursa, ikkinchisi uy burchagiga qo'yiladi: qayerga burilishni ko'rsatadi."
   - q: "Minimarket bayrog'iga nima yozish kerak?"
     a: "Yurib ketayotib o'qiladigan bir-ikki so'z: «Oziq-ovqat», «Продукты», «Non va sut», «24/7». Kecha-kunduz ishlasangiz — buni bayroqning o'zida yozing. Tovarlarning uzun ro'yxati va narxlarni bayroqdan o'qishmaydi — ularni vitrina va shtender uchun qoldiring."
   - q: "Qishda va yomg'irda bayroq ko'chada buzilmaydimi?"
@@ -30,7 +30,7 @@ Oddiy peshlavha — 3 mln so'mdan, bayroq esa 450 000 so'm. Uni fasadga mahkamla
 
 ## Oziq-ovqat do'koni reklamasi: bayroqni qayerga qo'yish
 
-Uy yonidagi do'konga asosan piyoda kelishadi, shuning uchun bayroqni odamlar yuradigan joyga qo'yiladi:
+Uy yonidagi do'konga asosan piyoda kelishadi, shuning uchun bayroq odamlar yuradigan joyga qo'yiladi:
 
 1. **Kirishda.** Eng asosiy joy. Bayroq birinchi qavatdagi podyezdlar, dorixona va sartaroshxonalar orasida eshikni ko'rsatadi.
 2. **Uy burchagida.** Kirish hovli tomonda bo'lsa-yu, odamlar ko'chadan yoki bekatdan yursa, ikkinchi bayroqni burchakka qo'ying. U ko'rsatkichdek ishlaydi: «Oziq-ovqat — bu tomonda».
