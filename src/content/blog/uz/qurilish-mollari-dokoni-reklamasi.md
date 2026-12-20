@@ -1,12 +1,12 @@
 ---
 title: "Qurilish mollari do'koni reklamasi: yo'ldan ko'rinadigan bayroqlar"
 description: "Toshkentda qurilish mollari va xo'jalik mollari do'koni reklamasi: yo'l bo'yida, kirishda va fasad bo'ylab parus bayroqlar. Nima yozish — «Qurilish mollari», «Santexnika», «Стройматериалы». Konstruksiyali M bayroq — 450 000 so'm."
-date: 2026-12-19
+date: 2026-12-20
 lang: uz
 pair: building-store
 cover: /img/blog/building-store/reklama-stroitelnogo-magazina-flagi-u-dorogi.webp
 coverAlt: "Qurilish mollari do'koni reklamasi: Toshkentda qurilish mollari do'koni oldida yo'l bo'yida «Стройматериалы» va «Qurilish mollari» reklama parus bayroqlari"
-draft: true
+draft: false
 faq:
   - q: "Qurilish mollari do'koni oldiga qanday bayroq qo'yish kerak?"
     a: "Ommabop M parus bayroq: konstruksiyasi bilan 3,7–3,8 metrga chiqadi va 450 000 so'm turadi. Bittasi — yo'l bo'yida, burilishdan sal oldin, ikkinchisi — kirishda, yana 2–3 tasi — fasad bo'ylab. Bir qator M bayroq bitta katta L dan ko'proq ko'zga tashlanadi."
