@@ -9,7 +9,7 @@ coverAlt: "Mebel do'koni reklamasi: Toshkentda shoh ko'chadagi mebel saloni oldi
 draft: true
 faq:
   - q: "Mebel saloniga nechta bayroq kerak?"
-    a: "Yo'l bo'yidagi salonga odatda fasad bo'ylab 2–3 ta M bayroq va kirishda bittasi yetadi. Bir qator M bayroq bitta katta L dan ko'proq ko'zga tashlanadi — L atigi 20 sm baland. Konstruksiyali M bayroq 450 000 so'm turadi va 3,7–3,8 metrga chiqadi."
+    a: "Yo'l bo'yidagi salonga odatda fasad bo'ylab 2–3 ta M bayroq va kirishda bittasi yetadi. Bir qator M bayroq bitta katta L dan ko'proq ko'zga tashlanadi — L atigi 20 sm balandroq. Konstruksiyali M bayroq 450 000 so'm turadi va 3,7–3,8 metrga chiqadi."
   - q: "Mebel do'koni bayrog'iga nima yozish kerak?"
     a: "Asosiy narsa haqida bir-ikki so'z: nima sotasiz («Mebel», «Yumshoq mebel», «Oshxona mebeli buyurtmaga») yoki hozir qanday taklif bor («Chegirmalar», «Скидки», «Yangi kolleksiya»). Modellarning uzun ro'yxatini yo'ldan o'qishmaydi — uni zal va Instagram uchun qoldiring."
   - q: "Mebel bozoridagi do'kon oldiga bayroq qo'ysa bo'ladimi?"
