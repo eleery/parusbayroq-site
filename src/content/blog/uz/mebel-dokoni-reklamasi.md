@@ -6,7 +6,7 @@ lang: uz
 pair: furniture-store
 cover: /img/blog/furniture-store/reklama-mebelnogo-magazina-flagi-u-salona.webp
 coverAlt: "Mebel do'koni reklamasi: Toshkentda shoh ko'chadagi mebel saloni oldida «Мебель» va «Yumshoq mebel» reklama parus bayroqlari"
-draft: true
+draft: false
 faq:
   - q: "Mebel saloniga nechta bayroq kerak?"
     a: "Yo'l bo'yidagi salonga odatda fasad bo'ylab 2–3 ta M bayroq va kirishda bittasi yetadi. Bir qator M bayroq bitta katta L dan ko'proq ko'zga tashlanadi — L atigi 20 sm balandroq. Konstruksiyali M bayroq 450 000 so'm turadi va 3,7–3,8 metrga chiqadi."
