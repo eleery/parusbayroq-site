@@ -1,12 +1,12 @@
 ---
 title: "Oziq-ovqat do'koni reklamasi: uy yonidagi do'kon uchun bayroq"
 description: "Toshkentda uy yonidagi oziq-ovqat do'koni va minimarket reklamasi: kirishda va uy burchagida parus bayroq. Nima yozish — «Oziq-ovqat», «24/7», «Продукты». Konstruksiyali M bayroq — 450 000 so'm."
-date: 2026-12-20
+date: 2026-12-21
 lang: uz
 pair: grocery-store
 cover: /img/blog/grocery-store/reklama-produktovogo-magazina-flagi-u-vhoda.webp
 coverAlt: "Oziq-ovqat do'koni reklamasi: Toshkentda turar-joy binosining birinchi qavatidagi minimarket kirishida «Продукты» va «Oziq-ovqat» reklama parus bayroqlari"
-draft: true
+draft: false
 faq:
   - q: "Oziq-ovqat do'koni oldiga qanday bayroq qo'yish kerak?"
     a: "Ommabop M parus bayroq: konstruksiyasi bilan 3,7–3,8 metrga chiqadi va 450 000 so'm turadi. Bittasi — kirishda. Kirish hovli tomonda bo'lsa-yu, odamlar ko'chadan yursa, ikkinchisi uy burchagiga qo'yiladi: qayerga burilishni ko'rsatadi."
