@@ -122,7 +122,7 @@
  "/img/blog/clothing-sale/reklama-rasprodazhi-flagi-u-magazina-odezhdy.webp": {
   "width": 1200,
   "height": 675,
-  "bytes": 137272,
+  "bytes": 136978,
   "og": "/img/blog/clothing-sale/reklama-rasprodazhi-flagi-u-magazina-odezhdy-og.jpg"
  },
  "/img/blog/construction/flagi-na-bochkah-osnovaniyah-veter-tashkent.webp": {
@@ -446,7 +446,7 @@
  "/img/blog/hotel/flagi-dlya-gostinitsy-na-fasade.webp": {
   "width": 1200,
   "height": 675,
-  "bytes": 158166,
+  "bytes": 157484,
   "og": "/img/blog/hotel/flagi-dlya-gostinitsy-na-fasade-og.jpg"
  },
  "/img/blog/install/flag-vhod-zdes-u-spuska-v-magazin.webp": {
@@ -683,23 +683,29 @@
   "bytes": 173166,
   "og": "/img/blog/pharmacy/reklama-apteki-flagi-u-vhoda-og.jpg"
  },
- "/img/blog/pickup-point/flag-buyurtma-berish-punkti-u-vezda-vo-dvor.webp": {
+ "/img/blog/pickup-point/flag-bts-u-otdeleniya-dostavki.webp": {
   "width": 1200,
   "height": 675,
-  "bytes": 138758,
-  "og": "/img/blog/pickup-point/flag-buyurtma-berish-punkti-u-vezda-vo-dvor-og.jpg"
+  "bytes": 109180,
+  "og": "/img/blog/pickup-point/flag-bts-u-otdeleniya-dostavki-og.jpg"
  },
- "/img/blog/pickup-point/flag-ezhednevno-chasy-raboty-u-dveri.webp": {
+ "/img/blog/pickup-point/flag-ozon-u-punkta-vydachi-vo-dvore.webp": {
   "width": 1200,
   "height": 675,
-  "bytes": 145256,
-  "og": "/img/blog/pickup-point/flag-ezhednevno-chasy-raboty-u-dveri-og.jpg"
+  "bytes": 176728,
+  "og": "/img/blog/pickup-point/flag-ozon-u-punkta-vydachi-vo-dvore-og.jpg"
  },
- "/img/blog/pickup-point/reklama-punkta-vydachi-flag-u-vhoda.webp": {
+ "/img/blog/pickup-point/flag-wildberries-u-vitriny-punkta-vydachi.webp": {
   "width": 1200,
   "height": 675,
-  "bytes": 169158,
-  "og": "/img/blog/pickup-point/reklama-punkta-vydachi-flag-u-vhoda-og.jpg"
+  "bytes": 97614,
+  "og": "/img/blog/pickup-point/flag-wildberries-u-vitriny-punkta-vydachi-og.jpg"
+ },
+ "/img/blog/pickup-point/reklama-punkta-vydachi-flag-uzum.webp": {
+  "width": 1200,
+  "height": 675,
+  "bytes": 169518,
+  "og": "/img/blog/pickup-point/reklama-punkta-vydachi-flag-uzum-og.jpg"
  },
  "/img/blog/plaids/dvustoronniy-pled-i-sharf-s-logotipom.webp": {
   "width": 1200,

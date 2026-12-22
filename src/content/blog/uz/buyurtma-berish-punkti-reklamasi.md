@@ -4,14 +4,14 @@ description: "Toshkentda buyurtma berish punkti reklamasi: yo'l bo'yida, hovliga
 date: 2026-12-22
 lang: uz
 pair: pickup-point
-cover: /img/blog/pickup-point/reklama-punkta-vydachi-flag-u-vhoda.webp
-coverAlt: "Buyurtma berish punkti reklamasi: Toshkentda turar-joy binosining birinchi qavatidagi buyurtma berish punkti kirishida «Пункт выдачи» reklama parus bayrog'i"
-draft: true
+cover: /img/blog/pickup-point/reklama-punkta-vydachi-flag-uzum.webp
+coverAlt: "Buyurtma berish punkti reklamasi: Toshkentda turar-joy binosining birinchi qavatidagi buyurtma berish punkti kirishida Uzum logotipli reklama parus bayrog'i"
+draft: false
 faq:
   - q: "Buyurtma berish punktiga nechta bayroq kerak?"
     a: "Odatda ikkitasi yetadi: bittasi yo'l bo'yida yoki hovliga burilishda, ikkinchisi eshik oldida. Punkt ko'chadan to'g'ridan-to'g'ri ko'rinsa, kirishdagi bitta M bayroqdan boshlasa bo'ladi — u konstruksiya bilan 450 000 so'm turadi va 3,7–3,8 metrga chiqadi."
   - q: "Buyurtma berish punkti bayrog'iga nima yozish kerak?"
-    a: "Katta qilib — «Buyurtma berish punkti» yoki «Пункт выдачи», pastroqda — ish vaqti yoki «Kirish hovlidan» strelkasi. Uzun matnni yo'ldan o'qishmaydi: ikki-uch so'z va quti belgisi yaxshiroq ishlaydi."
+    a: "Katta qilib — «Buyurtma berish punkti» yoki «Пункт выдачи», pastroqda — ish vaqti yoki «Kirish hovlidan» strelkasi. Punkt marketpleys yoki yetkazib berish xizmati nomi bilan ishlasa, bayroqqa ularning logotipi va firma rangi qo'yiladi. Uzun matnni yo'ldan o'qishmaydi: ikki-uch so'z va quti belgisi yaxshiroq ishlaydi."
   - q: "Bayroq qo'yish uchun fasadni teshish kerakmi?"
     a: "Yo'q. Bayroq suv yoki qum solingan 22 litrli og'ir bochkada turadi, asboblarsiz taxminan 2 daqiqada yig'iladi va 15 m/s gacha shamolga chidaydi. Kechqurun uni ichkariga olib kirib, ertalab yana qo'yish mumkin — bu bir daqiqa oladi."
   - q: "Bir nechta punkt uchun bir xil bayroq buyurtma qilsa bo'ladimi?"
@@ -38,7 +38,7 @@ Oddiy peshlavha — 3 mln so'mdan, bayroq esa 450 000 so'm. Uni fasadga mahkamla
 
 Bayroq qo'shnilarning yo'liga xalaqit bermasin va hovlidagi mashinalarga ko'rinishni to'smasin — uni eshikning yon tomoniga yoki devor yoniga qo'ying. Bayroqni banner, shtender va peshlavha bilan solishtirish — [«Do'kon kirishidagi reklama»](/uz/blog/dokon-kirishidagi-reklama/) maqolasida.
 
-![Toshkentda turar-joy binosi hovlisiga burilishda strelkali «Buyurtma berish punkti» reklama parus bayrog'i](/img/blog/pickup-point/flag-buyurtma-berish-punkti-u-vezda-vo-dvor.webp "Hovliga burilishdagi strelkali bayroq xaridorni eshikka olib boradi")
+![Toshkentda turar-joy binosi hovlisidagi buyurtma berish punkti kirishida Ozon logotipli reklama parus bayrog'i](/img/blog/pickup-point/flag-ozon-u-punkta-vydachi-vo-dvore.webp "Misol: hovlidagi kirish oldidagi Ozon logotipli bayroq eshikka burilishdan oldinroq yo'lakdan ko'rinadi")
 
 ## Buyurtma berish punkti bayrog'iga nima yozish kerak
 
@@ -50,11 +50,15 @@ Bayroqni yurib ketayotib o'qishadi, shuning uchun eng asosiysini qoldiring:
 
 Belgi — quti yoki posilka: uni so'zsiz ham tushunishadi. Rang — yorqin va kontrastli, bayroq kulrang panel uy fonida ajralib turishi uchun: to'q sariq, yashil, qizil. Rus va o'zbek tilidagi yana qisqa iboralar — [«Reklama bayrog'iga nima yozish kerak»](/uz/blog/reklama-bayrogiga-nima-yozish/) maqolasida.
 
-![Toshkentda buyurtma berish punkti kirishida «Ежедневно 9:00–21:00» reklama parus bayrog'i](/img/blog/pickup-point/flag-ezhednevno-chasy-raboty-u-dveri.webp "Eshik oldidagi ish vaqti yozilgan bayroq: xaridor punkt ochiqligini darrov ko'radi")
+Punkt marketpleys yoki yetkazib berish xizmati nomi bilan ishlasa — Uzum Market, Ozon, Wildberries, BTS — bayroqqa ularning logotipi va firma rangi qo'yiladi: xaridor tanish belgini uzoqdan taniydi. Logotipni yaxshi sifatda yuboring, marketpleysning punktni bezashga talablari bo'lsa — ularni ham yuboring, dizayner maketni shunga qarab tayyorlaydi.
+
+![Toshkentda uyning birinchi qavatidagi buyurtma berish punkti vitrinasi oldida Wildberries logotipli reklama parus bayrog'i](/img/blog/pickup-point/flag-wildberries-u-vitriny-punkta-vydachi.webp "Misol: vitrina oldidagi Wildberries logotipli bayroq — tanish belgi ko'chaning narigi tomonidan ko'rinadi")
 
 ## Bir nechta punkt uchun bayroqlar
 
 Bir nechta punktingiz bo'lsa, bitta maket bo'yicha bir xil bayroqlar buyurtma qilish qulay: har bir tumanda xaridorlar bir xil bayroqni ko'radi va punktingizni darrov taniydi. Bizdan tarmoqlar bayroq buyurtma qiladi — masalan, Yandex Go, Paynet va Uzum. Bir xil bayroqlarni optom qanday qilib, O'zbekiston bo'ylab qanday jo'natishimiz — [«Filiallar va do'konlar tarmog'i uchun bayroqlar»](/uz/blog/filiallar-uchun-bayroqlar/) maqolasida.
+
+![Yetkazib berish xizmati bo'limi kirishida BTS logotipli reklama parus bayrog'i](/img/blog/pickup-point/flag-bts-u-otdeleniya-dostavki.webp "Misol: yetkazib berish xizmati bo'limi oldida BTS logotipli bayroq — bo'limlar tarmog'i uchun bitta maket bo'yicha bir xil bayroqlar buyurtma qilish qulay")
 
 Bayroq yil bo'yi xizmat qiladi: bayroq to'ridan qilingan mato quyoshda rangini yo'qotmaydi, yomg'ir va qor unga ta'sir qilmaydi, konstruksiya 15 m/s gacha shamolga chidaydi. Qishda bochkaga qum solgan qulayroq. Ish vaqti yoki kirish o'zgarsa, konstruksiya qoladi — faqat mato almashadi: konstruksiyasiz M mato 200 000 so'm turadi.
 

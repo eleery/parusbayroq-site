@@ -6,7 +6,7 @@ lang: uz
 pair: highway
 cover: /img/blog/highway/reklama-na-trasse-flagi-u-kafe.webp
 coverAlt: "Trassa bo'yida reklama: Toshkent viloyatida trassa bo'yidagi kafe oldida «Кафе» va «Osh» reklama parus bayroqlari"
-draft: true
+draft: false
 faq:
   - q: "Yo'l bo'yidagi kafe yoki avtoservis oldiga bayroqlarni qayerga qo'yish kerak?"
     a: "Oldindan, burilishdan oldin yo'l bo'yiga — haydovchi sizni ko'rib, tezlikni pasaytirishga ulgurishi uchun. Yana bittasi — kirishga va 2–3 tasi fasad bo'ylab. Bayroq trassaga qaytib chiqayotgan mashinalarga ko'rinishni to'smasin."

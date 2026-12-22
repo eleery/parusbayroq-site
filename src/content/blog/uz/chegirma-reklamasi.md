@@ -5,8 +5,8 @@ date: 2026-12-22
 lang: uz
 pair: clothing-sale
 cover: /img/blog/clothing-sale/reklama-rasprodazhi-flagi-u-magazina-odezhdy.webp
-coverAlt: "Chegirma reklamasi: Toshkentda kiyim do'koni kirishida «Распродажа» va «Chegirmalar» reklama parus bayroqlari"
-draft: true
+coverAlt: "Chegirma reklamasi: Toshkentda kiyim do'koni kirishida foiz belgili «Skidka» va «Chegirmalar» reklama parus bayroqlari"
+draft: false
 faq:
   - q: "Har bir chegirmaga yangi bayroq olish kerakmi?"
     a: "Yo'q. Konstruksiya qoladi, faqat mato almashadi: konstruksiyasiz M mato 200 000 so'm turadi va o'sha konstruksiyaga kiygiziladi. Yangi mato maketini dizayner bepul qiladi."
@@ -56,7 +56,7 @@ Konstruksiyasiz M mato 200 000 so'm turadi, har bir yangi mato maketini dizayner
 
 Trotuardan ikki-uch so'zni o'qishga ulgurishadi, shuning uchun bitta asosiy fikrni qoldiring:
 
-- **so'zning o'zi** — «Chegirmalar», «Распродажа», «Sale»;
+- **so'zning o'zi** — «Chegirmalar», «Распродажа», «Sale» yoki foiz belgili lotincha «Skidka»: uni hamma tushunadi;
 - **chegirma miqdori** — «50% gacha chegirma», «Poyabzalga −30%»;
 - **muddat** — «Faqat 31-yanvargacha», «Oxirgi kunlar»: muddat xaridorni shoshiltiradi;
 - **chegirmadan keyin** — «Yangi kolleksiya», «Новая коллекция».

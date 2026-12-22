@@ -5,15 +5,15 @@ date: 2026-12-22
 lang: uz
 pair: hotel
 cover: /img/blog/hotel/flagi-dlya-gostinitsy-na-fasade.webp
-coverAlt: "Mehmonxona uchun bayroqlar: Toshkentda mehmonxona fasadidagi O'zbekiston bayrog'i va mehmonxona bayroqlari, kirishda «Гостиница» reklama parus bayrog'i"
-draft: true
+coverAlt: "Mehmonxona uchun bayroqlar: Toshkentda mehmonxona fasadidagi O'zbekiston bayrog'i va mehmonxona bayroqlari, kirishda «Hotel» reklama parus bayrog'i"
+draft: false
 faq:
   - q: "Mehmonxona fasadiga qanday bayroqlar ilinadi?"
     a: "Ko'pincha O'zbekiston bayrog'i, mehmonlar keladigan davlatlarning bayroqlari va mehmonxonaning logotipli bayrog'i. Fasadda flagshtoklar bo'lsa, istalgan o'lchamda klassik bayroq qilamiz: masalan, 150×100 sm bayroq 120 000 so'm turadi."
   - q: "Fasad uchun O'zbekiston bayrog'ining qaysi o'lchamini tanlash kerak?"
     a: "Rasmiy nisbat — 1:2, unga 300×150 sm to'g'ri keladi, 280 000 so'm. Bizning ixcham 1:1,5 variantimiz ham bor — 100×70, 150×100 yoki 225×150 sm. Bayroqni rasmiy tasvir bo'yicha bosamiz."
   - q: "Kirishdagi parus bayroqqa nima yozish kerak?"
-    a: "Hammaga tushunarli bitta so'z: «Hotel», «Hostel», «Mehmonxona» yoki «Гостиница», kirish hovlida bo'lsa — strelka. Lotincha yozuvni chet ellik mehmon ham, taksi haydovchisi ham o'qiydi, bitta dizaynni esa ikki tilda qilsa bo'ladi."
+    a: "Hammaga tushunarli bitta so'z: «Hotel», «Hostel» yoki «Mehmonxona», kirish hovlida bo'lsa — strelka. Lotincha yozuvni chet ellik mehmon ham, taksi haydovchisi ham o'qiydi, bitta dizaynni esa ikki tilda qilsa bo'ladi."
   - q: "Bayroqlar quyoshda oqarib ketmaydimi?"
     a: "Yo'q. Bosma sublimatsion: bo'yoq mato tolalariga kirib, uning bir qismiga aylanadi, shuning uchun oqarmaydi, yorilmaydi va yuvilib ketmaydi. Yomg'ir va qor bayroqqa ta'sir qilmaydi, matoni kuchli oqartiruvchilarsiz yuvsa bo'ladi."
 ---
@@ -52,7 +52,7 @@ Parus bayroq mehmon qayerga borishni hal qiladigan joyga qo'yiladi:
 
 Yozuv chet ellik mehmonga ham, taksi haydovchisiga ham, mahalliy mehmonga ham birinchi qarashdayoq tushunarli bo'lishi kerak:
 
-- **bu nima** — «Hotel», «Hostel», «Mehmonxona», «Гостиница»;
+- **bu nima** — «Hotel», «Hostel», «Mehmonxona»;
 - **nomi** — peshlavhadagi shrift va ranglarda;
 - **qayerga borish** — kirish hovlida bo'lsa, strelka.
 
