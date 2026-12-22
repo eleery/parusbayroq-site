@@ -6,7 +6,7 @@ lang: uz
 pair: flag-design
 cover: /img/blog/flag-design/dizayn-reklamnogo-flaga-tsvety-gullar.webp
 coverAlt: "Reklama bayrog'i dizayni: Toshkentdagi gul do'koni oldida bir xil uslubdagi «Цветы» va «Gullar» parus bayroqlari"
-draft: true
+draft: false
 faq:
   - q: "Reklama bayrog'i dizayni qancha turadi?"
     a: "Hech narsa: maketni dizaynerimiz bepul qiladi. Siz logotip yoki peshlavha suratini yuborasiz, biz maket tayyorlab ko'rsatamiz. Siz «ha» demaguningizcha bosmaymiz."

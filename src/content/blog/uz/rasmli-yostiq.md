@@ -6,7 +6,7 @@ lang: uz
 pair: photo-pillow
 cover: /img/blog/photo-pillow/podushki-s-foto-na-divane.webp
 coverAlt: "Rasmli yostiq: Toshkentda divandagi uchta bosmali yostiq — malla mushuk surati, bigl surati va «Так выглядит лучшая мама в мире» yozuvi"
-draft: true
+draft: false
 faq:
   - q: "Rasmli yostiq qancha turadi?"
     a: "Jildi bilan yostiq — 90 000 so'mdan, alohida jild — 50 000 so'mdan. Bitta yostiq ham buyurtma qilsa bo'ladi, taxminan 3 kunda qilamiz. Katta buyurtmalarga — chegirma."

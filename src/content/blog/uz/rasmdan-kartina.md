@@ -6,7 +6,7 @@ lang: uz
 pair: photo-painting
 cover: /img/blog/photo-painting/kartina-po-foto-kot-nad-divanom.webp
 coverAlt: "Rasmdan kartina: Toshkentdagi xonadonda divan ustidagi devorda matoga bosilgan va yog'och ramkaga tortilgan malla mushuk surati"
-draft: true
+draft: false
 faq:
   - q: "Rasmdan kartina nimadan qilinadi?"
     a: "Suratni Oksford matosiga bosamiz va yog'och ramkaga tortamiz — xolstdagi kartinadek ko'rinadi. Oksford — jinsiga o'xshash zich mato: uni yirtish juda qiyin, ranglar yorqin, mayda detallar aniq chiqadi."

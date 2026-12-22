@@ -6,7 +6,7 @@ lang: uz
 pair: aprons
 cover: /img/blog/aprons/fartuki-s-logotipom-dlya-kofeyni.webp
 coverAlt: "Toshkentdagi qahvaxona uchun logotipli fartuk: bar peshtaxtasi ortida ilgaklarda osilgan «Чинар кофе» yozuvli uchta jigarrang fartuk"
-draft: true
+draft: false
 faq:
   - q: "Logotipli fartuk qancha turadi?"
     a: "Donasi 85 000 so'mdan. Aniq narxni model va soniga qarab hisoblab beramiz. Bitta fartuk ham buyurtma qilsa bo'ladi, katta buyurtmalarga esa — chegirma."
