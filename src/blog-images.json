@@ -356,7 +356,7 @@
  "/img/blog/flag-design/flag-mnogo-melkogo-teksta-i-kontrastnyy-flag.webp": {
   "width": 1200,
   "height": 675,
-  "bytes": 122006,
+  "bytes": 130692,
   "og": "/img/blog/flag-design/flag-mnogo-melkogo-teksta-i-kontrastnyy-flag-og.jpg"
  },
  "/img/blog/flag-phrases/flagi-kofe-s-soboy-issiq-non-kofeynya.webp": {
@@ -725,6 +725,12 @@
   "bytes": 70024,
   "og": "/img/blog/photo-painting/kartina-po-foto-kot-nad-divanom-og.jpg"
  },
+ "/img/blog/photo-painting/kartina-po-foto-semeynoe-foto-v-gostinoy.webp": {
+  "width": 1200,
+  "height": 675,
+  "bytes": 68408,
+  "og": "/img/blog/photo-painting/kartina-po-foto-semeynoe-foto-v-gostinoy-og.jpg"
+ },
  "/img/blog/photo-painting/kartina-pop-art-kot-u-novogodney-elki.webp": {
   "width": 1200,
   "height": 675,
@@ -737,11 +743,11 @@
   "bytes": 81012,
   "og": "/img/blog/photo-painting/kartiny-s-vidami-tashkenta-v-kafe-og.jpg"
  },
- "/img/blog/photo-pillow/podushka-pop-art-portret-kota.webp": {
+ "/img/blog/photo-pillow/podushka-pop-art-portret-docheri.webp": {
   "width": 1200,
   "height": 675,
-  "bytes": 89642,
-  "og": "/img/blog/photo-pillow/podushka-pop-art-portret-kota-og.jpg"
+  "bytes": 98594,
+  "og": "/img/blog/photo-pillow/podushka-pop-art-portret-docheri-og.jpg"
  },
  "/img/blog/photo-pillow/podushka-s-foto-v-podarok-na-novyy-god.webp": {
   "width": 1200,

@@ -53,6 +53,8 @@ Dizayner oddiy manbadan ham chiroyli maketni bepul tayyorlaydi. Siz maketni ko'r
 
 Shaxsiy surat tushirilgan kartinani shkafga olib qo'yishmaydi: uni devorga osishadi va u yillar davomida kim sovg'a qilganini eslatib turadi. Bu Yangi yil, tug'ilgan kun, to'y yilligi yoki yangi uyga ko'chish uchun yaxshi sovg'a. Ota-onaga — oilaviy surat, do'stga — itining portreti, hamkasbga — pop-art uslubidagi quvnoq portret.
 
+![Oilaviy suratdan kartina: kuzgi bog'dagi skameykada qizi va o'g'li bilan ota-ona, matoga bosilgan va yog'och ramkaga tortilgan surat xonadondagi komod tepasidagi devorda](/img/blog/photo-painting/kartina-po-foto-semeynoe-foto-v-gostinoy.webp "Misol: komod tepasida oilaviy surat tushirilgan kartina")
+
 Bayramga oldindan buyurtma qiling: kartinani taxminan 3 kunda qilamiz, yana surat tanlash va maketni tasdiqlash uchun vaqt kerak. Yanvarda 2-sanadan ishlaymiz. Boshqa sovg'a g'oyalari — pled, yostiq va dasturxonlar — [«Yangi yil dasturxonlari, pled va yostiqlar»](/uz/blog/yangi-yil-dasturxonlari-va-sovgalar/) maqolasida, hamkasblarga 14-yanvar sovg'alari esa — [«14-yanvar sovg'alari»](/uz/blog/14-yanvar-sovgalari/) maqolasida.
 
 ## Kafe, ofis va mehmonxona uchun kartinalar

@@ -37,7 +37,7 @@ Harf bilan fon yorqinligi bo'yicha bir-biriga yaqin bo'lsa, ishlamaydi: oq ustid
 
 Oddiy tekshiruv: maketni telefon ekranida barmoq kattaligigacha kichraytiring. So'z baribir o'qilsa — bayroq ko'chadan ko'rinadi.
 
-![Toshkentda telefon ta'mirlash ustaxonasi oldida ikkita reklama parus bayrog'i: mayda yozuvli och rangli bayroq va katta yozuvli ko'k «Telefon ta'miri» bayrog'i](/img/blog/flag-design/flag-mnogo-melkogo-teksta-i-kontrastnyy-flag.webp "Chapda — yo'ldan o'qib bo'lmaydigan mayda och qatorlar. O'ngda — ko'k ustida oq rangda bitta katta so'z")
+![Toshkentda telefon ta'mirlash ustaxonasi oldida ikkita reklama parus bayrog'i: mayda yozuvli och rangli bayroq va telefon belgisi, katta yozuv va pastda rasm tushirilgan ko'k «Telefon ta'miri» bayrog'i](/img/blog/flag-design/flag-mnogo-melkogo-teksta-i-kontrastnyy-flag.webp "Chapda — yo'ldan o'qib bo'lmaydigan mayda och qatorlar. O'ngda — tepada belgi, ko'k ustida oq rangda bitta katta so'z va pastda rasm")
 
 ## Shrift va harf o'lchami
 

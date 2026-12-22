@@ -51,9 +51,9 @@ Surat mos keladimi-yo'qmi bilmasangiz — shunchaki yuboring. Dizayner maketni b
 
 ## Pop-art portret va almashtiriladigan jild
 
-![Kresloda pop-art uslubidagi mushuk portreti — to'rtta rangli portret — tushirilgan rasmli yostiq va parashyutchi mushukli yostiq jildi](/img/blog/photo-pillow/podushka-pop-art-portret-kota.webp "Mushukning oddiy suratidan — pop-art portret, yonida esa almashtirish uchun jild")
+![Bolalar xonasidagi sariq kresloda qizcha portreti pop-art uslubida tushirilgan rasmli yostiq — yorqin ranglar, aniq kontur va nuqtali fon](/img/blog/photo-pillow/podushka-pop-art-portret-docheri.webp "Misol: qizingizning oddiy suratidan — pop-art uslubidagi portret")
 
-Dizayner oddiy suratdan pop-art uslubidagi portret qilishi mumkin: turli yorqin ranglardagi to'rtta bir xil portret, xuddi mashhur kartinalardagidek. Yoki GTA uslubidagi portret — yorqin ranglar va aniq kontur, xuddi o'yin muqovasidagidek. Maket — bepul.
+Dizayner oddiy suratdan pop-art uslubidagi portret qilishi mumkin: yorqin ranglar, qalin qora kontur va nuqtali fon, xuddi komiksdagidek. Qizingiz yoki o'g'lingiz portreti tushirilgan bunday yostiqni bola darrov taniydi va hech kimga bermaydi. Yoki GTA uslubidagi portret — xuddi o'yin muqovasidagidek. Maket — bepul.
 
 Yostiq jildini alohida ham buyurtma qilsa bo'ladi — 50 000 so'mdan. Shunda yostiqning «kayfiyati» o'zgaradi: qishda — Yangi yil rasmi, yozda — parashyutchi mushuk, tug'ilgan kunga — tug'ilgan kun egasining surati. Yostiqning o'zi qoladi, faqat jildi almashadi.
 
