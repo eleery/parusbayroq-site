@@ -1,4 +1,22 @@
 {
+ "/img/blog/aprons/fartuk-barbera-s-logotipom.webp": {
+  "width": 1200,
+  "height": 675,
+  "bytes": 62880,
+  "og": "/img/blog/aprons/fartuk-barbera-s-logotipom-og.jpg"
+ },
+ "/img/blog/aprons/fartuki-dlya-pekarni-non-uyi.webp": {
+  "width": 1200,
+  "height": 675,
+  "bytes": 112812,
+  "og": "/img/blog/aprons/fartuki-dlya-pekarni-non-uyi-og.jpg"
+ },
+ "/img/blog/aprons/fartuki-s-logotipom-dlya-kofeyni.webp": {
+  "width": 1200,
+  "height": 675,
+  "bytes": 48506,
+  "og": "/img/blog/aprons/fartuki-s-logotipom-dlya-kofeyni-og.jpg"
+ },
  "/img/blog/auto/avtomoyka-oldiga-bayroq-qoyish-sxema.webp": {
   "width": 1200,
   "height": 675,
@@ -322,6 +340,24 @@
   "height": 675,
   "bytes": 140384,
   "og": "/img/blog/fitness/reklama-fitnes-kluba-flagi-u-vhoda-og.jpg"
+ },
+ "/img/blog/flag-design/dizayn-reklamnogo-flaga-tsvety-gullar.webp": {
+  "width": 1200,
+  "height": 675,
+  "bytes": 187264,
+  "og": "/img/blog/flag-design/dizayn-reklamnogo-flaga-tsvety-gullar-og.jpg"
+ },
+ "/img/blog/flag-design/flag-dorixona-vertikalnaya-nadpis.webp": {
+  "width": 1200,
+  "height": 675,
+  "bytes": 147188,
+  "og": "/img/blog/flag-design/flag-dorixona-vertikalnaya-nadpis-og.jpg"
+ },
+ "/img/blog/flag-design/flag-mnogo-melkogo-teksta-i-kontrastnyy-flag.webp": {
+  "width": 1200,
+  "height": 675,
+  "bytes": 122006,
+  "og": "/img/blog/flag-design/flag-mnogo-melkogo-teksta-i-kontrastnyy-flag-og.jpg"
  },
  "/img/blog/flag-phrases/flagi-kofe-s-soboy-issiq-non-kofeynya.webp": {
   "width": 1200,
@@ -682,6 +718,42 @@
   "height": 675,
   "bytes": 173166,
   "og": "/img/blog/pharmacy/reklama-apteki-flagi-u-vhoda-og.jpg"
+ },
+ "/img/blog/photo-painting/kartina-po-foto-kot-nad-divanom.webp": {
+  "width": 1200,
+  "height": 675,
+  "bytes": 70024,
+  "og": "/img/blog/photo-painting/kartina-po-foto-kot-nad-divanom-og.jpg"
+ },
+ "/img/blog/photo-painting/kartina-pop-art-kot-u-novogodney-elki.webp": {
+  "width": 1200,
+  "height": 675,
+  "bytes": 106068,
+  "og": "/img/blog/photo-painting/kartina-pop-art-kot-u-novogodney-elki-og.jpg"
+ },
+ "/img/blog/photo-painting/kartiny-s-vidami-tashkenta-v-kafe.webp": {
+  "width": 1200,
+  "height": 675,
+  "bytes": 81012,
+  "og": "/img/blog/photo-painting/kartiny-s-vidami-tashkenta-v-kafe-og.jpg"
+ },
+ "/img/blog/photo-pillow/podushka-pop-art-portret-kota.webp": {
+  "width": 1200,
+  "height": 675,
+  "bytes": 89642,
+  "og": "/img/blog/photo-pillow/podushka-pop-art-portret-kota-og.jpg"
+ },
+ "/img/blog/photo-pillow/podushka-s-foto-v-podarok-na-novyy-god.webp": {
+  "width": 1200,
+  "height": 675,
+  "bytes": 102306,
+  "og": "/img/blog/photo-pillow/podushka-s-foto-v-podarok-na-novyy-god-og.jpg"
+ },
+ "/img/blog/photo-pillow/podushki-s-foto-na-divane.webp": {
+  "width": 1200,
+  "height": 675,
+  "bytes": 119626,
+  "og": "/img/blog/photo-pillow/podushki-s-foto-na-divane-og.jpg"
  },
  "/img/blog/pickup-point/flag-bts-u-otdeleniya-dostavki.webp": {
   "width": 1200,
