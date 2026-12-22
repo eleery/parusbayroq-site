@@ -6,7 +6,7 @@ lang: uz
 pair: wedding-hall
 cover: /img/blog/wedding-hall/reklama-toyhony-flagi-u-vhoda.webp
 coverAlt: "To'yxona reklamasi: Toshkentda to'yxona kirishida «Банкетный зал» va «To'yxona» reklama parus bayroqlari"
-draft: true
+draft: false
 faq:
   - q: "To'yxonaga nechta bayroq kerak?"
     a: "Odatda zal oldidagi yo'l bo'yiga 2–3 ta M bayroq, kirishga 1–2 ta va parkovka kirishiga bitta. Bir qator M bayroq bitta katta L dan ko'proq ko'zga tashlanadi — L atigi 20 sm balandroq. Konstruksiyali M bayroq 450 000 so'm turadi va 3,7–3,8 metrga chiqadi."
