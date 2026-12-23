@@ -6,7 +6,7 @@ lang: uz
 pair: photo-curtains
 cover: /img/blog/photo-curtains/fotoshtory-s-gorami-v-gostinoy.webp
 coverAlt: "Fotoparda buyurtmaga: Toshkentdagi xonadon zalida derazadagi ko'lli tog' manzarasi bosilgan pardalar"
-draft: true
+draft: false
 faq:
   - q: "Fotoparda qancha turadi?"
     a: "2,90 × 3 m o'lchamdagi komplekt — 400 000 so'mdan. Boshqa o'lchamni o'lchovlaringiz bo'yicha hisoblab beramiz. Bitta komplekt ham buyurtma qilsa bo'ladi, katta buyurtmalarga — chegirma."
