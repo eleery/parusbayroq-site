@@ -10,6 +10,8 @@ export const CONTACTS = {
   mapWidget: 'https://yandex.ru/map-widget/v1/?oid=3296432984&ol=biz&z=16',
   // Reviews tab of the same card: the «leave a review» button under the reviews on the home page.
   mapReviews: 'https://yandex.uz/maps/org/parus_bayroq/3296432984/reviews/',
+  // Google Maps card (owner 24.12.2026; address fixed to Shota Rustaveli 150 the same day).
+  google: 'https://share.google/FvIjGj7yHukaB1SGF',
 };
 export const paths = (lang) => lang === 'ru'
   ? { home: '/', privacy: '/privacy/' }
@@ -42,10 +44,10 @@ export function businessSchema(lang, description) {
     openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '09:00', closes: '18:30' }],
     paymentAccepted: 'Click, Payme, Cash, Bank transfer',
     hasMap: CONTACTS.map,
-    sameAs: [CONTACTS.channel, CONTACTS.instagram, CONTACTS.map],
+    sameAs: [CONTACTS.channel, CONTACTS.instagram, CONTACTS.map, CONTACTS.google],
   };
 }
 
 // Last content change of the static pages (home, order page, privacy) — bump when they change.
 // Used as <lastmod> in sitemap.xml so search engines trust the dates.
-export const STATIC_UPDATED = '2026-12-14';
+export const STATIC_UPDATED = '2026-12-24';

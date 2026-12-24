@@ -138,6 +138,8 @@ export function renderHome(lang, { blog = false, articles = [], articleText = nu
   // Under the reviews: a link to leave a review on the Yandex Maps card (owner 07.12.2026).
   $('.reviews__slider-wrap').after(`<div class="reviews__cta"><a href="${CONTACTS.mapReviews}" class="btn btn--light-outline" target="_blank" rel="noopener">${t.reviews_yandex} →</a></div>`);
   $('.contacts-grid').after(`<div class="contacts-map"><iframe src="${CONTACTS.mapWidget}" title="${t.contacts_map_title}" loading="lazy" allowfullscreen></iframe></div>`);
+  // Under the map: our cards on Yandex Maps and Google Maps (owner 24.12.2026).
+  $('.contacts-map').after(`<p class="contacts-maps">${t.contacts_maps_label}: <a href="${CONTACTS.map}" target="_blank" rel="noopener">${t.contacts_maps_yandex}</a> · <a href="${CONTACTS.google}" target="_blank" rel="noopener">${t.contacts_maps_google}</a></p>`);
 
   // Contacts: Telegram button next to the call button.
   $('.contacts-cta a[href^="tel:"]').after(`<a href="${CONTACTS.manager}" class="btn btn--tg btn--lg" target="_blank" rel="noopener">${TG_ICON}<span>${t.contacts_tg_btn}</span></a>`);
