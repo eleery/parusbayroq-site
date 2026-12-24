@@ -6,7 +6,7 @@ lang: uz
 pair: phone-shop
 cover: /img/blog/phone-shop/reklama-magazina-telefonov-flagi-u-vhoda.webp
 coverAlt: "Telefon do'koni reklamasi: Toshkentda turar-joy binosining birinchi qavatidagi telefon do'koni kirishida «Ремонт телефонов» va «Aksessuarlar» yozuvli ikkita reklama parus bayrog'i"
-draft: true
+draft: false
 faq:
   - q: "Telefon do'koni uchun bayroq qancha turadi?"
     a: "Ommabop M parus bayroq (280 × 70 sm) konstruksiya — flagshtok va bochka bilan birga 450 000 so'm turadi. Yangi yozuv kerak bo'lganda konstruksiya qoladi, M matosining o'zi 200 000 so'm. Bittadan buyurtma qilsa bo'ladi, katta buyurtmalarga — chegirma."
