@@ -6,7 +6,7 @@ lang: uz
 pair: flower-shop
 cover: /img/blog/flower-shop/reklama-tsvetochnogo-magazina-flagi-u-vhoda.webp
 coverAlt: "Gul do'koni reklamasi: Toshkentda turar-joy binosining birinchi qavatidagi gul do'koni kirishida «Цветы» va «Gullar» yozuvli ikkita reklama parus bayrog'i"
-draft: true
+draft: false
 faq:
   - q: "Gul do'koni uchun bayroq qancha turadi?"
     a: "Ommabop M parus bayroq (280 × 70 sm) konstruksiya — flagshtok va bochka bilan birga 450 000 so'm turadi. Shu konstruksiyaga bayram matosi, masalan «Цветы к 8 Марта», 200 000 so'm turadi. Bittadan buyurtma qilsa bo'ladi, katta buyurtmalarga — chegirma."
