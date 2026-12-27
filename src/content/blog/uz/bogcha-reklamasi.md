@@ -1,12 +1,12 @@
 ---
 title: "Bog'cha reklamasi Toshkentda: xususiy bog'cha, maktab va bolalar markazi uchun bayroqlar"
 description: "Toshkentda bog'cha reklamasi: darvoza oldidagi parus bayroq ota-onalarga ko'chadan yaqinda bog'cha borligini va qabul ochiqligini ko'rsatadi. Bayroqqa nima yozish, qachon qo'yish, bolalar yonida xavfsizmi. Konstruksiyali ommabop M — 450 000 so'm."
-date: 2026-12-26
+date: 2026-12-27
 lang: uz
 pair: kindergarten
 cover: /img/blog/kindergarten/reklama-detskogo-sada-flagi-u-vorot.webp
 coverAlt: "Bog'cha reklamasi: Toshkentda mahalladagi xususiy bog'cha darvozasi oldida «Детский сад» va «Qabul ochiq» yozuvli ikkita reklama parus bayrog'i"
-draft: true
+draft: false
 faq:
   - q: "Bog'cha uchun bayroq qancha turadi?"
     a: "Ommabop M parus bayroq (280 × 70 sm) konstruksiya — flagshtok va bochka bilan birga 450 000 so'm turadi. Qabul boshlanganda shu konstruksiyaga «Qabul ochiq» matosini kiydirsa bo'ladi — M matosi konstruksiyasiz 200 000 so'm. Bittadan buyurtma qilsa bo'ladi, katta buyurtmalarga — chegirma."
