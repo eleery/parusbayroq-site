@@ -1,12 +1,12 @@
 ---
 title: "Zoodo'kon va veterinariya klinikasi reklamasi Toshkentda: ko'chadan ko'rinadigan bayroqlar"
 description: "Toshkentda zoodo'kon reklamasi: kirishdagi parus bayroq mushuk va it egalariga ozuqani qayerdan olish va uy hayvonini qayerga olib borishni ko'rsatadi. Bayroqqa nima yozish, qayerga qo'yish, qancha turadi. Konstruksiyali ommabop M — 450 000 so'm."
-date: 2026-12-27
+date: 2026-12-28
 lang: uz
 pair: pet-shop
 cover: /img/blog/pet-shop/reklama-zoomagazina-flagi-u-vhoda.webp
 coverAlt: "Zoodo'kon reklamasi: Toshkentda turar-joy binosining birinchi qavatidagi zoodo'kon kirishida «Зоомагазин» va «Zoodo'kon» yozuvli ikkita reklama parus bayrog'i"
-draft: true
+draft: false
 faq:
   - q: "Zoodo'kon yoki veterinariya klinikasi uchun bayroq qancha turadi?"
     a: "Ommabop M parus bayroq (280 × 70 sm) konstruksiya — flagshtok va bochka bilan birga 450 000 so'm turadi. Ko'chaning ikki tomonidan o'qiladigan ikki tomonlama M — 650 000 so'm. Aksiya uchun konstruksiyasiz M matosi 200 000 so'm turadi. Bittadan buyurtma qilsa bo'ladi."
