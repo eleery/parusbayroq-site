@@ -120,7 +120,8 @@ if (modalForm) {
     const name    = document.getElementById('modal-name').value.trim();
     const phone   = document.getElementById('modal-phone').value.trim();
     const comment = document.getElementById('modal-comment').value.trim();
-    const title   = document.getElementById('modal-title')?.textContent || 'Заявка';
+    // Pages for neighbouring countries set window.pbSource (city) so the manager sees where the request came from.
+    const title   = (document.getElementById('modal-title')?.textContent || 'Заявка') + (window.pbSource ? ' — ' + window.pbSource : '');
 
     if (!name || !phone) {
       if (!name)  document.getElementById('modal-name').style.borderColor  = '#f97316';
@@ -183,7 +184,25 @@ if (modalForm) {
       if (!this.value.startsWith('+998')) this.value = '+998 ';
     });
   }
-  document.querySelectorAll('input[type="tel"]').forEach(applyPhoneMask);
+  // Inputs with data-intl (pages for neighbouring countries) take any country code: +7, +992, +996, +998...
+  // The attribute value is the code put in on focus, e.g. data-intl="7".
+  function formatIntl(d) {
+    const cc = d[0] === '7' ? 1 : 3;
+    const parts = [d.slice(0, cc)];
+    let rest = d.slice(cc);
+    while (rest.length) { const n = rest.length > 4 ? 3 : rest.length; parts.push(rest.slice(0, n)); rest = rest.slice(n); }
+    return '+' + parts.join(' ');
+  }
+  function applyIntlMask(input) {
+    input.addEventListener('input', function() {
+      const d = this.value.replace(/\D/g, '').slice(0, 15);
+      this.value = d ? formatIntl(d) : '';
+    });
+    input.addEventListener('focus', function() {
+      if (!this.value.replace(/\D/g, '')) this.value = '+' + (this.getAttribute('data-intl') || '') + ' ';
+    });
+  }
+  document.querySelectorAll('input[type="tel"]').forEach(function(i) { if (i.hasAttribute('data-intl')) applyIntlMask(i); else applyPhoneMask(i); });
 })();
 
 // Success close

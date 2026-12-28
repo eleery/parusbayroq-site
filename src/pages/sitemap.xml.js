@@ -1,5 +1,6 @@
 import { SITE, STATIC_UPDATED } from '../lib/site.mjs';
 import { getPosts, slugOf, postPath, alternatesOf } from '../lib/blog.mjs';
+import { ABROAD_KEYS, abroadAlternates, ABROAD_UPDATED, abroadLive } from '../content/abroad.mjs';
 
 const pages = [{ ru: '/', uz: '/uz/', priority: '1.0' }, { ru: '/flagi-na-zakaz/', uz: '/uz/bayroq-buyurtma/', priority: '0.8' }, { ru: '/privacy/', uz: '/uz/privacy/', priority: '0.2' }];
 
@@ -13,6 +14,11 @@ export async function GET() {
   const newestAll = [...(await getPosts('ru')), ...(await getPosts('uz'))].map(day).sort().pop() || STATIC_UPDATED;
   const homeDate = newestAll > STATIC_UPDATED ? newestAll : STATIC_UPDATED;
   const urls = pages.flatMap((g) => ['ru', 'uz'].map((l) => entry(g[l], { ru: g.ru, uz: g.uz }, g.priority, g.ru === '/' ? homeDate : STATIC_UPDATED)));
+  // Pages for neighbouring countries (cities and partners).
+  for (const key of abroadLive() ? ABROAD_KEYS : []) {
+    const g = abroadAlternates(key);
+    for (const l of ['ru', 'uz']) urls.push(entry(g[l], g, '0.7', ABROAD_UPDATED));
+  }
   for (const lang of ['ru', 'uz']) {
     const posts = await getPosts(lang);
     if (!posts.length) continue;

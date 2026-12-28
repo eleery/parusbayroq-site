@@ -79,3 +79,17 @@ export function priceCardsHtml(lang, keys = ['parus', 'flag']) {
   }).join('');
   return `<div class="price-cards${keys.length === 1 ? ' price-cards--single' : ''}">${cards}</div><p class="price-cards__note">${T.note}</p>`;
 }
+
+// Pages for neighbouring countries (owner 28.12.2026): prices are shown in local currency too, approximately.
+// UZS per 1 unit of local currency, Central Bank of Uzbekistan rates on RATES.date (KZT and KGS crossed through USD
+// with the national banks' rates for the same day). Update about once a month; the pages print the date.
+export const RATES = {
+  date: '2026-12-26',
+  KZT: { uzs: 26.68, step: 100 },
+  TJS: { uzs: 1318.17, step: 5 },
+  KGS: { uzs: 139.35, step: 10 },
+};
+export const localPrice = (uzs, code) => {
+  const r = RATES[code];
+  return Math.round(uzs / r.uzs / r.step) * r.step;
+};

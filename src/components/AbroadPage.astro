@@ -1,0 +1,324 @@
+---
+// Page for a city in a neighbouring country (Shymkent, Khujand, Osh) or for partners there.
+// Texts: src/content/abroad.mjs. Prices: src/lib/prices.mjs, converted to local currency with RATES.
+import Base from '../layouts/Base.astro';
+import { renderChrome, dict } from '../lib/home.mjs';
+import { SITE, CONTACTS, paths, businessSchema } from '../lib/site.mjs';
+import { getPosts, BLOG_TEXT } from '../lib/blog.mjs';
+import { PRICES, SIZES } from '../lib/prices.mjs';
+import { abroad, abroadAlternates, ABROAD_KEYS, ABROAD_UI, CURRENCY_OF, CUR, lp, sum, ratesDate, M, C, CANVAS_M, DOUBLE_M } from '../content/abroad.mjs';
+import blogImages from '../blog-images.json';
+import manifest from '../media-manifest.json';
+
+const { key, lang } = Astro.props;
+const c = abroad(key, lang);
+const U = ABROAD_UI[lang];
+const D = dict(lang);
+const T = BLOG_TEXT[lang];
+const alternates = abroadAlternates(key);
+const home = paths(lang).home;
+const hasBlog = (await getPosts(lang)).length > 0;
+const chrome = renderChrome(lang, alternates, { blog: hasBlog });
+const code = CURRENCY_OF[key]; // undefined on the partners page
+const CODES = ['KZT', 'TJS', 'KGS'];
+const phoneCode = { KZT: '7', TJS: '992', KGS: '996' }[code] || '';
+const phonePh = { KZT: '+7 ___ ___ ____', TJS: '+992 __ ___ ____', KGS: '+996 ___ ___ ___' }[code] || '+7 / +992 / +996 …';
+const esc = (v) => String(v).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+// The popup form on these pages takes foreign numbers too (see the data-intl mask in main.js).
+const modal = chrome.modal.replace(/<input[^>]*id="modal-phone"[^>]*>/, (tag) => tag
+  .replace(/placeholder="[^"]*"/, `placeholder="${esc(phonePh)}"`)
+  .replace('id="modal-phone"', `id="modal-phone" data-intl="${phoneCode}"`));
+const wa = `${CONTACTS.whatsapp}?text=${encodeURIComponent(c.wa)}`;
+const rows = (k) => PRICES.find((p) => p.key === k).rows.map(([size, price], i) => ({ size, code: SIZES[i], price }));
+const parusRows = rows('parus');
+const flagRows = rows('flag');
+const rate = ratesDate(lang);
+
+// Pictures: generated examples (media-src/blog/abroad, captions start with «Пример:» / «Misol:»).
+const PICS = {
+  shymkent: { src: '/img/blog/abroad/reklamnye-flagi-shymkent-u-avtoservisa.webp', alt: { ru: 'Пример: рекламные флаги-паруса «Шиномонтаж» и «Avtomoyka» у автосервиса — флаги для Шымкента от производителя из Ташкента', uz: "Misol: avtoservis oldida «Шиномонтаж» va «Avtomoyka» reklama parus bayroqlari — Chimkent uchun Toshkentdagi ishlab chiqaruvchidan bayroqlar" } },
+  khujand: { src: '/img/blog/abroad/reklamnye-flagi-khujand-u-magazina.webp', alt: { ru: 'Пример: рекламные флаги-паруса «Мебель» и «Chegirma» у мебельного магазина — флаги для Худжанда от производителя из Ташкента', uz: "Misol: mebel do'koni oldida «Мебель» va «Chegirma» reklama parus bayroqlari — Xo'jand uchun Toshkentdagi ishlab chiqaruvchidan bayroqlar" } },
+  osh: { src: '/img/blog/abroad/reklamnye-flagi-osh-u-rynka.webp', alt: { ru: 'Пример: рекламные флаги-паруса «Фрукты» и «Mevalar» у рынка — флаги для Оша от производителя из Ташкента', uz: "Misol: bozor oldida «Фрукты» va «Mevalar» reklama parus bayroqlari — O'sh uchun Toshkentdagi ishlab chiqaruvchidan bayroqlar" } },
+  partners: { src: '/img/blog/abroad/flagi-parusa-optom-dlya-partnerov.webp', alt: { ru: 'Пример: флаги-паруса «Скидки», «Kafe», «Аптека», «Ochildik» и конструкции на складе — оптом для партнёров', uz: "Misol: omborda «Скидки», «Kafe», «Аптека», «Ochildik» parus bayroqlari va konstruksiyalar — hamkorlar uchun optom" } },
+};
+const pic = PICS[key] && blogImages[PICS[key].src] ? { src: PICS[key].src, alt: PICS[key].alt[lang], ...blogImages[PICS[key].src] } : null;
+const heroImg = pic || { src: manifest['images/parus_vinder.png'].src, width: manifest['images/parus_vinder.png'].width, height: manifest['images/parus_vinder.png'].height, alt: c.h1 };
+const kitImg = manifest['images/parus_vinder.png'];
+
+const others = ABROAD_KEYS.filter((k) => k !== key).map((k) => abroad(k, lang));
+const order = lang === 'ru' ? { path: '/flagi-na-zakaz/', name: 'Флаги на заказ с логотипом' } : { path: '/uz/bayroq-buyurtma/', name: 'Logotipli bayroq buyurtma qilish' };
+
+const url = SITE + c.path;
+const area = c.area
+  ? [{ '@type': 'City', name: c.area.city, containedInPlace: { '@type': 'Country', name: c.area.country } }]
+  : ['Kazakhstan', 'Tajikistan', 'Kyrgyzstan'].map((name) => ({ '@type': 'Country', name }));
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'Service', name: c.h1, description: c.description, serviceType: lang === 'ru' ? 'Рекламные флаги' : 'Reklama bayroqlari',
+    provider: businessSchema(lang, c.description), areaServed: area, url,
+    offers: { '@type': 'Offer', priceCurrency: 'UZS', price: c.partners ? C : M, url } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: U.home, item: SITE + home },
+    { '@type': 'ListItem', position: 2, name: c.crumb, item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: c.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base lang={lang} title={c.title} description={c.description} alternates={alternates} schema={schema} jsDict={chrome.jsDict} ogImage={pic?.og && SITE + pic.og} ogImageAlt={pic?.alt}>
+  <Fragment set:html={chrome.header} />
+  <main class="page ab">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div class="page-hero__text">
+          <nav class="crumbs" aria-label="breadcrumb"><a href={home}>{U.home}</a> / <span>{c.crumb}</span></nav>
+          <span class="ab-badge">{c.badge}</span>
+          <h1 class="page-hero__title">{c.h1}</h1>
+          <p class="page-hero__lead">{c.lead}</p>
+          {code && (
+            <div class="ab-pricebox">
+              <span class="ab-pricebox__label">{U.priceLabel}</span>
+              <span class="ab-pricebox__value">{lp(M, code, lang)}</span>
+              <span class="ab-pricebox__sub">{sum(M, lang)} · {U.priceSub}</span>
+            </div>
+          )}
+          <div class="page-hero__cta">
+            <a class="btn btn--lg ab-btn-wa" href={wa} target="_blank" rel="noopener">{U.wa}</a>
+            <a class="btn btn--orange btn--lg" href="#order">{U.order}</a>
+            <a class="btn btn--tg btn--lg" href={CONTACTS.manager} target="_blank" rel="noopener">{U.tg}</a>
+          </div>
+        </div>
+        <figure class="page-hero__img ab-hero-img">
+          <img src={heroImg.src} width={heroImg.width} height={heroImg.height} alt={heroImg.alt} decoding="async" fetchpriority="high" />
+          {pic && <figcaption>{pic.alt.split(' — ')[0]}</figcaption>}
+        </figure>
+      </div>
+    </section>
+
+    {c.compare && (
+      <section class="page-section">
+        <div class="container">
+          <h2 class="section-title">{c.compare.title}</h2>
+          <p class="page-text">{c.compare.intro}</p>
+          <div class="ab-table-wrap"><table class="ab-table ab-compare">
+            <thead><tr>{c.compare.head.map((h, i) => <th class={i === 1 ? 'ab-ours' : ''}>{h}</th>)}</tr></thead>
+            <tbody>{c.compare.rows.map(([what, ours, theirs]) => <tr><td class="ab-what">{what}</td><td class="ab-ours" data-label={c.compare.head[1]}><b>{ours}</b></td><td data-label={c.compare.head[2]}>{theirs}</td></tr>)}</tbody>
+          </table></div>
+          <p class="ab-callout">{c.compare.outro}</p>
+        </div>
+      </section>
+    )}
+
+    <section class="page-section page-section--alt" id="prices">
+      <div class="container">
+        <h2 class="section-title">{code ? U.pricesTitle(code) : U.pricesAll}</h2>
+        {code ? (
+          <div class="ab-prices">
+            {[[U.parus, U.parusSub, parusRows], [U.flag, U.flagSub, flagRows]].map(([title, sub, list]) => (
+              <div class="ab-card">
+                <h3>{title}</h3><p class="ab-card__sub">{sub}</p>
+                <table class="ab-table">
+                  <thead><tr><th>{U.size}</th><th>{CUR[code].col[lang]}</th><th>{U.sumCol}</th></tr></thead>
+                  <tbody>{list.map((r) => <tr class={r.code === 'M' && list === parusRows ? 'ab-hot' : ''}><td><b>{r.code}</b> {r.size}</td><td class="ab-local">{lp(r.price, code, lang)}</td><td class="ab-sum">{sum(r.price, lang)}</td></tr>)}</tbody>
+                </table>
+              </div>
+            ))}
+          </div>
+        ) : (
+          <div class="ab-table-wrap"><table class="ab-table ab-card ab-wide">
+            <thead><tr><th>{U.what}</th><th>{U.sumCol}</th>{CODES.map((k) => <th>{CUR[k].col[lang]}</th>)}</tr></thead>
+            <tbody>
+              <tr><td><b>{U.construction}</b></td><td class="ab-sum"><b>{sum(C, lang)}</b></td>{CODES.map((k) => <td class="ab-local">{lp(C, k, lang)}</td>)}</tr>
+              <tr><td><b>{U.canvasOnly}</b></td><td class="ab-sum">{sum(CANVAS_M, lang)}</td>{CODES.map((k) => <td class="ab-local">{lp(CANVAS_M, k, lang)}</td>)}</tr>
+              {parusRows.map((r) => <tr class={r.code === 'M' ? 'ab-hot' : ''}><td>{U.parus}: <b>{r.code}</b> {r.size}</td><td class="ab-sum">{sum(r.price, lang)}</td>{CODES.map((k) => <td class="ab-local">{lp(r.price, k, lang)}</td>)}</tr>)}
+              {flagRows.map((r) => <tr><td>{U.flag}: {r.size}</td><td class="ab-sum">{sum(r.price, lang)}</td>{CODES.map((k) => <td class="ab-local">{lp(r.price, k, lang)}</td>)}</tr>)}
+            </tbody>
+          </table></div>
+        )}
+        {code && (
+          <ul class="ab-extras">
+            <li><span>{U.canvasOnly}</span><b>{lp(CANVAS_M, code, lang)}</b></li>
+            <li><span>{U.construction}</span><b>{lp(C, code, lang)}</b></li>
+            <li><span>{U.double}</span><b>{lp(DOUBLE_M, code, lang)}</b></li>
+          </ul>
+        )}
+        <p class="price-note">{U.pricesNote(rate)}</p>
+      </div>
+    </section>
+
+    {c.partners ? (
+      <section class="page-section">
+        <div class="container">
+          <h2 class="section-title">{c.offerTitle}</h2>
+          <div class="page-grid page-grid--4">{c.offer.map(([h, p]) => <div class="page-card"><h3>{h}</h3><p>{p}</p></div>)}</div>
+          <h2 class="section-title page-mt">{c.termsTitle}</h2>
+          <ol class="steps ab-steps-3">{c.terms.map(([h, p], i) => <li class="step"><span class="step__n">{i + 1}</span><h3>{h}</h3><p>{p}</p></li>)}</ol>
+        </div>
+      </section>
+    ) : (
+      <Fragment>
+        <section class="page-section">
+          <div class="container page-split">
+            <div>
+              <h2 class="section-title">{U.kitTitle}</h2>
+              <div class="page-grid page-grid--2">{c.kit.map(([h, p]) => <div class="page-card"><h3>{h}</h3><p>{p}</p></div>)}</div>
+            </div>
+            <div class="page-split__img ab-kit-img"><img src={kitImg.src} width={kitImg.width} height={kitImg.height} alt={lang === 'ru' ? 'Рекламный флаг-парус в сборе: полотно с печатью, флагшток и основание' : "Yig'ilgan reklama parus bayrog'i: bosmali polotno, flagshtok va asos"} loading="lazy" decoding="async" /></div>
+          </div>
+        </section>
+
+        <section class="page-section page-section--alt">
+          <div class="container">
+            <h2 class="section-title">{U.whyTitle}</h2>
+            <div class="page-grid page-grid--4">{c.why.map(([h, p]) => <div class="page-card"><h3>{h}</h3><p>{p}</p></div>)}</div>
+          </div>
+        </section>
+
+        <section class="page-section">
+          <div class="container">
+            <h2 class="section-title">{c.market.title}</h2>
+            {c.market.text.map((p) => <p class="page-text ab-p">{p}</p>)}
+            <h2 class="section-title page-mt">{U.usesTitle}</h2>
+            <div class="page-grid page-grid--4">{c.uses.map(([h, p]) => <div class="page-card"><h3>{h}</h3><p>{p}</p></div>)}</div>
+          </div>
+        </section>
+
+        <section class="page-section page-section--alt">
+          <div class="container">
+            <h2 class="section-title">{c.stepsTitle}</h2>
+            <ol class="steps">{c.steps.map(([h, p], i) => <li class="step"><span class="step__n">{i + 1}</span><h3>{h}</h3><p>{p}</p></li>)}</ol>
+            <p class="ab-callout">{c.delivery}</p>
+          </div>
+        </section>
+      </Fragment>
+    )}
+
+    <section class={'page-section' + (c.partners ? ' page-section--alt' : '')}>
+      <div class="container page-faq">
+        <h2 class="section-title">{U.faqTitle}</h2>
+        <div class="faq__list">
+          {c.faq.map((f, i) => <div class={'faq-item' + (i === 0 ? ' faq-item--open' : '')}><div class="faq-q">{f.q}</div><div class="faq-a"><div class="faq-a__inner">{f.a}</div></div></div>)}
+        </div>
+      </div>
+    </section>
+
+    <section class={'page-section' + (c.partners ? '' : ' page-section--alt')}>
+      <div class="container ab-order">
+        <div class="order-inline" id="order">
+          <div class="order-inline__body">
+            <p class="order-inline__title">{c.formTitle}</p>
+            <p class="order-inline__sub">{U.formSub}</p>
+            <form class="order-inline__form" novalidate data-source={`${U.formSource} «${c.crumb}»`}>
+              <div class="modal__field"><label class="modal__label" for="of-name">{D.modal_name_label}</label><input id="of-name" type="text" name="pb_name" class="modal__input" placeholder={T.formName} autocomplete="name" required /></div>
+              <div class="modal__field"><label class="modal__label" for="of-phone">{D.modal_phone_label}</label><input id="of-phone" type="tel" name="pb_phone" class="modal__input" placeholder={phonePh} autocomplete="tel" data-intl={phoneCode} required /></div>
+              <div class="modal__field order-inline__wide"><label class="modal__label" for="of-comment">{D.modal_comment_label}</label><textarea id="of-comment" name="pb_comment" class="modal__input modal__textarea" placeholder={T.formComment}></textarea></div>
+              <button type="submit" class="btn btn--orange modal__submit order-inline__wide">{T.formSubmit}</button>
+            </form>
+            <p class="order-inline__alt ab-alt"><a href={wa} target="_blank" rel="noopener">{U.wa}</a> · <a href={CONTACTS.manager} target="_blank" rel="noopener">{U.tg}</a> · <a href={`tel:${CONTACTS.phone}`}>{CONTACTS.phoneText}</a></p>
+          </div>
+          <div class="order-inline__ok" hidden>
+            <div class="order-inline__ok-icon">✅</div>
+            <p class="order-inline__title">{D.modal_success_title}</p>
+            <p class="order-inline__sub">{D.modal_success_sub}</p>
+          </div>
+        </div>
+        {!c.partners && <p class="ab-partners"><a href={abroad('partners', lang).path}>{U.partnersCta}</a></p>}
+        <nav class="ab-links" aria-label={U.otherTitle}>
+          <span>{U.otherTitle}:</span>
+          {others.map((o) => <a href={o.path}>{o.crumb}</a>)}
+          <a href={order.path}>{order.name}</a>
+          <a href={home + '#price'}>{lang === 'ru' ? 'Калькулятор цены' : 'Narx kalkulyatori'}</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+  <Fragment set:html={chrome.footer} />
+  <Fragment set:html={modal} />
+  <Fragment set:html={chrome.tg} />
+  <script is:inline set:html={`window.pbSource = ${JSON.stringify(c.source)};`} />
+  <script is:inline src="/js/telegram.js?v=20261113"></script>
+  <script is:inline src="/js/main.js?v=20261228"></script>
+  <script is:inline>
+    // Open order form: sends to the same Telegram endpoint as the popup. Foreign numbers: +7 has 11 digits.
+    document.querySelectorAll('.order-inline__form').forEach(function (f) {
+      f.querySelectorAll('input').forEach(function (i) { i.addEventListener('input', function () { i.style.borderColor = ''; }); });
+      f.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        var name = f.elements.pb_name, phone = f.elements.pb_phone, comment = f.elements.pb_comment;
+        var okName = name.value.trim().length > 0, okPhone = phone.value.replace(/\D/g, '').length >= 11;
+        name.style.borderColor = okName ? '' : '#f97316';
+        phone.style.borderColor = okPhone ? '' : '#f97316';
+        if (!okName || !okPhone) return;
+        var btn = f.querySelector('button'), label = btn.textContent, sent = false;
+        btn.disabled = true; btn.textContent = t('js_sending');
+        try { sent = await submitModalForm({ title: f.dataset.source, name: name.value.trim(), phone: phone.value.trim(), comment: comment.value.trim() }); } catch (err) {}
+        btn.disabled = false; btn.textContent = label;
+        if (sent) {
+          var box = f.closest('.order-inline');
+          box.querySelector('.order-inline__body').hidden = true;
+          box.querySelector('.order-inline__ok').hidden = false;
+          if (typeof gtag_report_conversion === 'function') gtag_report_conversion();
+        } else { alert(t('js_send_error')); }
+      });
+    });
+  </script>
+</Base>
+
+<style is:global>
+  .ab-badge { display: inline-block; background: rgba(249,115,22,.16); color: #FDBA74; border: 1px solid rgba(249,115,22,.35); border-radius: 50px; padding: 6px 14px; font-size: 13px; font-weight: 600; margin-bottom: 14px; }
+  .ab-pricebox { display: grid; gap: 2px; margin-top: 22px; padding: 16px 20px; border-radius: 16px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); max-width: 520px; }
+  .ab-pricebox__label { font-size: 13px; color: rgba(255,255,255,.65); }
+  .ab-pricebox__value { font-size: 34px; font-weight: 700; color: #F97316; line-height: 1.2; }
+  .ab-pricebox__sub { font-size: 13px; color: rgba(255,255,255,.6); }
+  .ab-btn-wa { background: #25D366; color: #fff; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
+  .ab-btn-wa:hover { background: #1ebe5b; color: #fff; }
+  .ab-hero-img { margin: 0; }
+  .ab-hero-img img { object-fit: cover; }
+  .ab-hero-img figcaption { font-size: 12px; color: rgba(255,255,255,.55); margin-top: 8px; line-height: 1.4; }
+  .ab-table-wrap { overflow-x: auto; margin-top: 18px; }
+  .ab-table { width: 100%; border-collapse: collapse; font-size: 15px; background: #fff; }
+  .ab-table th { text-align: left; padding: 10px 14px; color: #777; font-weight: 600; font-size: 13px; border-bottom: 2px solid #eee; }
+  .ab-table td { padding: 12px 14px; border-bottom: 1px solid #f0f0f0; vertical-align: top; }
+  .ab-table tr:last-child td { border-bottom: none; }
+  .ab-compare { border: 1px solid #ececec; border-radius: 18px; overflow: hidden; border-collapse: separate; border-spacing: 0; min-width: 560px; }
+  .ab-compare td:first-child { color: #333; width: 38%; }
+  .ab-ours { background: rgba(249,115,22,.07); color: #c2410c; }
+  .ab-compare th.ab-ours { color: #c2410c; }
+  .ab-callout { margin-top: 18px; padding: 14px 18px; border-left: 4px solid #F97316; background: #fff7ed; border-radius: 0 12px 12px 0; color: #333; font-size: 15px; line-height: 1.6; max-width: 860px; }
+  .ab-prices { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .ab-card { background: #fff; border: 1px solid #ececec; border-radius: 20px; padding: 20px 20px 10px; box-shadow: 0 6px 24px rgba(17,25,32,.05); }
+  .ab-card h3 { font-size: 19px; margin: 0; }
+  .ab-card__sub { color: #888; font-size: 14px; margin: 4px 0 8px; }
+  .ab-card .ab-table td, .ab-card .ab-table th { padding-left: 6px; padding-right: 6px; }
+  .ab-local { color: #F97316; font-weight: 700; white-space: nowrap; }
+  .ab-sum { color: #555; white-space: nowrap; }
+  .ab-hot td { background: rgba(249,115,22,.07); }
+  .ab-wide { min-width: 640px; padding: 0; border-collapse: separate; border-spacing: 0; overflow: hidden; }
+  .ab-wide td:first-child { min-width: 220px; }
+  .ab-extras { list-style: none; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .ab-extras li { background: #fff; border: 1px solid #ececec; border-radius: 14px; padding: 12px 16px; display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: #555; }
+  .ab-extras b { color: #F97316; font-size: 17px; }
+  .ab-p { margin-bottom: 12px; }
+  .ab-kit-img { display: flex; justify-content: center; }
+  .ab-kit-img img { max-height: 520px; width: auto; max-width: 100%; object-fit: contain; background: #fff; border: 1px solid #eee; }
+  .ab-steps-3 { grid-template-columns: repeat(3, 1fr); }
+  .ab-order { max-width: 860px; }
+  .ab-alt a { white-space: nowrap; color: #F97316; font-weight: 600; text-decoration: none; }
+  .ab-partners { margin-top: 18px; text-align: center; font-size: 15px; }
+  .ab-partners a { color: #F97316; font-weight: 600; text-decoration: none; }
+  .ab-links { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; justify-content: center; font-size: 14px; color: #666; }
+  .ab-links a { background: #fff; border: 1px solid #e5e5e5; border-radius: 50px; padding: 7px 14px; color: #333; text-decoration: none; font-weight: 600; }
+  .ab-links a:hover { border-color: #F97316; color: #F97316; }
+  @media (max-width: 900px) { .ab-prices { grid-template-columns: 1fr; } .ab-kit-img { max-width: 360px; } }
+  @media (max-width: 900px) { .ab-steps-3 { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) {
+    .ab-compare { min-width: 0; border: none; background: none; }
+    .ab-compare thead { display: none; }
+    .ab-compare tbody { display: grid; gap: 12px; }
+    .ab-compare tr { display: grid; grid-template-columns: 1fr 1fr; background: #fff; border: 1px solid #ececec; border-radius: 16px; overflow: hidden; }
+    .ab-compare td { border: none; padding: 10px 14px; }
+    .ab-compare td.ab-what { grid-column: 1 / -1; width: auto; font-weight: 600; padding-bottom: 4px; }
+    .ab-compare td[data-label]::before { content: attr(data-label); display: block; font-size: 12px; color: #888; font-weight: 600; margin-bottom: 2px; }
+    .ab-pricebox__value { font-size: 28px; }
+    .ab-extras { grid-template-columns: 1fr; }
+    .ab-table { font-size: 14px; }
+    .ab-callout { font-size: 14px; }
+  }
+</style>

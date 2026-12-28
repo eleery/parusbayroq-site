@@ -3,6 +3,8 @@ export const LANGS = ['ru', 'uz'];
 export const CONTACTS = {
   phone: '+998979000133', phoneText: '+998 97 900 01 33',
   manager: 'https://t.me/shox_11_01',
+  // WhatsApp on the same number (owner 28.12.2026); used on the pages for neighbouring countries.
+  whatsapp: 'https://wa.me/998979000133',
   channel: 'https://t.me/parusbayroq',
   instagram: 'https://www.instagram.com/parusbayroq/',
   // Yandex Maps card (owner 07.12.2026) and its embeddable widget.
