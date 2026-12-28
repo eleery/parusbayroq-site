@@ -6,7 +6,7 @@ lang: uz
 pair: driving-school
 cover: /img/blog/driving-school/reklama-avtoshkoly-flagi-u-ofisa.webp
 coverAlt: "Avtomaktab reklamasi: Toshkentda turar-joy binosining birinchi qavatidagi avtomaktab ofisi oldida «Автошкола» va «Avtomaktab» yozuvli ikkita reklama parus bayrog'i"
-draft: true
+draft: false
 faq:
   - q: "Avtomaktab uchun bayroq qancha turadi?"
     a: "Ommabop M parus bayroq (280 × 70 sm) konstruksiya — flagshtok va bochka bilan birga 450 000 so'm turadi. Yo'lning ikki tomonidan o'qiladigan ikki tomonlama M — 650 000 so'm. Yangi qabul uchun konstruksiyasiz M matosi 200 000 so'm turadi. Bittadan buyurtma qilsa bo'ladi."
