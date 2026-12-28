@@ -190,6 +190,8 @@ if (modalForm) {
     const cc = d[0] === '7' ? 1 : 3;
     const parts = [d.slice(0, cc)];
     let rest = d.slice(cc);
+    // Uzbek numbers keep the usual +998 90 123 45 67 grouping
+    if (d.slice(0, 3) === '998') { [2, 3, 2, 2].forEach(function(n) { if (rest) { parts.push(rest.slice(0, n)); rest = rest.slice(n); } }); if (rest) parts.push(rest); return '+' + parts.join(' '); }
     while (rest.length) { const n = rest.length > 4 ? 3 : rest.length; parts.push(rest.slice(0, n)); rest = rest.slice(n); }
     return '+' + parts.join(' ');
   }
