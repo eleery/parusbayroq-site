@@ -1,12 +1,12 @@
 ---
-// Pages for neighbouring countries: /flagi-shymkent/, /uz/bayroq-chimkent/ and the rest from src/content/abroad.mjs.
+// Pages for neighbouring countries: /flagi-shymkent/, /kk/shymkent/, /uz/bayroq-chimkent/ and the rest from src/content/abroad.mjs.
 // Built for the live site only after the owner's approval (ABROAD_LIVE); the test copy (PREVIEW=1) always has them.
 import AbroadPage from '../components/AbroadPage.astro';
-import { ABROAD_KEYS, abroadAlternates, abroadLive } from '../content/abroad.mjs';
+import { ABROAD_KEYS, abroadAlternates, abroadLangs, abroadLive } from '../content/abroad.mjs';
 
 export function getStaticPaths() {
   if (!abroadLive()) return [];
-  return ABROAD_KEYS.flatMap((key) => ['ru', 'uz'].map((lang) => ({
+  return ABROAD_KEYS.flatMap((key) => abroadLangs(key).map((lang) => ({
     params: { abroad: abroadAlternates(key)[lang].replace(/^\/|\/$/g, '') },
     props: { key, lang },
   })));

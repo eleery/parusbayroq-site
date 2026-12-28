@@ -17,7 +17,7 @@ export async function GET() {
   // Pages for neighbouring countries (cities and partners).
   for (const key of abroadLive() ? ABROAD_KEYS : []) {
     const g = abroadAlternates(key);
-    for (const l of ['ru', 'uz']) urls.push(entry(g[l], g, '0.7', ABROAD_UPDATED));
+    for (const l of Object.keys(g)) urls.push(entry(g[l], g, '0.7', ABROAD_UPDATED));
   }
   for (const lang of ['ru', 'uz']) {
     const posts = await getPosts(lang);

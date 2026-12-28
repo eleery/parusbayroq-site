@@ -6,26 +6,38 @@ import { renderChrome, dict } from '../lib/home.mjs';
 import { SITE, CONTACTS, paths, businessSchema } from '../lib/site.mjs';
 import { getPosts, BLOG_TEXT } from '../lib/blog.mjs';
 import { PRICES, SIZES } from '../lib/prices.mjs';
-import { abroad, abroadAlternates, ABROAD_KEYS, ABROAD_UI, CURRENCY_OF, CUR, lp, sum, ratesDate, M, C, CANVAS_M, DOUBLE_M } from '../content/abroad.mjs';
+import { abroad, abroadAlternates, abroadLangs, isLocalLang, siteLang, ABROAD_KEYS, ABROAD_UI, CURRENCY_OF, CUR, lp, sum, ratesDate, M, C, CANVAS_M, DOUBLE_M, LOCAL_CHROME, LANG_LABEL } from '../content/abroad.mjs';
+import { load } from 'cheerio';
 import blogImages from '../blog-images.json';
 import manifest from '../media-manifest.json';
 
 const { key, lang } = Astro.props;
 const c = abroad(key, lang);
 const U = ABROAD_UI[lang];
-const D = dict(lang);
-const T = BLOG_TEXT[lang];
+// Kazakh, Tajik, Kyrgyz pages: header, footer and form come from the Russian site with LOCAL_CHROME strings on top.
+const local = isLocalLang(lang);
+const base = siteLang(lang);
+const D = { ...dict(base), ...(LOCAL_CHROME[lang] || {}) };
+const T = local ? U : BLOG_TEXT[base];
 const alternates = abroadAlternates(key);
 const home = paths(lang).home;
-const hasBlog = (await getPosts(lang)).length > 0;
-const chrome = renderChrome(lang, alternates, { blog: hasBlog });
+const hasBlog = (await getPosts(base)).length > 0;
+const chrome = renderChrome(base, alternates, { blog: hasBlog, strings: LOCAL_CHROME[lang] });
+// Language switch: every language this page has (RU, the city's language, UZ).
+const $h = load(chrome.header, { decodeEntities: false }, false);
+const langLinks = abroadLangs(key).map((l) => `<a class="lang-btn${l === lang ? ' lang-btn--active' : ''}" href="${alternates[l]}" hreflang="${l}" lang="${l}">${LANG_LABEL[l]}</a>`).join('');
+$h('.lang-btn').first().before(langLinks);
+$h('.lang-btn').slice(abroadLangs(key).length).remove();
+const header = $h.html();
+// Another page of this group in the same language if it has one, otherwise in Russian.
+const inLang = (k) => abroad(k, abroadLangs(k).includes(lang) ? lang : base);
 const code = CURRENCY_OF[key]; // undefined on the partners page
 const CODES = ['KZT', 'TJS', 'KGS'];
 const phoneCode = { KZT: '7', TJS: '992', KGS: '996' }[code] || '';
 const phonePh = { KZT: '+7 ___ ___ ____', TJS: '+992 __ ___ ____', KGS: '+996 ___ ___ ___' }[code] || '+7 / +992 / +996 …';
 const esc = (v) => String(v).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 // The popup form on these pages takes foreign numbers too (see the data-intl mask in main.js).
-const modal = chrome.modal.replace(/<input[^>]*id="modal-phone"[^>]*>/, (tag) => tag
+const modal = (local ? chrome.modal.replace(/aria-label="Закрыть"/g, `aria-label="${D.close}"`).replace(/(id="modal-title"[^>]*>)[^<]*/, `$1${D.modal_default_title}`) : chrome.modal).replace(/<input[^>]*id="modal-phone"[^>]*>/, (tag) => tag
   .replace(/placeholder="[^"]*"/, `placeholder="${esc(phonePh)}"`)
   .replace('id="modal-phone"', `id="modal-phone" data-intl="${phoneCode}"`));
 const wa = `${CONTACTS.whatsapp}?text=${encodeURIComponent(c.wa)}`;
@@ -41,19 +53,20 @@ const PICS = {
   osh: { src: '/img/blog/abroad/reklamnye-flagi-osh-u-rynka.webp', alt: { ru: 'Пример: рекламные флаги-паруса «Фрукты» и «Mevalar» у рынка — флаги для Оша от производителя из Ташкента', uz: "Misol: bozor oldida «Фрукты» va «Mevalar» reklama parus bayroqlari — O'sh uchun Toshkentdagi ishlab chiqaruvchidan bayroqlar" } },
   partners: { src: '/img/blog/abroad/flagi-parusa-optom-dlya-partnerov.webp', alt: { ru: 'Пример: флаги-паруса «Скидки», «Kafe», «Аптека», «Ochildik» и конструкции на складе — оптом для партнёров', uz: "Misol: omborda «Скидки», «Kafe», «Аптека», «Ochildik» parus bayroqlari va konstruksiyalar — hamkorlar uchun optom" } },
 };
-const pic = PICS[key] && blogImages[PICS[key].src] ? { src: PICS[key].src, alt: PICS[key].alt[lang], ...blogImages[PICS[key].src] } : null;
+const pic = PICS[key] && blogImages[PICS[key].src] ? { src: PICS[key].src, alt: local ? U.picAlt : PICS[key].alt[lang], ...blogImages[PICS[key].src] } : null;
 const heroImg = pic || { src: manifest['images/parus_vinder.png'].src, width: manifest['images/parus_vinder.png'].width, height: manifest['images/parus_vinder.png'].height, alt: c.h1 };
 const kitImg = manifest['images/parus_vinder.png'];
 
-const others = ABROAD_KEYS.filter((k) => k !== key).map((k) => abroad(k, lang));
-const order = lang === 'ru' ? { path: '/flagi-na-zakaz/', name: 'Флаги на заказ с логотипом' } : { path: '/uz/bayroq-buyurtma/', name: 'Logotipli bayroq buyurtma qilish' };
+const others = ABROAD_KEYS.filter((k) => k !== key).map(inLang);
+const order = local ? { path: '/flagi-na-zakaz/', name: U.orderPage }
+  : lang === 'ru' ? { path: '/flagi-na-zakaz/', name: 'Флаги на заказ с логотипом' } : { path: '/uz/bayroq-buyurtma/', name: 'Logotipli bayroq buyurtma qilish' };
 
 const url = SITE + c.path;
 const area = c.area
   ? [{ '@type': 'City', name: c.area.city, containedInPlace: { '@type': 'Country', name: c.area.country } }]
   : ['Kazakhstan', 'Tajikistan', 'Kyrgyzstan'].map((name) => ({ '@type': 'Country', name }));
 const schema = [
-  { '@context': 'https://schema.org', '@type': 'Service', name: c.h1, description: c.description, serviceType: lang === 'ru' ? 'Рекламные флаги' : 'Reklama bayroqlari',
+  { '@context': 'https://schema.org', '@type': 'Service', name: c.h1, description: c.description, serviceType: U.serviceType || (lang === 'ru' ? 'Рекламные флаги' : 'Reklama bayroqlari'),
     provider: businessSchema(lang, c.description), areaServed: area, url,
     offers: { '@type': 'Offer', priceCurrency: 'UZS', price: c.partners ? C : M, url } },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -62,8 +75,8 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: c.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base lang={lang} title={c.title} description={c.description} alternates={alternates} schema={schema} jsDict={chrome.jsDict} ogImage={pic?.og && SITE + pic.og} ogImageAlt={pic?.alt}>
-  <Fragment set:html={chrome.header} />
+<Base lang={lang} title={c.title} description={c.description} alternates={alternates} schema={schema} jsDict={chrome.jsDict} ogImage={pic?.og && SITE + pic.og} ogImageAlt={pic?.alt} geo={false} bodyClass="ab-body">
+  <Fragment set:html={header} />
   <main class="page ab">
     <section class="page-hero">
       <div class="container page-hero__inner">
@@ -160,7 +173,7 @@ const schema = [
               <h2 class="section-title">{U.kitTitle}</h2>
               <div class="page-grid page-grid--2">{c.kit.map(([h, p]) => <div class="page-card"><h3>{h}</h3><p>{p}</p></div>)}</div>
             </div>
-            <div class="page-split__img ab-kit-img"><img src={kitImg.src} width={kitImg.width} height={kitImg.height} alt={lang === 'ru' ? 'Рекламный флаг-парус в сборе: полотно с печатью, флагшток и основание' : "Yig'ilgan reklama parus bayrog'i: bosmali polotno, flagshtok va asos"} loading="lazy" decoding="async" /></div>
+            <div class="page-split__img ab-kit-img"><img src={kitImg.src} width={kitImg.width} height={kitImg.height} alt={local ? U.kitAlt : lang === 'ru' ? 'Рекламный флаг-парус в сборе: полотно с печатью, флагшток и основание' : "Yig'ilgan reklama parus bayrog'i: bosmali polotno, flagshtok va asos"} loading="lazy" decoding="async" /></div>
           </div>
         </section>
 
@@ -205,7 +218,7 @@ const schema = [
           <div class="order-inline__body">
             <p class="order-inline__title">{c.formTitle}</p>
             <p class="order-inline__sub">{U.formSub}</p>
-            <form class="order-inline__form" novalidate data-source={`${U.formSource} «${c.crumb}»`}>
+            <form class="order-inline__form" novalidate data-source={c.formSource || `${U.formSource} «${c.crumb}»`}>
               <div class="modal__field"><label class="modal__label" for="of-name">{D.modal_name_label}</label><input id="of-name" type="text" name="pb_name" class="modal__input" placeholder={T.formName} autocomplete="name" required /></div>
               <div class="modal__field"><label class="modal__label" for="of-phone">{D.modal_phone_label}</label><input id="of-phone" type="tel" name="pb_phone" class="modal__input" placeholder={phonePh} autocomplete="tel" data-intl={phoneCode} required /></div>
               <div class="modal__field order-inline__wide"><label class="modal__label" for="of-comment">{D.modal_comment_label}</label><textarea id="of-comment" name="pb_comment" class="modal__input modal__textarea" placeholder={T.formComment}></textarea></div>
@@ -219,12 +232,12 @@ const schema = [
             <p class="order-inline__sub">{D.modal_success_sub}</p>
           </div>
         </div>
-        {!c.partners && <p class="ab-partners"><a href={abroad('partners', lang).path}>{U.partnersCta}</a></p>}
+        {!c.partners && <p class="ab-partners"><a href={inLang('partners').path}>{U.partnersCta}</a></p>}
         <nav class="ab-links" aria-label={U.otherTitle}>
           <span>{U.otherTitle}:</span>
           {others.map((o) => <a href={o.path}>{o.crumb}</a>)}
           <a href={order.path}>{order.name}</a>
-          <a href={home + '#price'}>{lang === 'ru' ? 'Калькулятор цены' : 'Narx kalkulyatori'}</a>
+          <a href={home + '#price'}>{local ? U.calc : lang === 'ru' ? 'Калькулятор цены' : 'Narx kalkulyatori'}</a>
         </nav>
       </div>
     </section>
@@ -262,6 +275,11 @@ const schema = [
 </Base>
 
 <style is:global>
+  /* Kazakh, Tajik and Kyrgyz menus are longer: keep the logo on one line, tighten the menu, hide the number text (icon stays). */
+  .ab-body .logo { white-space: nowrap; }
+  @media (min-width: 1101px) and (max-width: 1280px) { .ab-body .nav { gap: 14px; } .ab-body .header__inner { gap: 16px; } .ab-body .header__phone-num { display: none; } }
+  /* Up to 1100px the menu does not fit in these languages: the phone layout (logo, phone, languages, button), as on the main site below 768px. */
+  @media (min-width: 769px) and (max-width: 1100px) { .ab-body .header__inner { grid-template-columns: auto auto; justify-content: space-between; } .ab-body .nav { display: none; } }
   .ab-badge { display: inline-block; background: rgba(249,115,22,.16); color: #FDBA74; border: 1px solid rgba(249,115,22,.35); border-radius: 50px; padding: 6px 14px; font-size: 13px; font-weight: 600; margin-bottom: 14px; }
   .ab-pricebox { display: grid; gap: 2px; margin-top: 22px; padding: 16px 20px; border-radius: 16px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); max-width: 520px; }
   .ab-pricebox__label { font-size: 13px; color: rgba(255,255,255,.65); }

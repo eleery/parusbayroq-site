@@ -5,37 +5,8 @@
 // Owner 28.12.2026: say openly that we are 2–3 times cheaper (true for Kazakhstan); he will prove it if asked.
 // Facts about earlier orders: only Khujand is confirmed; for Kazakhstan and Kyrgyzstan do not write «уже отправляли».
 // Uzbek text needs owner proofreading.
-import { PRICES, CONSTRUCTION, RATES, localPrice, num } from '../lib/prices.mjs';
-
-const NB = '\u00a0';
-const price = (key, size) => PRICES.find((p) => p.key === key).rows.find((r) => r[0] === size)[1];
-const XS = price('parus', '200×60');
-const M = price('parus', '280×70');
-const C = CONSTRUCTION;
-const CANVAS_M = M - C;
-const DOUBLE_M = CANVAS_M * 2 + C;
-const F150 = price('flag', '150×100');
-const F225 = price('flag', '225×150');
-const F300 = price('flag', '300×150');
-const SIGN = 3000000; // simple signboard, from 3 mln sum (owner 23.11.2026)
-
-export const CUR = {
-  KZT: { ru: '₸', uz: 'tenge', col: { ru: 'В тенге', uz: 'Tengeda' } },
-  TJS: { ru: 'сомони', uz: 'somoniy', col: { ru: 'В сомони', uz: 'Somoniyda' } },
-  KGS: { ru: 'сом', uz: 'som', col: { ru: 'В сомах', uz: "Qirg'iz somida" } },
-};
-const n = (v) => num(v).replace(/ /g, NB);
-export const sum = (uzs, lang) => `${n(uzs)}${NB}${lang === 'ru' ? 'сум' : "so'm"}`;
-export const lp = (uzs, code, lang) => `≈${NB}${n(localPrice(uzs, code))}${NB}${CUR[code][lang]}`;
-// Big sums (a signboard) are rounded more coarsely: ≈ 112 000 ₸, not ≈ 112 400 ₸.
-const COARSE = { KZT: 1000, TJS: 10, KGS: 100 };
-const lpRound = (uzs, code, lang) => `≈${NB}${n(Math.round(uzs / RATES[code].uzs / COARSE[code]) * COARSE[code])}${NB}${CUR[code][lang]}`;
-const ratesDate = (lang) => {
-  const [y, m, d] = RATES.date.split('-');
-  return lang === 'ru' ? `${d}.${m}.${y}` : `${d}.${m}.${y}`;
-};
-// Difference between a competitor's price range and ours, rounded to 1 000 / 100 units.
-const diff = (lo, hi, uzs, code, step, lang) => `${n(Math.round((lo - localPrice(uzs, code)) / step) * step)}–${n(Math.round((hi - localPrice(uzs, code)) / step) * step)}${NB}${CUR[code][lang]}`;
+import { NB, XS, M, C, CANVAS_M, DOUBLE_M, F150, F225, F300, SIGN, CUR, sum, lp, lpRound, ratesDate, diff, RATES } from './abroad-common.mjs';
+import { LOCAL_PAGES, LOCAL_LANG, LOCAL_UI, LOCAL_CHROME, LANG_LABEL, GEO_TEXT } from './abroad-local.mjs';
 
 // Shared blocks, written once per language and filled with the city's currency.
 const kit = (lang, k) => lang === 'ru' ? [
@@ -343,12 +314,21 @@ export const ABROAD_UPDATED = '2026-12-28';
 export const ABROAD_KEYS = ['shymkent', 'khujand', 'osh', 'partners'];
 const BUILD = { shymkent, khujand, osh, partners };
 export const CURRENCY_OF = { shymkent: 'KZT', khujand: 'TJS', osh: 'KGS' };
-export const abroad = (key, lang) => BUILD[key](lang);
-export const abroadAlternates = (key) => ({ ru: BUILD[key]('ru').path, uz: BUILD[key]('uz').path });
-export { RATES, ratesDate, XS, M, C, CANVAS_M, DOUBLE_M };
+// Languages of each page: Russian, the city's own language (owner 28.12.2026), Uzbek. Partners: Russian and Uzbek.
+export const abroadLangs = (key) => (LOCAL_LANG[key] ? ['ru', LOCAL_LANG[key], 'uz'] : ['ru', 'uz']);
+export const abroad = (key, lang) => (lang === 'ru' || lang === 'uz' ? BUILD[key](lang) : LOCAL_PAGES[key]());
+export const abroadAlternates = (key) => Object.fromEntries(abroadLangs(key).map((l) => [l, abroad(key, l).path]));
+// Kazakh, Tajik, Kyrgyz: the rest of the site (menu, other pages, blog) is in Russian.
+export const isLocalLang = (lang) => lang !== 'ru' && lang !== 'uz';
+export const siteLang = (lang) => (isLocalLang(lang) ? 'ru' : lang);
+export { RATES, ratesDate, XS, M, C, CANVAS_M, DOUBLE_M, CUR, sum, lp, LOCAL_CHROME, LANG_LABEL };
+// Data for the notice on the Russian and Uzbek pages (Base.astro): per country — page links and text by language.
+export const abroadGeo = () => Object.fromEntries(Object.entries(GEO_TEXT).map(([country, { key, ...text }]) =>
+  [country, { local: LOCAL_LANG[key], href: abroadAlternates(key), text }]));
 
 // Interface strings shared by all these pages.
 export const ABROAD_UI = {
+  ...LOCAL_UI,
   ru: {
     home: 'Главная', wa: 'Написать в WhatsApp', tg: 'Telegram', order: 'Оставить заявку',
     priceLabel: 'Флаг-парус M с конструкцией', priceSub: 'полотно 280×70 см с печатью, флагшток и бочка',

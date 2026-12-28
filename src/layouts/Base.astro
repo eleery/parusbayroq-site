@@ -1,13 +1,20 @@
 ---
 // Shared <head>: meta, hreflang, Open Graph, structured data, analytics (Google Ads tag + Yandex Metrica with goals).
 import { SITE, LANGS, META } from '../lib/site.mjs';
+import { abroadLive, abroadGeo } from '../content/abroad.mjs';
 
-const { lang, title, description, alternates, schema = [], noindex = false, jsDict = null, keywords = null, bodyClass = '', ogImage: ogCustom = null, ogImageAlt = null } = Astro.props;
+const { lang, title, description, alternates, schema = [], noindex = false, jsDict = null, keywords = null, bodyClass = '', ogImage: ogCustom = null, ogImageAlt = null, geo = true } = Astro.props;
 const canonical = SITE + alternates[lang];
 const m = META[lang];
+// Site languages first (ru, uz), then the Kazakh, Tajik or Kyrgyz version of a page for neighbouring countries.
+const extra = Object.keys(alternates).filter((l) => !LANGS.includes(l) && alternates[l]);
+const hreflangs = [...LANGS.filter((l) => alternates[l]), ...extra];
 const ogImage = ogCustom || `${SITE}/images/og-image.jpg`;
 // Test copy for the owner: not indexed, no analytics, marked on screen.
 const preview = process.env.PREVIEW === '1';
+// Visitors from Kazakhstan, Tajikistan, Kyrgyzstan (by the device time zone) see a small notice with a link to their
+// city page. Only once the pages for neighbouring countries are live; not on those pages themselves.
+const geoData = geo && LANGS.includes(lang) && abroadLive() ? abroadGeo() : null;
 ---
 <!DOCTYPE html>
 <html lang={lang}>
@@ -19,7 +26,7 @@ const preview = process.env.PREVIEW === '1';
   {keywords && <meta name="keywords" content={keywords} />}
   <meta name="robots" content={preview ? 'noindex, nofollow' : noindex ? 'noindex, follow' : 'index, follow'} />
   {!noindex && <link rel="canonical" href={canonical} />}
-  {!noindex && LANGS.map((l) => alternates[l] && <link rel="alternate" hreflang={l} href={SITE + alternates[l]} />)}
+  {!noindex && hreflangs.map((l) => <link rel="alternate" hreflang={l} href={SITE + alternates[l]} />)}
   {!noindex && alternates.ru && <link rel="alternate" hreflang="x-default" href={SITE + alternates.ru} />}
 
   <meta property="og:type" content="website" />
@@ -32,7 +39,7 @@ const preview = process.env.PREVIEW === '1';
   {ogImageAlt && <meta property="og:image:alt" content={ogImageAlt} />}
   <meta property="og:site_name" content="Parus Bayroq" />
   <meta property="og:locale" content={m.locale} />
-  {LANGS.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={META[l].locale} />)}
+  {[...LANGS, ...extra].filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={META[l].locale} />)}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={title} />
   <meta name="twitter:description" content={description} />
@@ -93,6 +100,12 @@ const preview = process.env.PREVIEW === '1';
 </head>
 <body class={bodyClass}>
   <slot />
-  {preview && <div style="position:fixed;left:12px;bottom:12px;z-index:9999;background:#111920;color:#fff;font:600 12px/1 sans-serif;padding:8px 12px;border-radius:50px;opacity:.85">Тестовая копия · Test</div>}
+  {geoData && <script is:inline set:html={`(function(){var G=${JSON.stringify(geoData)},L=${JSON.stringify(lang)};` + String.raw`
+try{if(localStorage.getItem('pbGeoHide'))return;var tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';var ls=(navigator.languages||[navigator.language||'']).join(',').toLowerCase();var uzTz=/^Asia\/(Tashkent|Samarkand)$/.test(tz);
+var c=/^Asia\/(Almaty|Qostanay|Qyzylorda|Aqtobe|Aqtau|Atyrau|Oral)$/.test(tz)||(!uzTz&&/-kz\b/.test(ls))?'KZ':tz==='Asia/Dushanbe'||(!uzTz&&/-tj\b/.test(ls))?'TJ':tz==='Asia/Bishkek'||(!uzTz&&/-kg\b/.test(ls))?'KG':'';if(!c)return;
+var g=G[c],l=new RegExp('(^|,)'+g.local+'\\b').test(ls)?g.local:L,close={ru:'Закрыть',uz:'Yopish',kk:'Жабу',tg:'Пӯшидан',ky:'Жабуу'}[l];
+setTimeout(function(){var d=document.createElement('div');d.className='pb-geo';d.setAttribute('lang',l);d.style.cssText='position:fixed;left:12px;right:84px;bottom:16px;max-width:560px;z-index:900;background:#111827;color:#fff;border-radius:14px;padding:12px 44px 12px 16px;font-size:15px;font-weight:500;line-height:1.35;box-shadow:0 8px 30px rgba(0,0,0,.25)';
+var a=document.createElement('a');a.href=g.href[l];a.textContent=g.text[l];a.style.cssText='color:#fff;text-decoration:none';var x=document.createElement('button');x.type='button';x.textContent='\u00d7';x.setAttribute('aria-label',close);x.style.cssText='position:absolute;top:6px;right:8px;width:32px;height:32px;border:0;background:none;color:#9ca3af;font-size:22px;cursor:pointer';
+function hide(){try{localStorage.setItem('pbGeoHide','1')}catch(e){}d.remove()}a.addEventListener('click',function(){if(typeof pbGoal==='function')pbGoal('abroad_banner_click');try{localStorage.setItem('pbGeoHide','1')}catch(e){}});x.addEventListener('click',hide);d.appendChild(a);d.appendChild(x);document.body.appendChild(d);if(typeof pbGoal==='function')pbGoal('abroad_banner_shown');},1200);}catch(e){}})();`} />}{preview && <div style="position:fixed;left:12px;bottom:12px;z-index:9999;background:#111920;color:#fff;font:600 12px/1 sans-serif;padding:8px 12px;border-radius:50px;opacity:.85">Тестовая копия · Test</div>}
 </body>
 </html>

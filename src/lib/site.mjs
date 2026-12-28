@@ -15,7 +15,8 @@ export const CONTACTS = {
   // Google Maps card (owner 24.12.2026; address fixed to Shota Rustaveli 150 the same day).
   google: 'https://share.google/FvIjGj7yHukaB1SGF',
 };
-export const paths = (lang) => lang === 'ru'
+// Kazakh, Tajik and Kyrgyz exist only on the pages for neighbouring countries: the rest of the site is Russian there.
+export const paths = (lang) => lang === 'ru' || !LANGS.includes(lang)
   ? { home: '/', privacy: '/privacy/' }
   : { home: `/${lang}/`, privacy: `/${lang}/privacy/` };
 
@@ -32,6 +33,10 @@ export const META = {
     keywords: "parus bayroq, yelkan bayroq, reklama bayroqlari, reklama bayroq, bayroq buyurtma, logotipli bayroq, bayroq narxi, bayroq tayyorlash, Toshkent",
     locale: 'uz_UZ', street: "Shota Rustaveli ko'chasi, 150", city: 'Toshkent',
   },
+  // Pages for neighbouring countries only (src/content/abroad-local.mjs).
+  kk: { locale: 'kk_KZ', street: 'Шота Руставели көшесі, 150', city: 'Ташкент' },
+  tg: { locale: 'tg_TJ', street: 'кӯчаи Шота Руставели, 150', city: 'Тошкент' },
+  ky: { locale: 'ky_KG', street: 'Шота Руставели көчөсү, 150', city: 'Ташкент' },
 };
 
 export function businessSchema(lang, description) {
