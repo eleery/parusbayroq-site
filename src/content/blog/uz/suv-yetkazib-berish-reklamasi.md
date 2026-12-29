@@ -6,7 +6,7 @@ lang: uz
 pair: water-delivery
 cover: /img/blog/water-delivery/reklama-dostavki-vody-flagi-u-magazina.webp
 coverAlt: "Suv yetkazib berish reklamasi: Toshkentdagi 19 litrli suv do'koni oldida «Доставка воды» va «Toza suv» yozuvli reklama parus bayroqlari"
-draft: true
+draft: false
 faq:
   - q: "Suv do'koni yoki ombori uchun qaysi bayroqni tanlash kerak?"
     a: "Ko'pincha M parus bayroqni olishadi: u 3,7–3,8 m balandlikka ko'tariladi va flagshtok hamda bochka bilan birga 450 000 so'm turadi. Agar joyga ikki tomondan kelishsa, ikki tomonlama bayroq oling — yozuv ikkala tomondan ham o'qiladi."
