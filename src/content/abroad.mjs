@@ -304,9 +304,9 @@ function partners(lang) {
   };
 }
 
-// false until the owner approves the pages: the live build skips them (no pages, no sitemap entries);
-// the test copy (npm run build:local, PREVIEW=1) always shows them.
-export const ABROAD_LIVE = false;
+// The owner approved the pages on 29.12.2026. Set to false to take them off the live site
+// (no pages, no sitemap entries, no notice on the main pages); the test copy (PREVIEW=1) always shows them.
+export const ABROAD_LIVE = true;
 export const abroadLive = () => ABROAD_LIVE || process.env.PREVIEW === '1';
 // Last change of these pages: <lastmod> in sitemap.xml (bump when the texts or prices change).
 export const ABROAD_UPDATED = '2026-12-28';
