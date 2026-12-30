@@ -6,7 +6,7 @@ lang: uz
 pair: bazaar-mall
 cover: /img/blog/bazaar-mall/flagi-na-bazare-u-prilavka.webp
 coverAlt: "Bozordagi do'kon reklamasi: Toshkentdagi bozorda idish-tovoq rastasi oldida «Посуда» va «Optom narxlar» yozuvli reklama parus bayroqlari"
-draft: true
+draft: false
 faq:
   - q: "Joy ijarada bo'lsa, bozorda bayroq qo'ysa bo'ladimi?"
     a: "Ha, bayroqni soyabon yoki devorga mahkamlash shart emas: u suv yoki qum solingan 22 litrli og'ir bochkada turadi va asboblarsiz taxminan 2 daqiqada yig'iladi. Aynan qayerga qo'yish mumkinligini bozor ma'muriyati bilan kelishib oling."
