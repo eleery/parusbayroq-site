@@ -1,12 +1,12 @@
 ---
 title: "Avtozapchast do'koni reklamasi va moy almashtirish: haydovchi yo'ldan ko'radigan bayroqlar"
 description: "Toshkentda avtozapchast do'koni reklamasi: do'kon va moy almashtirish boksi oldida «Avtozapchast» va «Moy almashtirish» parus bayroqlari. Qayerga qo'yish, nima yozish, yozuvni qish va yozga qarab qanday almashtirish; konstruksiyali M bayroq — 450 000 so'm."
-date: 2026-12-31
+date: 2027-01-01
 lang: uz
 pair: auto-parts
 cover: /img/blog/auto-parts/flagi-avtozapchasti-u-magazina.webp
 coverAlt: "Avtozapchast do'koni reklamasi: Toshkentdagi avtozapchast do'koni oldida «Автозапчасти» va «Moy almashtirish» yozuvli reklama parus bayroqlari"
-draft: true
+draft: false
 faq:
   - q: "Yo'l bo'yidagi avtozapchast do'koniga qaysi bayroq yaxshi?"
     a: "Eng ko'p olinadigan M parus bayroq (280×70 sm): konstruksiyasi bilan 3,7–3,8 m balandlikka ko'tariladi va turgan mashinalar ustidan ko'rinadi. Flagshtok va bochka bilan 450 000 so'm turadi. Mashinalar ikki tomonga o'tsa, ikki tomonlama bayroq oling."
