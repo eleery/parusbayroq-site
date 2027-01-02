@@ -1,12 +1,12 @@
 ---
 title: "Stomatologiya reklamasi: bemorlarni olib keladigan kirish oldidagi bayroq"
 description: "Toshkentda stomatologiya reklamasi: kirish oldida, burchakda va biznes-markaz oldida «Stomatologiya» parus bayrog'i. Qayerga qo'yish, nima yozish — «Implantatsiya», «Bolalar stomatologiyasi», «Qabulga yozilish ochiq»; konstruksiyali M bayroq — 450 000 so'm."
-date: 2027-01-01
+date: 2027-01-02
 lang: uz
 pair: dentistry
 cover: /img/blog/dentistry/reklama-stomatologii-flagi-u-vhoda.webp
 coverAlt: "Stomatologiya reklamasi: Toshkentdagi stomatologiya klinikasi kirishi oldida «Стоматология» va «Stomatologiya» yozuvli reklama parus bayroqlari"
-draft: true
+draft: false
 faq:
   - q: "Stomatologiyaga qaysi bayroq yaxshi?"
     a: "Eng ko'p olinadigan M parus bayroq (280×70 sm): konstruksiyasi bilan 3,7–3,8 m balandlikka ko'tariladi va yo'ldan ham, hovlidan ham ko'rinadi. Flagshtok va bochka bilan 450 000 so'm turadi. Klinikaga ikki tomondan kelishsa, ikki tomonlama bayroq oling."
